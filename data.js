@@ -1,9 +1,13 @@
 /* SIO Insights edition data — generated. Replace to refresh. */
 window.SIO_DATA = {
-  "edition": "Nov 2026",
-  "feedAsOf": "2026-11-27",
+  "edition": "Dec 2026",
+  "feedAsOf": "2026-12-04",
   "productVersion": "3.1",
   "changelog": [
+    {
+      "date": "2026-12-04",
+      "note": "Weekly edition (27 Nov-4 Dec). Researcher: 5 desk finders + debts/watch re-checker; 20 deduped candidates; 5 adversarial verifiers (one re-ran a candidate another verifier skipped through an off-by-one misread — caught and corrected) kept 19, killed 1 (the Zhuhai VT-4B pre-show item died a second time: its claimed in-window arrival was a publication date and its 'primary' source an AI-written aggregator — deferred to the 7-13 Dec show itself). Two editorial recoveries of verified-but-pre-window items missed by earlier sweeps, integrated with corrected dates and recovery notes: DIU ERS Gauntlet II (25 Nov) and the Eutelsat LEO+alternative-PNT award (17 Nov). Debt actions: Blysk laser kill upgraded to state-corroborated (Brave1 to AFP, 27 Nov; still experimental, no engagement data); Poland-Palantir signature resolved (~USD 300M/5yr minister-reported, contract unpublished); DroneShield IOC claim annotated with the official Domestic Shield IDIQ corroboration; L3Harris XRCM, TRV-150 (Fort Rucker prior corroboration recovered), Geran-6 (conflation caveat) and hiSky flags retained; manufacturing-rodeo selections still pending (15 Feb delivery milestone forces them within weeks). Material flags: Q6 refreshed (UNGA adoption + UK position formula); Q7 NEWLY FLAGGED (organising models hardened into dated commitments on three continents while I-1 sits 90 days overdue); Q1/Q2/Q3/Q4 carried forward unpublished (baseline: 23 Oct published edition). 19 items added (feed: 267); edition rolls to Dec 2026. Mechanical assembly from verified sweep data, as previous edition. Watch list: A/RES/81 numbers and plenary tallies, Zhuhai exhibits (7-13 Dec), Dugway shoot-off results (mid-Dec), manufacturing-rodeo selections, AUTOWARCOM 4 Dec/31 Dec memo deadlines, ACE operational assessments (~Jan), ERS Gauntlet II demo (mid-Mar)."
+    },
     {
       "date": "2026-11-27",
       "note": "Weekly edition (20-27 Nov). Researcher: 5 desk finders + debts/watch re-checker; 18 deduped candidates; 4 adversarial verifiers kept 16, killed 1 (VT-4B Zhuhai item: pre-window photo speculation, deferred to the actual December debut) and merged 1 duplicate (Starshield week-three found by two finders). The CCW Review Conference outcome was verified against the adopted UNODA text itself. Debt actions: ACE 27-01 fully resolved (OTAs to all six finalists per DVIDS 23 Nov; operational assessments ~early Jan — new watch item); Geran-6 still single-channel with a possible-conflation note added (figures may mix with Geran-5/K5-K); hiSky partially corroborated on hardware (manufacturer non-denial, Italian production address) but not on operational use; L3Harris XRCM and TRV-150 flags retained; UNGA plenary votes still pending (early Dec). Q6 material flag refreshed with the settled RevCon baseline; Q1/Q2/Q3/Q4 flags carried forward unpublished (baseline remains the 23 Oct published edition). 16 items added across all seven questions. Feed items this edition were assembled mechanically from verified sweep data (finder summaries + verifier corrections appended verbatim) rather than editorially rewritten. Watch list: UNGA plenary votes and Zhuhai VT-4B debut (early-mid Dec), Dugway laser shoot-off results (mid-Dec), ACE operational assessments (~Jan), manufacturing-rodeo awards, FY27 NDAA conference, Blysk kill confirmation, Poland-Palantir signature confirmation."
@@ -531,7 +535,7 @@ window.SIO_DATA = {
       "dcmPhase": null,
       "nextInstrument": "Internal baseline (G5, due 15 Sep 2026) → OCF/AOR entry for the layered C-UAS thread",
       "targetForum": "ACDM",
-      "latestDevelopment": "27 Nov: Ukraine claims the first laser kill of a jet-powered Geran (4 kW Blysk — single-channel, flagged); Norway-Ukraine DESNA expansion pairs cheap local interceptors with Kongsberg fire control, and Norway will test Ukraine's DELTA C2; the UK cancelled its PANOPTES laser C-UAS tender over flawed evaluation criteria (a procurement-design caution); Japan took company-claimed delivery of serial Terra B1 interceptors ~3 months from contract; DroneShield claims fixed-site IOC for JIATF-401; FireAnt UGVs emplaced drone-detection sensor pickets at NANO ACE II.",
+      "latestDevelopment": "4 Dec: Blysk's jet-Geran laser kill is now state-corroborated (Brave1 to AFP) though still experimental; V Corps folded mobile C-UAS/EW into corps-level CEMA and reworked breach doctrine for the sensor fight (official single channel); Ukraine's General Staff reported 77.4% interception of jet Shaheds in the final November week (single channel) — defences adapting to the jet class; DroneShield booked marketplace orders within weeks of its IDIQ (company-claimed).",
       "changeFromPrevious": "The directed-energy tier produced both its strongest field signal (claimed jet-Geran laser kill) and its clearest procurement caution (PANOPTES cancellation) in one week — evaluation design is now as material to the architecture decision as effector performance."
     },
     {
@@ -643,7 +647,7 @@ window.SIO_DATA = {
       "nextInstrument": "Internal baseline (G5, due 15 Sep 2026) → C2 spectrum-survivability requirements into OCF/AOR machinery",
       "targetForum": "ACDM",
       "changeFromPrevious": "Ukraine is already engineering around policy-fragile satcom with multi-constellation fallbacks and EW-survivability entry specifications — the direction sought should include both patterns, not only waveform hardening.",
-      "latestDevelopment": "27 Nov: Starshield restrictions entered a third week (Zelensky: 2,000 Bars interceptors halted; SpaceX denies restricting; ordering authority still undetermined; UK and US lawmakers pressing) — the dependence itself is the registered risk. NGC2 carried a first trans-Pacific coalition digital call for fire (Canberra to Fort Carson, Army-channel only)."
+      "latestDevelopment": "4 Dec: Starshield restrictions entered a fourth week — Sybiha says not fully lifted; Rubio says Starshield service contracts are not finalized (both on record, 2 Dec); the recovered Eutelsat Warrior Plans award (17 Nov, $64.46M ceiling) pairs commercial LEO with alternative PNT as one resilience package — the first contracted example of the multi-path pattern this serial argues for."
     },
     {
       "id": "S-1",
@@ -732,8 +736,8 @@ window.SIO_DATA = {
       "dcmPhase": null,
       "nextInstrument": null,
       "targetForum": null,
-      "latestDevelopment": "27 Nov: CCW RevCon adopted a two-year 'elaborate an instrument' mandate (10 GGE days/year, report to 2028 MHCP incl. whether it becomes a binding protocol) — the negotiating mandate was dropped; verified against the adopted text. Reported Trump-Xi understanding on human involvement in major military-AI decisions (single-official, flagged). UNGA plenary on L.37/L.34 expected early December.",
-      "changeFromPrevious": "The Geneva question is answered for this planning cycle: a slow elaboration track, nature undecided until 2028. The S-1 deliverable should now state the Army position against that settled baseline rather than await further external clarity."
+      "latestDevelopment": "4 Dec: UNGA plenary adopted the First Committee package carrying both autonomy resolutions (3 Dec; plenary tallies pending); the UK issued its first formal post-RevCon position — 'clear pathway towards a new instrument', human responsibility always retained, context-appropriate human involvement plus assurance safeguards (attributed to a Commons written answer; single outlet).",
+      "changeFromPrevious": "The baseline is now fully machined: treaty track slow to 2028-29, UN machinery fixed, a partner formula on the table. S-1's position paper has everything it needs; each further week of delay is now a choice, not a dependency."
     },
     {
       "id": "W-1",
@@ -912,7 +916,7 @@ window.SIO_DATA = {
       ],
       "dlabel": "Uncrewed last-mile sustainment under contested conditions",
       "suspense": "Trigger-based — see escalationTrigger",
-      "latestDevelopment": "27 Nov: Ukraine published the first operational-scale robotic-sustainment dataset (31,398 UGV supply/casevac missions in October; 4,073 Russian UGVs claimed destroyed/disabled in 2026 — single-channel MoD); ACE 27-01 OTAs went to all six finalists (DVIDS, 23 Nov), operational assessments ~early January; Pyka rolled out its second DropShip (unflown).",
+      "latestDevelopment": "4 Dec: ACE 27-01 Phase 3 OTA window opened (to 31 Mar 2027, up to 15 selectees) for attritable air delivery, 1-4 TEU autonomous vessels and ground systems for contested island-chain resupply; the US Army opened JTAARS to industry for production-ready VTOL cargo drones via a UAS Marketplace; Ukraine codified the Triton amphibious logistics UGV (MoD claim of first-of-class).",
       "changeFromPrevious": "The comparator pipeline now has named winners, award sizes and assessment clocks — the benchmark for Army sustainment-autonomy experimentation is no longer the event format but the 45-day assessment-to-OTA cadence.",
       "armyRelevance": "Direct — EW-resilient UGV control, autonomous ground resupply and heavy-lift aerial resupply map onto Army's contested-logistics and forward-sustainment problem. G5 force development should frame the Army requirement, with functional organisations contributing according to their responsibilities; no Army-specific trial is yet underway.",
       "escalationTrigger": "Escalate if G5 frames an Army last-mile-sustainment requirement or a sustainment-autonomy trial is sponsored. DARPA Lift Challenge results (due after 9 Aug) affect only the heavy-lift / aerial-resupply element — they are not a trigger for the wider ground-autonomy portfolio.",
@@ -1166,7 +1170,7 @@ window.SIO_DATA = {
       ],
       "dlabel": "Army data layer — foundational dependency",
       "suspense": "ASB4 baseline due 15 Sep 2026",
-      "latestDevelopment": "27 Nov: Poland announced the Palantir Maven/'Saturn' buy with negotiated sovereignty controls (no vendor data/key access, closed national infrastructure — ministry-asserted) — completing the register's data-layer acquisition-model triad: proprietary-integrated (NGC2), GOSS (MissionOSBw), bought-sovereign (Saturn).",
+      "latestDevelopment": "4 Dec: the data-layer reference set widened — Project Hydra (DIU/Space Force) prototypes an API-first tactical data fabric federating legacy systems across enclaves; Korea contracted a sovereign air-gapped defence LLM and battlefield-data stack (to 2030); the US Army's Palantir-Foundry-based simulation environment targets full operation July 2027; Poland's Saturn signature completed at ~USD 300M/5yr with sovereignty controls and an indigenous off-ramp.",
       "changeFromPrevious": "The acquisition-model spectrum for a data layer is now concretely three-way: proprietary integrated (NGC2), vendor-neutral GOSS (MissionOSBw), sovereign-hosted commercial (Clarity). The architecture baseline should name which model each Army data-layer component follows. NGC2 itself was quiet in-window — the $1.8B-to-Anduril expansion, nine-vendor application awards and the I Corps funding-dependency warning all predate 24 Oct; the one first-hand in-window data point (Ivy Sting VII, Fort Carson, 26-27 Oct, 4th ID NGC2 evaluation) is so far evidenced only in photo captions — treat Q5 programme silence as unproven health, not good news.",
       "armyRelevance": "Foundational — every persistent question in the register depends on whether Army can discover, integrate, govern and expose trusted data to the people and applications that need it, at the required classification, echelon and tempo. This is not an ordinary technology watch item, and it is not 'should Army copy NGC2' — NGC2/Maven are comparators; the starting point is the Singapore Army's operational requirements and existing architecture. This pipeline holds no verified information on the internal systems concerned and will not fabricate the comparison.",
       "escalationTrigger": "Escalate once the ASB4 baseline (due 15 Sep 2026) is received and the SIO/G5 comparison identifies what data exists, where it resides, who owns it, whether it is reusable, how it is exposed, whether it moves across required environments, where duplication exists, what blocks decision workflows, and which NGC2/Maven patterns are relevant vs inappropriate for the Singapore Army.",
@@ -1297,7 +1301,7 @@ window.SIO_DATA = {
       ],
       "dlabel": "PRC AI-C2, autonomy & missile net-assessment",
       "suspense": "Trigger-based — see escalationTrigger",
-      "latestDevelopment": "27 Nov: Iran claimed strikes on US Patriot radars in Bahrain (contested, Iran-only) — the counter-sensor targeting logic is the doctrinal signal regardless; a Houthi drone struck Riyadh's financial district a second time in a week (11 wounded, flights cancelled): the urban one-way-attack problem in its clearest current form.",
+      "latestDevelopment": "4 Dec: China put military-relevant legged robots, high-torque joints and swarm-operations software under export control from 29 Dec (official, corroborated) — formally treating ground-robot autonomy as a controlled strategic technology; Russia's Gerans are migrating off the RF spectrum (optical scene-matching scaling, magnetic-field navigation under study — Ukrainian channels); Iran unveiled a claimed 450-600 km/h interceptor quadcopter and optical-navigation attack micro-drones (state channel); Iranian and Houthi strikes on Gulf capitals continued with debris casualties in Riyadh despite high intercept rates.",
       "changeFromPrevious": "Adversary adoption signals shifted from capability reveals to doctrine and institutionalisation — the net-assessment question now includes how fast Party-control friction is resolved, and the jungle counter-drone training lesson transfers directly.",
       "armyRelevance": "Net-assessment relevance is actionable now: this line should inform Army design margins, red-teaming and resilience assumptions without waiting for confirmed operational employment — conceptual and threat-assessment work begins on current evidence. Force-development escalation is a separate, higher bar; this is not a direct Army procurement question.",
       "escalationTrigger": "Escalate to force-development consideration only on stronger evidence — independent (non-PRC-state) confirmation of operational fielding, or a clear implication for a specific Army capability. Apparent maturity of the external technology is not by itself grounds to convert this line into a procurement task.",
@@ -1537,8 +1541,8 @@ window.SIO_DATA = {
       ],
       "dlabel": "Allied acquisition, doctrine & vendor-ecosystem shifts",
       "suspense": "Trigger-based — see escalationTrigger",
-      "latestDevelopment": "27 Nov: Ukraine cut drone/EW codification to a 10-day target with manufacturer liability (announced target, single channel; 1,678 systems codified in 2026). US quiet week: no NDAA conference movement, no manufacturing-rodeo awards (responses closed 19 Nov), Dugway shoot-off mid-December.",
-      "changeFromPrevious": "Three distinct organising models are now observable in parallel — US demand-aggregation under a proto-command, Korean centralised agency with devolved operations, NATO catalogue procurement — giving the Q7 comparison real cases rather than announcements.",
+      "latestDevelopment": "4 Dec: a Pentagon memo (single-channel) put dates on AUTOWARCOM — commander nominee to the President by 7 Jan 2027, IOC 1 Oct 2027, robotics career fields directed, delegated authorities if Congress does not act; DIU's ERS Gauntlet II (recovered from last window) budgets up to $500M for sub-$250K long-range strike drones scored on cost-per-effect, open to international companies, submissions closed 7 Dec.",
+      "changeFromPrevious": "The US model moved from legislative uncertainty to executive timetable — the organising question now has a dated comparator on each of three continents.",
       "armyRelevance": "Retained only for developments that could plausibly create a force-design lesson, an acquisition-model change, an interoperability opportunity, a co-development/co-production opportunity, a classification/information-sharing precedent, or a concrete Army partnership opportunity. General defence-industry and organisational developments remain in the source feed without joining this line. Informs Army's own concept-design and acquisition-pattern choices (see I-1) but does not itself require an Army decision.",
       "escalationTrigger": "Escalate to a decision if any single thread (e.g. DRPM-UxS consolidation, the Talon Synapse classification-sharing model) produces a concrete interoperability or co-production opportunity Army could join.",
       "decision": "Maintain as a standing comparator line for the I-1 concept-design pilot.",
@@ -1883,29 +1887,478 @@ window.SIO_DATA = {
   ],
   "feed": [
     {
-      "date": "2026-11-26",
-      "out": "news.liga.net",
-      "ttl": "Poland signs with Palantir for Maven Smart System, fielded nationally as 'Saturn'",
-      "sum": "[Official single channel, high confidence] Poland's MoD announced on 26 Nov it would sign a contract with Palantir Technologies Poland on 27 Nov for the Maven Smart System, designated Saturn, which fuses satellite, drone, radar and reconnaissance data and uses AI to recognise objects and propose courses of action to commanders. Value and duration are undisclosed; the General Staff and special services vetted the software, and MON states Palantir gets no access to military data, encryption keys or remote connectivity, with classified data staying on closed Polish infrastructure. The deal proceeds despite protests demanding an independent audit and an open tender, and an Ombudsman query on data protection. [Verification corrections: Signing scheduled 12:00, 27 Nov, Polish Army Museum, following an Oct 2025 letter of intent; write as 'due to be signed' until confirmed.]",
+      "date": "2026-12-03",
+      "out": "press.un.org",
+      "ttl": "UNGA plenary adopts First Committee package carrying the LAWS and military-AI resolutions",
+      "sum": "[Corroborated — official, medium confidence] On 3 Dec the General Assembly plenary adopted all 70 First Committee texts, many by recorded vote (GA/12813, press.un.org official feed), the package containing the Austria-led LAWS resolution A/C.1/81/L.37 (committee vote 163-5-9; against: Belarus, DPRK, Israel, Russia, US) urging CCW parties to advance to negotiations on an instrument, and the ROK/Netherlands military-AI resolution A/C.1/81/L.34 (committee 171-4-6) which convenes one three-day structured dialogue in Geneva in each of 2027 and 2028 with UNODA support. Plenary-stage tallies and the A/RES/81/- numbers had not been published at sweep close on 4 Dec (resolution PDFs not yet on ODS, voting records not yet in the UN Digital Library) - carry committee tallies as current-best and confirm final numbers next week. [Verification corrections: Treat the L.34 three-day Geneva dialogue detail as unverified pending the text; confirm L.37 plenary adoption and final numbers next week.]",
       "tech": [
         "ai"
       ],
-      "pf": "P6",
-      "desk": "EU",
-      "url": "https://news.liga.net/en/world/news/poland-has-announced-a-deal-with-palantir",
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://press.un.org/en/2026/ga12813.doc.htm",
       "f": "verified",
-      "note": "The reference case of a mid-sized army buying a proven battlefield AI data layer rather than building one - and its negotiated sovereignty controls (no vendor key or data access, closed infrastructure) are exactly the terms the Army would need in any comparable acquisition.",
+      "note": "Fixes the UN machinery (CCW instrument elaboration plus Geneva military-AI dialogues 2027-28) that will set the human-control and assurance baseline against which Army autonomous-systems fielding and ROE will be judged.",
+      "serial": "S-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "https://press.un.org/en/2026/ga12813.doc.htm",
+      "unverifiedClaims": [
+        "L.37's individual plenary adoption is inferable only from the 70-text package summary; no outlet has reported the plenary LAWS vote",
+        "L.34's 2027/28 Geneva dialogue mechanism unconfirmed pending the resolution text",
+        "Plenary tallies and A/RES/81 numbers unpublished as of 4 Dec"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "out": "ukdefencejournal.org.uk",
+      "ttl": "UK states first formal position on the new CCW LAWS mandate: 'clear pathway towards a new instrument'",
+      "sum": "[Single-channel — single-secondary, medium confidence] In a written answer of 1 Dec (HL5439, Lord Coaker) the UK MoD gave its first formal position since the Review Conference: the UK 'recently joined consensus' on the new mandate to elaborate an instrument specifying IHL applicable to LAWS, 'welcomes this agreement; the new mandate provides a clear pathway towards a new instrument', and will engage on whether it becomes a legally binding protocol. It restated that human responsibility and accountability must always be retained in use-of-force decisions and that there must be 'context-appropriate human involvement in the use of weapons which identify, select and attack targets'. A parallel Commons answer (reported 3 Dec) added the UK will pursue the military advantages of autonomous systems 'with context-appropriate human involvement and robust legal, safety and assurance safeguards'. [Verification corrections: Attribute the quoted position to the Commons written answer by Luke Pollard, Minister for Defence Readiness and Industry (UKDJ, 3 Dec), unless the Lords answer can be confirmed directly.]",
+      "tech": [
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "EU",
+      "url": "https://ukdefencejournal.org.uk/britain-backs-work-on-new-instrument-for-autonomous-weapons/",
+      "f": "verified",
+      "note": "A close partner army's formal endorsement of the instrument pathway, with a worked human-involvement-plus-assurance formula - a ready-made reference point for Army autonomy ROE and assurance policy drafting.",
+      "serial": "S-1",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "single-secondary",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/HL5439",
+      "unverifiedClaims": [
+        "HL5439/Coaker attribution unverifiable (parliament.uk blocked, zero search footprint)",
+        "The only accessible source attributes every quoted line to a Commons answer by Luke Pollard",
+        "Single outlet (UK Defence Journal); no second coverage"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "out": "aljazeera.com",
+      "ttl": "Houthi multi-day cruise-missile and drone wave on Riyadh: intercept debris wounds four in second tower hit",
+      "sum": "[Corroborated — primary-media, high confidence] Saudi air defences intercepted a Houthi cruise missile over Riyadh on 3 Dec but debris tore into the upper floors of Taawanyah Tower in Al-Olaya, wounding four. Coalition spokesman Turki al-Maliki reported destroying one cruise missile, one ballistic missile and three drones on 2 Dec, and at least one further cruise missile and one drone on 3 Dec; the coalition also struck a ballistic-missile launch platform in Hajjah. The Houthis claimed four attacks on 3 Dec targeting King Khalid International Airport, an East-West Pipeline pumping station, Shuqaiq power station and camps in Jazan and Asir.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "ME",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+      "f": "verified",
+      "note": "Even high intercept rates against mixed drone/cruise-missile salvos produce repeated debris casualties in a dense capital - a direct lesson on urban C-UAS engagement geometry, debris risk and the limits of kinetic interception over a city-state.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "Tower identity rests on AFP photo reporting; officials did not confirm the debris location",
+        "Coalition intercept tallies are spokesman statements",
+        "Houthi target claims rest on their spokesman"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "out": "prnewswire.com",
+      "ttl": "DIU and Space Force launch Project Hydra tactical data-layer prototypes with Anduril and DRS Raft",
+      "sum": "[Corroborated — official, medium confidence] On 3 Dec the Defense Innovation Unit and the Space Force BMC3I acquisition office selected three firms, including Anduril and DRS Raft, to prototype Project Hydra, a shared tactical data layer federating existing Space Force ground and space mission systems. DRS Raft will use its Raft Data Platform and AI Mission System to build a 'unified, resilient tactical data fabric' sharing mission data in real time across multiple locations and security enclaves, including disconnected environments; each site onboards through the same fabric API with minimal change to legacy systems. Anduril says it will use Lattice to mesh existing ground systems so tactical space C2 continues if a node is disrupted. No values or delivery dates disclosed.",
+      "tech": [
+        "data"
+      ],
+      "pf": "P6",
+      "desk": "US",
+      "url": "https://www.prnewswire.com/news-releases/drs-raft-selected-for-project-hydra-to-accelerate-us-space-force-decision-advantage-302957140.html",
+      "f": "verified",
+      "note": "An API-first data-fabric approach to federating legacy mission systems across enclaves and disconnected nodes - a directly transferable pattern for the Army data layer, and an alternative to single-vendor baselines.",
       "serial": "W-3",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "https://www.prnewswire.com/news-releases/drs-raft-selected-for-project-hydra-to-accelerate-us-space-force-decision-advantage-302957140.html",
+      "unverifiedClaims": [
+        "'Three firms' rests on Anduril's announcement; no DIU/BMC3I announcement; third selectee unnamed",
+        "Vendor capability claims company-stated"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-02",
+      "out": "defensescoop.com",
+      "ttl": "Pentagon memo sets Autonomous Warfare Command deadlines: commander nominee 7 Jan, IOC 1 Oct 2027",
+      "sum": "[Single-channel — single-secondary, medium confidence] A one-page 30 Nov memo from Project Agincourt CEO Owen West and COO Max Strasiser to senior Pentagon leadership, combatant commanders and agency directors (DefenseScoop, 2 Dec) sets a one-year sprint to stand up the four-star Autonomous Warfare Command: implementation guidance to the joint force and direction to the services on robotics career fields and ratings by 4 Dec 2026, consultation with Congress on acquisition and 'service-like' authorities by 31 Dec, nomination of the first permanent commander for the President by 7 Jan 2027, and IOC by 1 Oct 2027. If Congress does not legislate, the memo says the defense secretary can delegate available authorities as needed.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "X",
+      "desk": "US",
+      "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/",
+      "f": "verified",
+      "note": "The fastest-moving current model of an army-scale reorganisation for autonomy - including dedicated robotics career fields - and a direct benchmark for structuring command, careers and acquisition authority for autonomous systems. Note the Pentagon is proceeding on delegated authorities if Congress does not act - a tension with the CRS-documented legislative state.",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "single-secondary",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "All four deadlines rest on DefenseScoop's account of the unpublished one-page 30 Nov memo",
+        "Delegation-absent-legislation line same single channel",
+        "No second outlet has obtained or confirmed the memo"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-02",
+      "out": "dev.ua",
+      "ttl": "Starshield week four: Kyiv says restrictions not fully lifted as Rubio says service contracts unfinalized",
+      "sum": "[Corroborated — primary-media, high confidence] After the Ukraine-NATO Council meeting in Brussels (2 Dec), Foreign Minister Sybiha said Starlink restrictions for Ukraine have not been fully lifted, though US intelligence now flows without delay; November speed caps hampered interceptor-drone operations. US Secretary of State Rubio countered that commercial Starlink works properly but said contracts for Starshield services have not been finalized - per dev.ua citing Suspilne, Starshield is not working in Ukraine for that reason. Extends into a fourth week the pattern begun with October's caps (lifted 24 Oct) and the renewed November restrictions. [Verification corrections: Soften the 'not working for that reason' line: Rubio called Starshield a separate defence contract whose work is not yet completed.]",
+      "tech": [
+        "data"
+      ],
+      "pf": "P3",
+      "desk": "EU",
+      "url": "https://dev.ua/en/news/sybiha-rozviddani-starlink-1796229752",
+      "f": "verified",
+      "note": "Four weeks of contractually and politically contingent access to a single vendor-controlled satcom layer that gates interceptor performance - a concrete warning on proprietary space-based comms in C2 PACE planning.",
+      "serial": "D-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://dev.ua/en/news/sybiha-rozviddani-starlink-1796229752",
+      "unverifiedClaims": [
+        "'Starshield not working in Ukraine' appears only in a link slug, not article body",
+        "Interceptor-impairment is a Ukrainian-side assertion",
+        "No SpaceX/DoD statement on contractual status"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-02",
+      "out": "euromaidanpress.com",
+      "ttl": "Ukraine: Russia scaling camera-based Geran navigation and studying magnetic-field guidance to defeat EW",
+      "sum": "[Corroborated — primary-media, medium confidence] Presidential defence-technology adviser Serhii Beskrestnov said on 1 Dec that Russian drones are filming Ukrainian terrain daily to feed jam-proof optical navigation, predicted cheap cruise missiles will fly en masse on this data in 2027, and said Russia has begun studying navigation by Earth's magnetic field. This builds on HUR's October finding that upgraded Geran-4s carry the Susanin electro-optical scene-matching module plus a module built on a US-made PNI5GA magnetometer, with the Geran-5 K5 using a similar system; sanctions commissioner Vlasiuk separately reported magnetometers in Geran tail fins. The magnetic-navigation claim rests on one Ukrainian official and is unverified.",
+      "tech": [
+        "ai"
+      ],
+      "pf": "P2",
+      "desk": "EU",
+      "url": "https://euromaidanpress.com/2026/12/02/russias-newer-geran-attack-drones-already-carry-cameras-that-read-the-ground-now-russia-studies-how-to-steer-by-earths-magnetic-field-adviser-says/",
+      "f": "verified",
+      "note": "Russia's deep-strike drones are migrating off the RF spectrum entirely - scene-matching and passive magnetic navigation would neutralise the GPS-denial layer of any C-UAS architecture, forcing investment toward kinetic and directed-energy hard kill.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "https://t.me/serhii_flash/7894",
+      "unverifiedClaims": [
+        "Magnetic-field study rests on Beskrestnov alone (starting stage, method unexplained)",
+        "2027 mass-use prediction is one official's forecast",
+        "Daily terrain-filming asserted, not evidenced",
+        "HUR findings are Ukrainian-intelligence claims"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-02",
+      "out": "defensedaily.com",
+      "ttl": "US Army opens JTAARS to industry, seeking production-ready VTOL cargo resupply drones for a UAS Marketplace",
+      "sum": "[Corroborated — primary-media, high confidence] In notices issued 1-3 Dec, the US Army published Calls for Solutions seeking production-ready cargo drones to expand the Joint Tactical Autonomous Aerial Resupply System (JTAARS) beyond the initial SURVICE Engineering offering: a VTOL-focused notice (responses due 28 Dec) targeting Group 3 UAS of 55-1,320 lb for autonomous brigade resupply, and a separate battalion-level notice with a 4 Jan 2027 deadline. Systems passing a multi-phased evaluation would be offered to units through the Army-led UAS Marketplace, giving manoeuvre commanders an organic autonomous aerial-resupply capability. [Verification corrections: Notices issued 30 Nov-3 Dec (not 1-3 Dec); the battalion-level notice is an ACC-Redstone Call for Solutions, early-stage.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://www.defensedaily.com/army-seeks-industrys-aerial-resupply-drones-for-expanded-jtaars-effort/army/",
+      "f": "verified",
+      "note": "The shift from a single-vendor award to a rolling multi-vendor marketplace of production-ready resupply UAS is a procurement model to mirror for battalion-level autonomous sustainment.",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://sam.gov/opp/427c3c8fde0546e086ca3e73a0427766/view",
+      "unverifiedClaims": [
+        "Marketplace framing from the paywalled Defense Daily piece",
+        "Read mission scope from the SAM.gov statements of objectives directly"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-01",
+      "out": "dvidshub.net",
+      "ttl": "V Corps folds 2CR's Project FlyTrap mobile C-UAS into corps-level CEMA, rewrites SOSRA breach for the sensor fight",
+      "sum": "[Official single channel, high confidence] V Corps announced it is integrating 2nd Cavalry Regiment's Project FlyTrap counter-drone programme into corps-level cyber-electromagnetic activities, with a new DIU Kentucky partnership, treating mobile C-UAS, EW and drones as manoeuvre enablers rather than fixed-site defence on NATO's eastern flank. 2CR has reworked the Army's SOSRA obstacle-breach framework against sensor screens: EW-payload drones, loitering munitions and mortars suppress observers and relay nodes; decoy RF emitters and thermal screens obscure; rolling C-UAS umbrellas secure the penetration point; armed UGVs and strike drones reduce command bunkers and GCS before Strykers assault. Troop-level sensor data feeds the V Corps theatre picture so space, cyber and EW effects can be synchronised (CEMA director Col Kirk Daniels); 2CR commander Col Timothy Price said systems are fielded now instead of waiting on multi-year acquisition. Phase II multinational validation at Exercise SWORD 2027, tied to the October 2026 'How the Army Fights' convergence doctrine.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.dvidshub.net/news/580487/dominating-transparent-battlefield-v-corps-and-2cr-enable-maneuver-and-convergence-through-project-flytrap",
+      "f": "verified",
+      "note": "First doctrinal template for pushing C-UAS/EW forward with a breaching combined-arms formation rather than static point defence - directly transferable to armoured/motorised formations and counter-UAS layering.",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
       "corroborated": false,
       "confidence": "high",
-      "primarySourceUrl": "https://polska-zbrojna.pl/home/articleshow/47674",
+      "primarySourceUrl": "https://www.dvidshub.net/news/580487/dominating-transparent-battlefield-v-corps-and-2cr-enable-maneuver-and-convergence-through-project-flytrap",
       "unverifiedClaims": [
-        "Value and duration undisclosed",
-        "Sovereignty controls are ministry claims, not independently auditable",
-        "Completion of the 27 Nov signature not yet confirmed at verification time"
+        "All operational claims come from the single official V Corps release; rewrites only elsewhere",
+        "SOSRA-for-the-sensor-fight framing appears only in this release"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-01",
+      "out": "breakingdefense.com",
+      "ttl": "Army's Palantir-Foundry-based Next Generation Constructive simulation to be fully operational by July 2027",
+      "sum": "[Single-channel — primary-media, medium confidence] At I/ITSEC (30 Nov), Lt Gen Edmond Brown, acting commander of Transformation and Training Command, said the Next Generation Constructive - the Army's single cloud-based simulation environment replacing legacy war-gaming systems - will run at full scale at Warfighter Exercise 27-4 by July 2027. NGC is hosted on Enterprise Cloud Management Agency infrastructure, built on Palantir Foundry as its data fabric with Battle Road Digital's Atom Engine, and can generate tens of thousands of large-scale-combat scenarios including drone swarms, cyber attack and spectrum congestion, under PM STRI within the C2/Counter-C2 portfolio. Separately (3 Dec), Army CTO Alex Miller urged simulation vendors to team for interoperability with the NGC2 architecture. [Verification corrections: Brown's exact title inconsistent across coverage; the 30 Nov date and July 2027 are implied ('Monday at I/ITSEC', 'fourth exercise of fiscal 2027'); the Alex Miller sentence is from a separate 2-3 Dec article.]",
+      "tech": [
+        "data"
+      ],
+      "pf": "P6",
+      "desk": "US",
+      "url": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official/",
+      "f": "verified",
+      "note": "The US Army is consolidating training simulation onto a commercial data-fabric cloud stack inside the same acquisition portfolio as NGC2 - a concrete architecture reference for data-layer and training-environment decisions.",
+      "serial": "W-3",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "primary-media",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official/",
+      "unverifiedClaims": [
+        "July-2027 timeline rests on one official's I/ITSEC remarks",
+        "Scenario-scale claim",
+        "Foundry-as-data-fabric and ECMA hosting single-source (Atom Engine separately confirmed by a PEO STRI award notice)"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-01",
+      "out": "mod.gov.ua",
+      "ttl": "Ukraine codifies Triton, its first amphibious logistics UGV, and opens dedicated Brave1 grant stream",
+      "sum": "[Official single channel, high confidence] Ukraine's MoD and Brave1 announced (1 Dec) that Triton, an eight-wheeled amphibious UGV, is the first of its class codified and authorized for Defence Forces use: up to 200 kg payload, 60 km range on land and 8 km on water, water propulsion with automatic pump-out; the MoD cites a mechanized-brigade mission in which an amphibious UGV covered 40+ km over land and water delivering supplies and ammunition. Brave1 opened a dedicated Amphibious UGVs grant stream and a Brave1 Market category so units can order proven systems. [Verification corrections: Brave1's amphibious-UGV grant stream launched June 2026, not newly opened; attribute 'first of its class codified' as an MoD claim.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "EU",
+      "url": "https://mod.gov.ua/en/news/amphibious-ugv-triton-codified-ukraine",
+      "f": "verified",
+      "note": "Formal codification of water-crossing resupply UGVs plus a targeted grant stream - an army institutionalizing autonomous last-mile logistics for riverine terrain, directly transferable to regional operating environments.",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": false,
+      "confidence": "high",
+      "primarySourceUrl": "https://mod.gov.ua/en/news/amphibious-ugv-triton-codified-ukraine",
+      "unverifiedClaims": [
+        "Specs MoD/Brave1-stated only",
+        "40+ km brigade mission single MoD claim",
+        "'First of its class' is contested (UNEX UGV described as amphibious at April 2025 codification)"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-12-01",
+      "out": "upi.com",
+      "ttl": "Hanwha Systems signs contract to build defence LLM and battlefield-data AI for South Korea's next-gen command system",
+      "sum": "[Single-channel — syndicated, medium confidence] Hanwha Systems announced on 1 Dec a large-scale contract from KRIT, running to May 2030, to develop AI for the military's next-generation command-and-control system in joint R&D with Naver Cloud, NHN Cloud and ITCEN Entec. The project builds a defence-specific large language model, an AI platform and battlefield-data processing infrastructure fusing drone imagery, satellite imagery, radio traffic and radar feeds under a standardised knowledge framework, running on closed networks isolated from the internet, to speed commanders' operational decisions. Contract value not disclosed. [Verification corrections: 'Large-scale' refers to the hyperscale/mega-AI model class, not a disclosed value; one outlet names ADD rather than KRIT as the ordering agency.]",
+      "tech": [
+        "ai"
+      ],
+      "pf": "P6",
+      "desk": "APAC",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/01/hanwha-system-defense-ai-contract-won/1491796164234/",
+      "f": "verified",
+      "note": "South Korea is contracting the exact stack an Army data layer needs - a sovereign, air-gapped defence LLM plus multi-sensor data infrastructure feeding C2 - a near-peer reference model and timeline (2030) for decision-support AI.",
+      "serial": "W-3",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "syndicated",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "All programme details rest on Hanwha's single 1 Dec announcement; no KRIT/DAPA confirmation",
+        "Value undisclosed",
+        "Ordering agency inconsistent across outlets (KRIT vs ADD)"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-30",
+      "out": "sofx.com",
+      "ttl": "China puts military-relevant legged robots, joints and swarm software under export control from 29 Dec",
+      "sum": "[Corroborated — official, high confidence] MOFCOM and the General Administration of Customs issued Announcement No. 63 of 2026 on 30 Nov, adding legged and wheel-legged robots to the dual-use export control list effective 29 Dec. Licences (not a ban) are required for legged robots meeting any one threshold (~80 kg loaded weight, ~20 km/h top speed, ~15 km range, stable operation at 55C or -30C, radio/satellite communications), for integrated joints above 200 N-m, limb drive modules and dexterous hands, four software categories (robot operating systems, simulation, data-collection and model-training) and ten technology areas including multi-robot cooperative swarm operations. The ministry spokesperson said the items are clearly dual-use with military applications; basic-research motion control exempt. [Verification corrections: Weight threshold >=80 kg incl. batteries OR >=65 kg excluding, plus jump >=60 cm and obstacle-climb >=30 cm triggers (wheel-legged: 25 km/h, 25 km); joints controlled only when torque >200 N-m AND torque density >100 N-m/kg; software categories include cloud-edge-device collaboration platforms; dexterous hands sit in the technology list; most humanoid hardware out of scope.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "APAC",
+      "url": "https://www.sofx.com/china-restricts-exports-of-dual-use-robot-dogs-joints-and-swarm-tech-from-dec-29/",
+      "f": "verified",
+      "note": "Beijing now formally treats ground-robot autonomy as a controlled strategic military technology - signalling PLA valuation of legged UGV/swarm capability and constraining the Chinese-component supply chains that regional UGV programmes draw on.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://xinhuanet.com/fortune/20261130/f60cc97f4bca4de198c1aa3b063125aa/c.html",
+      "unverifiedClaims": [],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-30",
+      "out": "joint-forces.com",
+      "ttl": "DroneShield books first multimillion-dollar orders through the JIATF-401 C-UAS Marketplace",
+      "sum": "[Single-channel — syndicated, medium confidence] DroneShield announced (30 Nov) multiple orders totalling 'several million dollars' received through the JIATF-401 C-UAS Marketplace, without disclosing values, customers or systems. The orders follow its September Domestic Shield IDIQ (up to USD 500M over three years, one of ten JIATF-401 IDIQs with a combined $4.15B ceiling) and its 23 Nov fixed-site IOC claim already registered. CEO Angus Bean: 'the orders we're receiving demonstrate that the procurement pathway is producing results'; FY26 revenue guidance lifted to the top half of A$250-270M. Company-announced; no government order confirmation. [Verification corrections: 'First' marketplace orders is overstated: DroneShield's 15 Oct ASX update already stated orders received through the Marketplace; guidance lift is from the separate 3 Dec update.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.joint-forces.com/defence-equipment-news/95897-droneshield-secures-jiatf-401-c-uas-marketplace-orders",
+      "f": "verified",
+      "note": "Evidence the marketplace/IDIQ model converts C-UAS frameworks into orders within weeks - a procurement-speed benchmark, and a demand signal on a supplier relevant to the region.",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "syndicated",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "Order total company-claimed; no customers, systems or values; no government confirmation",
+        "No ASX filing as of 1 Dec; a Govly listing dates the orders 2 Dec vs the 30 Nov release",
+        "Guidance lift came via a separate 3 Dec investor update"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-30",
+      "out": "xtech.army.mil",
+      "ttl": "ACE 27-01 Phase 3 OTA window opens: up to 15 selectees for contested island-chain autonomous resupply",
+      "sum": "[Corroborated — official, high confidence] Following the Hawaii soldier exercise and six prototype OTAs, the G-TEAD/USARPAC ACE 27-01 Phase 3 'Opportunity to Submit OTA' opened 30 Nov (to 31 Mar 2027), with up to 15 selectees and up to $2M in OTAs - widening the aperture beyond the exercise winners. The competition seeks TRL 6+ attritable air delivery, 1-4 TEU autonomous surface vessels and ground delivery systems for resupply of distributed Pacific island forces, interoperable with GCCS-A/GCSS-A and workable in GPS- and comms-degraded conditions; awardees iterate on soldier feedback ahead of ATEC-supported operational assessments ~45 days after award. [Verification corrections: The $2M may be a total pool rather than per-award (unresolved); exercise awards were $750K cash to five firms with a sixth OTA to Raptor Defense without a prize.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://xtech.army.mil/competition/g-tead-usarpac-ace-27-01/",
+      "f": "verified",
+      "note": "The live US requirements list and vendor pool for contested island-chain autonomous resupply maps almost directly onto regional sustainment-autonomy needs and flags which systems will carry operational test data by mid-2027.",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://xtech.army.mil/competition/g-tead-usarpac-ace-27-01/",
+      "unverifiedClaims": [
+        "ATEC support not named on the competition page",
+        "Whether 'up to $2M' is a pool or per-OTA - Army channels conflict"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-30",
+      "out": "ukrinform.net",
+      "ttl": "Ukraine downed or jammed 77.4% of jet-powered Shaheds in final week of November, General Staff reports",
+      "sum": "[Official single channel, medium confidence] Ukraine's General Staff reported (30 Nov) that Russia launched over 1,900 Shahed-type, Gerbera and Parodiya drones on 22-28 November (~273/day), of which nearly 1,600 (~83%) were neutralized. Jet-powered Shaheds made up 1,126 - nearly six in ten of the salvo mix - and 871 (77.4%) were downed or suppressed, a marked rise from the 66% jet-Shahed rate reported for October; conventional types were intercepted at 91%. The General Staff called jet-powered Shaheds the most challenging targets and credited aircraft, SAM forces, EW units, mobile fire groups and unmanned-systems units. Ukrainian military data, not independently verified. [Verification corrections: Phrase the October comparison as made against the register's own previously-filed October figure, not as stated in the source report.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "EU",
+      "url": "https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutralize-1600-russian-drones-in-one-week-including-871-jetpowered-ones.html",
+      "f": "verified",
+      "note": "Current intercept-rate benchmarks against jet-powered one-way attack drones - now ~60% of the salvo mix, interception improving 66%→77% within a month as defences adapt - are the sizing data a layered C-UAS architecture must be tested against.",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "official",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "https://www.facebook.com/GeneralStaff.ua",
+      "unverifiedClaims": [
+        "All salvo and intercept figures are a single General Staff report",
+        "The 66%-October comparison is not in the cited report - it is a register-side comparison against the previously registered October summary"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-28",
+      "out": "thedefensenews.com",
+      "ttl": "IRGC unveils Sayeh high-speed drone interceptor and two optical-navigation attack micro-drones at Mashhad",
+      "sum": "[Single-channel — syndicated, medium confidence] Per Tasnim, the IRGC Aerospace Force showed three new miniature UAVs at a Mashhad exhibition: Sayeh, a 2kg counter-drone interceptor quadcopter with thermal imaging claimed at 450-600 km/h, 10km range and ~5 min endurance; Qasedak, a 13kg one-way attack drone for ground targets at 40-50km using autopilot and optical target recognition to cut GPS and operator-link dependence; and an unnamed 2.8kg loitering munition closely resembling the AeroVironment Switchblade 300, claimed to use image-based navigation for GPS-denied operation. Serial-production and operational status unconfirmed; performance figures not independently verified. [Verification corrections: Tasnim first reported 28 Nov - carry the event as 28 Nov. Additional Tasnim-claimed figures: Qasedak ~90 km/h, 3 kg payload, ~45 min; unnamed drone 20 km range, 250 km/h, ~5 min.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "ME",
+      "url": "https://thedefensenews.com/Iran-Unveils-Three-New-Miniature-Drones-Including-High-Speed-Sayeh-Interceptor-and-Autonomous-Attack-Systems",
+      "f": "verified",
+      "note": "Iran - the pattern-setter for the Shahed/Geran proliferation chain - is pushing EW-resistant optical navigation and autonomous terminal guidance into man-portable-class munitions and dedicated drone-on-drone interceptors, previewing the threat set and cost points C-UAS must defeat.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "syndicated",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "All specifications flow from the single Tasnim/IRGC channel",
+        "Serial-production and operational status unconfirmed"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-26",
+      "out": "unmannedairspace.info",
+      "ttl": "UK MoD cancels Project PANOPTES laser counter-drone procurement over flawed evaluation, will re-tender",
+      "sum": "[Corroborated — official, high confidence] The UK MoD terminated Project PANOPTES, its autonomous vehicle-mounted laser directed-energy counter-drone competition launched in September, citing 'issues with the Stage 1 Pass/Fail evaluation criteria and the evaluation methodology applied' that posed unacceptable risks (termination notice 111580-2026 on find-tender.service.gov.uk). Stage 2 contracts due for award in February are cancelled, and the MoD says it will return to the market with a revised procurement 'in the near future'. The requirement had demanded cost-effective effectors that do not exhaust stockpiles, while remaining open to non-laser 'credible alternative novel approaches'. [Verification corrections: MoD decided 24 Nov, two days before Stage 2 proposals were due (midday 26 Nov); Stage 2 contracts (up to GBP 5m, up to six months each) were to START February 2027.]",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "EU",
+      "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/uk-cancels-multi-million-laser-counter-drone-project/",
+      "f": "verified",
+      "note": "A leading C-UAS buyer tripping on how to score immature directed-energy offerings is a direct caution on structuring evaluation criteria before committing to a DEW tender.",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.find-tender.service.gov.uk/Notice/111580-2026",
+      "unverifiedClaims": [
+        "Notice text verified via two outlets (direct fetch bot-blocked)",
+        "GBP 125m indicative programme value is the MoD's own non-approved figure"
       ],
       "dateLastChecked": "2026-11-27"
     },
@@ -1938,57 +2391,30 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-26",
-      "out": "unmannedairspace.info",
-      "ttl": "UK MoD cancels Project PANOPTES laser counter-drone procurement over flawed evaluation, will re-tender",
-      "sum": "[Corroborated — official, high confidence] The UK MoD terminated Project PANOPTES, its autonomous vehicle-mounted laser directed-energy counter-drone competition launched in September, citing 'issues with the Stage 1 Pass/Fail evaluation criteria and the evaluation methodology applied' that posed unacceptable risks (termination notice 111580-2026 on find-tender.service.gov.uk). Stage 2 contracts due for award in February are cancelled, and the MoD says it will return to the market with a revised procurement 'in the near future'. The requirement had demanded cost-effective effectors that do not exhaust stockpiles, while remaining open to non-laser 'credible alternative novel approaches'. [Verification corrections: MoD decided 24 Nov, two days before Stage 2 proposals were due (midday 26 Nov); Stage 2 contracts (up to GBP 5m, up to six months each) were to START February 2027.]",
+      "out": "news.liga.net",
+      "ttl": "Poland signs with Palantir for Maven Smart System, fielded nationally as 'Saturn'",
+      "sum": "[Official single channel, high confidence] Poland's MoD announced on 26 Nov it would sign a contract with Palantir Technologies Poland on 27 Nov for the Maven Smart System, designated Saturn, which fuses satellite, drone, radar and reconnaissance data and uses AI to recognise objects and propose courses of action to commanders. Value and duration are undisclosed; the General Staff and special services vetted the software, and MON states Palantir gets no access to military data, encryption keys or remote connectivity, with classified data staying on closed Polish infrastructure. The deal proceeds despite protests demanding an independent audit and an open tender, and an Ombudsman query on data protection. [Verification corrections: Signing scheduled 12:00, 27 Nov, Polish Army Museum, following an Oct 2025 letter of intent; write as 'due to be signed' until confirmed.] [Re-checked 4 Dec — signature resolved] The contract was signed 27 Nov at the Polish Army Museum (CEO Alex Karp attending), value ~USD 300M / 1.2bn zloty over five years per the minister (contract text unpublished — reported, not documented), signed for MoND by the Armed Forces Cyberspace Resources Center; ministry reasserts Polish-held servers, keys and data on closed military infrastructure with no Palantir remote access, the ombudsman has been asked to examine data-protection risks, and indigenous systems AIRON and NEFRYT are positioned as eventual replacements.",
       "tech": [
-        "dews"
+        "ai"
       ],
-      "pf": "P5",
+      "pf": "P6",
       "desk": "EU",
-      "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/uk-cancels-multi-million-laser-counter-drone-project/",
+      "url": "https://news.liga.net/en/world/news/poland-has-announced-a-deal-with-palantir",
       "f": "verified",
-      "note": "A leading C-UAS buyer tripping on how to score immature directed-energy offerings is a direct caution on structuring evaluation criteria before committing to a DEW tender.",
-      "serial": "D-1",
+      "note": "The reference case of a mid-sized army buying a proven battlefield AI data layer rather than building one - and its negotiated sovereignty controls (no vendor key or data access, closed infrastructure) are exactly the terms the Army would need in any comparable acquisition.",
+      "serial": "W-3",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://www.find-tender.service.gov.uk/Notice/111580-2026",
+      "primarySourceUrl": "https://polska-zbrojna.pl/home/articleshow/47674",
       "unverifiedClaims": [
-        "Notice text verified via two outlets (direct fetch bot-blocked)",
-        "GBP 125m indicative programme value is the MoD's own non-approved figure"
+        "Value and duration undisclosed",
+        "Sovereignty controls are ministry claims, not independently auditable",
+        "Completion of the 27 Nov signature not yet confirmed at verification time"
       ],
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-11-25",
-      "out": "militarnyi.com",
-      "ttl": "Ukraine's 4 kW Blysk laser downs a jet-powered Geran drone for the first time",
-      "sum": "[Official single channel, medium confidence] Presidential adviser Serhii 'Flash' Beskrestnov said on 25 Nov, with video, that the Blysk laser air-defence system, built by Ukrainian firm Carmine Sky under the state Private Air Defence programme with Brave1 support, destroyed a Russian jet-powered Geran drone while protecting a critical infrastructure site - the first claimed laser kill of a jet Geran. The system is rated at 4 kW with engagement range up to ~1 km and went on combat duty in Kyiv in early November, holding the beam on one point until internal components fail. Beskrestnov cautioned testing is ongoing and serial-production talk is premature; the video does not independently identify the drone type; a Shahed-type fuselage takes several seconds to burn through versus fractions of a second for an FPV. Forbes (26 Nov) also carried the claim with the same single-adviser sourcing.",
-      "tech": [
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "EU",
-      "url": "https://militarnyi.com/en/news/ukrainian-blysk-laser-system-shoots-down-geran-jet-powered-drone-for-the-first-time/",
-      "f": "verified",
-      "note": "First field evidence that even a low-power, low-cost laser can kill 450-500 km/h jet-propelled one-way attack drones - a cost-exchange datapoint for a DEW layer against the hardest C-UAS target class.",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": true,
-      "sourceType": "official",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "https://t.me/serhii_flash/7883",
-      "unverifiedClaims": [
-        "Kill rests on the single Beskrestnov post/video; no MoD/Air Force or company kill confirmation - all outlets incl. Bloomberg and Forbes relay the same statement",
-        "Target identification as jet-powered Geran not independently established (one outlet: 'likely Geran-4')",
-        "4 kW/1 km/burn-through figures are manufacturer figures",
-        "Carmine Sky told BBC Ukraine cloud and fog have prevented effective engagement at times"
-      ],
-      "dateLastChecked": "2026-11-27"
+      "dateLastChecked": "2026-12-04"
     },
     {
       "date": "2026-11-25",
@@ -2018,56 +2444,136 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-27"
     },
     {
+      "date": "2026-11-25",
+      "out": "militarnyi.com",
+      "ttl": "Ukraine's 4 kW Blysk laser downs a jet-powered Geran drone for the first time",
+      "sum": "[Official single channel, medium confidence] Presidential adviser Serhii 'Flash' Beskrestnov said on 25 Nov, with video, that the Blysk laser air-defence system, built by Ukrainian firm Carmine Sky under the state Private Air Defence programme with Brave1 support, destroyed a Russian jet-powered Geran drone while protecting a critical infrastructure site - the first claimed laser kill of a jet Geran. The system is rated at 4 kW with engagement range up to ~1 km and went on combat duty in Kyiv in early November, holding the beam on one point until internal components fail. Beskrestnov cautioned testing is ongoing and serial-production talk is premature; the video does not independently identify the drone type; a Shahed-type fuselage takes several seconds to burn through versus fractions of a second for an FPV. Forbes (26 Nov) also carried the claim with the same single-adviser sourcing. [Re-checked 4 Dec — now state-corroborated] Brave1 confirmed the interception to AFP (27 Nov) and to Militarnyi (28 Nov): the laser was built by a Brave1 grant recipient and operated by a private air-defence team under Air Force operational command while guarding infrastructure; Brave1 says each shot costs less than a machine-gun cartridge and at least seven Ukrainian teams work on laser air defence — but cautions a first successful interception does not mean mass-deployment readiness; the technology remains experimental. Still no MoD/Air Force statement or engagement data (range, altitude, dwell time).",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "EU",
+      "url": "https://militarnyi.com/en/news/ukrainian-blysk-laser-system-shoots-down-geran-jet-powered-drone-for-the-first-time/",
+      "f": "verified",
+      "note": "First field evidence that even a low-power, low-cost laser can kill 450-500 km/h jet-propelled one-way attack drones - a cost-exchange datapoint for a DEW layer against the hardest C-UAS target class.",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "https://t.me/serhii_flash/7883",
+      "unverifiedClaims": [
+        "Kill rests on the single Beskrestnov post/video; no MoD/Air Force or company kill confirmation - all outlets incl. Bloomberg and Forbes relay the same statement",
+        "Target identification as jet-powered Geran not independently established (one outlet: 'likely Geran-4')",
+        "4 kW/1 km/burn-through figures are manufacturer figures",
+        "Carmine Sky told BBC Ukraine cloud and fog have prevented effective engagement at times"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-25",
+      "out": "uasvision.com",
+      "ttl": "DIU opens $500M Extended Range Strike Gauntlet II for sub-$250K long-range one-way attack drones",
+      "sum": "[Recovered one cycle late — first reported in the previous window and missed by that sweep; date corrected to first report.] [Corroborated — official, high confidence] DIU's Drone Dominance prize challenge ERS Gauntlet II seeks TRL 7+ surface-launched OWA drones in two classes: medium range (20-600 nm, 7 lb payload, under $130,000 flyaway) and long range (600+ nm, 25 lb payload, under $250,000), scored on cost-per-effect (unit cost divided by mission success rate, capped at $300K/$500K) under denied GNSS and disrupted C2, requiring alternate PNT, onboard ATR and autonomous terminal guidance. Up to $500M budgeted for prize execution and transition; every team attempting all test cards at the mid-March 2027 demonstration gets $500,000, top performers get prototype OTAs, 20-30 systems due by June 2027 and 100+ within 6-8 months. Submissions close 7 Dec; open to US and international companies; Gauntlet III from mid-Aug 2027. [Verification corrections: The $300K/$500K cost-per-effect figures are stated targets for the figure of merit, not hard caps; long-range payload is a 25 lb minimum with 100+ lb strongly preferred; the solicitation asks for a path to 100+ systems/month within six months.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "X",
+      "desk": "US",
+      "url": "https://uasvision.com/2026/12/01/pentagon-wants-cheap-long-range-one-way-attack-drones",
+      "f": "verified",
+      "note": "A hard US cost-per-effect benchmark for autonomous deep strike and prize-challenge acquisition scaling to $500M - a model and cost-exchange reference for strike-drone and munitions planning.",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.diu.mil/work-with-us/submit-solution/PROJ00725",
+      "unverifiedClaims": [
+        "All figures rest on the single official DIU solicitation"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
       "date": "2026-11-24",
-      "out": "army.mil",
-      "ttl": "NGC2 carries first trans-Pacific coalition digital call for fire from Australia to Fort Carson guns",
-      "sum": "[Official single channel, high confidence] The US Army announced that during 4th Infantry Division's Ivy Sting 7 exercise (19-30 Oct) an Australian Army forward observer in Canberra sent a digital call for fire roughly 8,500 miles into the Next Generation Command and Control (NGC2) common data layer, where 2nd Battalion, 12th Field Artillery at Fort Carson processed the mission and fired an M777, exchanging fire-mission messages and acknowledgments across two different national fires systems. NGC2 also cleared airspace using Australian reports and generated real-time combat power reports. The Army said the NGC2 baseline set after prototyping with 4th and 25th IDs is now being delivered to I Corps and downtrace formations for Pacific operations, with Talisman Sabre flagged as the next coalition rehearsal. [Verification corrections: The article does not explicitly state 2-12 FA processed the Australian mission and fired an M777 in response - that pairing comes from a photo caption; do not present unit-weapon-mission linkage as fact.]",
+      "out": "militarnyi.com",
+      "ttl": "Week three of Starshield limits: Zelensky says restrictions remain; 2,000 Bars interceptor drones halted",
+      "sum": "[Corroborated — primary-media, high confidence] Zelensky told Bloomberg (reported 24 Nov) that speed restrictions on Ukraine's military Starshield terminals remain in force, especially in occupied territories - 'it looks as if America is following the same course as Putin' - halting the operation of 2,000 Bars interceptor drones and degrading long-range strike operations into a third week (terminals moving above ~160 km/h lose connection). Charge d'affaires Denys Sienik said on 25 Nov that who ordered the restrictions remains undetermined while SpaceX maintains it changed nothing; the UK defence secretary demanded an explanation on 23 Nov and US lawmakers pressed the Pentagon to guarantee access, with Democrats threatening to block SpaceX funding. [Verification corrections: Restrictions reportedly began ~9-11 Nov, so 24-25 Nov is only just entering a third week; Trump has claimed Musk lifted the current limit while frontline units and Zelensky say it remains; threshold 161 km/h (100 mph).]",
       "tech": [
         "data"
       ],
       "pf": "P3",
-      "desk": "US",
-      "url": "https://www.army.mil/article/297058/call_for_fires_down_under",
+      "desk": "EU",
+      "url": "https://militarnyi.com/en/news/restrictions-on-ukraine-starshield-remain/",
       "f": "verified",
-      "note": "First demonstrated coalition fires interoperability through a common data layer across national C2 systems - the concrete benchmark for how a partner army could plug into US-led Pacific fires architectures.",
+      "note": "Three sustained weeks of unattributed throttling of a combat force's primary satcom - with a named count of 2,000 halted interceptors - hardens the single-point-of-failure case for multi-constellation, sovereignty-resilient satcom in autonomous-systems C2.",
       "serial": "D-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": false,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.army.mil/article/297058/call_for_fires_down_under",
-      "unverifiedClaims": [
-        "Entire account rests on US Army public affairs (army.mil + DVIDS, same channel)",
-        "8,500-mile figure, airspace clearing and combat-power reports Army-stated",
-        "I Corps baseline delivery Army-stated"
-      ],
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-11-24",
-      "out": "twz.com",
-      "ttl": "FireAnt mini-UGVs laid drone-detection sensor networks in US Army NANO ACE II test in Morocco",
-      "sum": "[Corroborated — primary-media, high confidence] TWZ reporting (24 Nov) on the Army's NANO ACE II event at the Multidomain Training Area in Tan-Tan, Morocco (3-14 Oct, with Moroccan forces and more than 10 US vendors, led by the Army CTO and Pathway for Innovation and Technology director) shows Swarmbotics AI FireAnt 4x4 mini-UGVs each carrying and emplacing six unattended drone-detection ground sensors from angled rails, plus armed and drone-sensing UGV variants tested for autonomous operation on unimproved terrain in a contested EW environment. TWZ adds that a FireAnt was separately seen at Fort Hood carrying MaXentric 'Maple Seed' disposable RF sensors, and an Invariant/Hyperion 'FireFLY' passive acoustic variant exists. The Army says results feed senior-leader fielding decisions under the Jailbreak series, following preliminary Yuma assessments that ended in September. [Verification corrections: Army says results give senior leaders a snapshot for deployment decisions - no fielding decision made; armed variant was a machine-gun UGV; OWA-configured FireAnts appear only in TWZ imagery.]",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://www.twz.com/land/fireant-mini-uncrewed-ground-vehicles-deploy-drone-detection-sensors-in-u-s-army-test",
-      "f": "verified",
-      "note": "Robot-emplaced unattended sensor pickets offer a cheap, low-manpower way to extend counter-UAS early warning - directly relevant to how a small army could screen large areas without tying up soldiers.",
-      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "primary-media",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://www.army.mil/article/296893/us_morocco_test_autonomous_systems_at_africa_multidomain_training_and_experimentation_center_to_accelerate_warfighter_readiness",
+      "primarySourceUrl": "",
       "unverifiedClaims": [
-        "FireAnt identification and drone-detection payload typing is TWZ photo-based (detection mechanism unconfirmed)",
-        "Fort Hood Maple Seed sighting TWZ-reported single-channel",
-        "FireFLY acoustic variant per vendor material, demonstration unclear"
+        "2,000 halted Bars interceptors (Zelensky's statements; Interfax adds European funding and a Shahed downed in testing)",
+        "161 km/h threshold Ukrainian-sourced; SpaceX denies imposing restrictions and calls the problem technical",
+        "Ordering authority undetermined; a US official says SpaceX operates Starshield on the US government's behalf",
+        "Scope disputed: MoD source says occupied territory only; Zelensky says front line too"
+      ],
+      "dateLastChecked": "2026-11-27"
+    },
+    {
+      "date": "2026-11-24",
+      "out": "hromadske.ua",
+      "ttl": "Norway and Ukraine expand DESNA counter-drone system; Norway to test Ukraine's DELTA C2 platform",
+      "sum": "[Corroborated — official, high confidence] At an Oslo meeting on 24 Nov, Norwegian Defence Minister Tore Sandvik and Ukrainian Defence Minister Yevhenii Khmara agreed to extend the jointly developed DESNA air-defence system - cheap mass-producible Ukrainian interceptor missiles and launchers paired with donated Kongsberg fire-control systems - to more parts of Ukraine; Norway has procured and transferred several systems in recent months. Khmara said DESNA has demonstrated it can destroy jet-powered drones. The ministers also signed a letter of intent allowing the Norwegian Armed Forces to test Ukraine's DELTA battlefield-management platform, without exchange of operational data. [Verification corrections: Khmara said DESNA is 'proving effective against' jet-powered drones - no destroyed-drone count cited; 'has demonstrated it can destroy' overstates.]",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "EU",
+      "url": "https://hromadske.ua/en/war/274933-ukraine-and-norway-to-expand-jointly-developed-desna-air-defense-system-already-in-combat-use",
+      "f": "verified",
+      "note": "A combat-proven hybrid model - low-cost local interceptors married to a Western fire-control backbone, with the C2 software flowing back to the donor - directly transferable to building an affordable layered C-UAS architecture with partners.",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.regjeringen.no/en/whats-new/strengthening-norwegian-ukrainian-security-cooperation/id3194577/",
+      "unverifiedClaims": [
+        "Jet-drone effectiveness is a single-minister statement with no interception counts",
+        "Quantities, missile type, range, cost undisclosed"
+      ],
+      "dateLastChecked": "2026-11-27"
+    },
+    {
+      "date": "2026-11-24",
+      "out": "aljazeera.com",
+      "ttl": "Houthi drone strikes Riyadh financial district tower, wounding 11, second such attack in a week",
+      "sum": "[Corroborated — primary-media, high confidence] On 24 Nov a Houthi drone struck a skyscraper in Riyadh's King Abdullah Financial District, witnesses saying the Public Investment Fund tower, wounding at least 11 people. It was the second attack on the district in under a week; most international flights to Riyadh have been cancelled. Coalition spokesman Maj Gen Turki al-Maliki promised a firm response; US Secretary of State Rubio condemned Iran-backed Houthi attacks on Saudi civilian and energy infrastructure.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "ME",
+      "url": "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh",
+      "f": "verified",
+      "note": "An Iran-backed proxy repeatedly penetrating a heavily defended capital's CBD with cheap one-way drones is the clearest current analogue for the urban C-UAS problem a dense island core would face.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "PIF-tower identification rests on witnesses and a damage photo; coalition did not name the building",
+        "Critical-burns detail single-source",
+        "Date of the earlier district strike varies"
       ],
       "dateLastChecked": "2026-11-27"
     },
@@ -2101,110 +2607,55 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-24",
-      "out": "aljazeera.com",
-      "ttl": "Houthi drone strikes Riyadh financial district tower, wounding 11, second such attack in a week",
-      "sum": "[Corroborated — primary-media, high confidence] On 24 Nov a Houthi drone struck a skyscraper in Riyadh's King Abdullah Financial District, witnesses saying the Public Investment Fund tower, wounding at least 11 people. It was the second attack on the district in under a week; most international flights to Riyadh have been cancelled. Coalition spokesman Maj Gen Turki al-Maliki promised a firm response; US Secretary of State Rubio condemned Iran-backed Houthi attacks on Saudi civilian and energy infrastructure.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P2",
-      "desk": "ME",
-      "url": "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh",
-      "f": "verified",
-      "note": "An Iran-backed proxy repeatedly penetrating a heavily defended capital's CBD with cheap one-way drones is the clearest current analogue for the urban C-UAS problem a dense island core would face.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "PIF-tower identification rests on witnesses and a damage photo; coalition did not name the building",
-        "Critical-burns detail single-source",
-        "Date of the earlier district strike varies"
-      ],
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-11-24",
-      "out": "hromadske.ua",
-      "ttl": "Norway and Ukraine expand DESNA counter-drone system; Norway to test Ukraine's DELTA C2 platform",
-      "sum": "[Corroborated — official, high confidence] At an Oslo meeting on 24 Nov, Norwegian Defence Minister Tore Sandvik and Ukrainian Defence Minister Yevhenii Khmara agreed to extend the jointly developed DESNA air-defence system - cheap mass-producible Ukrainian interceptor missiles and launchers paired with donated Kongsberg fire-control systems - to more parts of Ukraine; Norway has procured and transferred several systems in recent months. Khmara said DESNA has demonstrated it can destroy jet-powered drones. The ministers also signed a letter of intent allowing the Norwegian Armed Forces to test Ukraine's DELTA battlefield-management platform, without exchange of operational data. [Verification corrections: Khmara said DESNA is 'proving effective against' jet-powered drones - no destroyed-drone count cited; 'has demonstrated it can destroy' overstates.]",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "EU",
-      "url": "https://hromadske.ua/en/war/274933-ukraine-and-norway-to-expand-jointly-developed-desna-air-defense-system-already-in-combat-use",
-      "f": "verified",
-      "note": "A combat-proven hybrid model - low-cost local interceptors married to a Western fire-control backbone, with the C2 software flowing back to the donor - directly transferable to building an affordable layered C-UAS architecture with partners.",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.regjeringen.no/en/whats-new/strengthening-norwegian-ukrainian-security-cooperation/id3194577/",
-      "unverifiedClaims": [
-        "Jet-drone effectiveness is a single-minister statement with no interception counts",
-        "Quantities, missile type, range, cost undisclosed"
-      ],
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-11-24",
-      "out": "militarnyi.com",
-      "ttl": "Week three of Starshield limits: Zelensky says restrictions remain; 2,000 Bars interceptor drones halted",
-      "sum": "[Corroborated — primary-media, high confidence] Zelensky told Bloomberg (reported 24 Nov) that speed restrictions on Ukraine's military Starshield terminals remain in force, especially in occupied territories - 'it looks as if America is following the same course as Putin' - halting the operation of 2,000 Bars interceptor drones and degrading long-range strike operations into a third week (terminals moving above ~160 km/h lose connection). Charge d'affaires Denys Sienik said on 25 Nov that who ordered the restrictions remains undetermined while SpaceX maintains it changed nothing; the UK defence secretary demanded an explanation on 23 Nov and US lawmakers pressed the Pentagon to guarantee access, with Democrats threatening to block SpaceX funding. [Verification corrections: Restrictions reportedly began ~9-11 Nov, so 24-25 Nov is only just entering a third week; Trump has claimed Musk lifted the current limit while frontline units and Zelensky say it remains; threshold 161 km/h (100 mph).]",
-      "tech": [
-        "data"
-      ],
-      "pf": "P3",
-      "desk": "EU",
-      "url": "https://militarnyi.com/en/news/restrictions-on-ukraine-starshield-remain/",
-      "f": "verified",
-      "note": "Three sustained weeks of unattributed throttling of a combat force's primary satcom - with a named count of 2,000 halted interceptors - hardens the single-point-of-failure case for multi-constellation, sovereignty-resilient satcom in autonomous-systems C2.",
-      "serial": "D-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "2,000 halted Bars interceptors (Zelensky's statements; Interfax adds European funding and a Shahed downed in testing)",
-        "161 km/h threshold Ukrainian-sourced; SpaceX denies imposing restrictions and calls the problem technical",
-        "Ordering authority undetermined; a US official says SpaceX operates Starshield on the US government's behalf",
-        "Scope disputed: MoD source says occupied territory only; Zelensky says front line too"
-      ],
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-11-23",
-      "out": "suasnews.com",
-      "ttl": "DroneShield fixed-site layered counter-UAS system reaches IOC for Pentagon's JIATF-401",
-      "sum": "[Single-channel — syndicated, medium confidence] DroneShield announced on 23 November that its layered fixed-site counter-UAS solution - company RF sensing and electronic countermeasures paired with Echodyne's EchoShield radar - achieved initial operational capability supporting Joint Interagency Task Force 401, protecting designated US military sites. It complements the vehicle-mounted systems that reached IOC for the task force in September 2026 under a June 2026 contract worth USD 24.9 million, and DroneShield participates in the JIATF-401 C-UAS Marketplace. CEO Angus Bean said effective counter-drone defence demands multiple sensing and response layers working together; no new contract value was attached to the milestone. [Verification corrections: Write value as '$24.9m (currency unspecified)'; September milestone was company-announced installation/acceptance ~80 days from award.]",
+      "out": "twz.com",
+      "ttl": "FireAnt mini-UGVs laid drone-detection sensor networks in US Army NANO ACE II test in Morocco",
+      "sum": "[Corroborated — primary-media, high confidence] TWZ reporting (24 Nov) on the Army's NANO ACE II event at the Multidomain Training Area in Tan-Tan, Morocco (3-14 Oct, with Moroccan forces and more than 10 US vendors, led by the Army CTO and Pathway for Innovation and Technology director) shows Swarmbotics AI FireAnt 4x4 mini-UGVs each carrying and emplacing six unattended drone-detection ground sensors from angled rails, plus armed and drone-sensing UGV variants tested for autonomous operation on unimproved terrain in a contested EW environment. TWZ adds that a FireAnt was separately seen at Fort Hood carrying MaXentric 'Maple Seed' disposable RF sensors, and an Invariant/Hyperion 'FireFLY' passive acoustic variant exists. The Army says results feed senior-leader fielding decisions under the Jailbreak series, following preliminary Yuma assessments that ended in September. [Verification corrections: Army says results give senior leaders a snapshot for deployment decisions - no fielding decision made; armed variant was a machine-gun UGV; OWA-configured FireAnts appear only in TWZ imagery.]",
       "tech": [
         "robo"
       ],
       "pf": "P5",
       "desk": "US",
-      "url": "https://www.suasnews.com/2026/11/droneshield-achieves-initial-operational-capability-for-layered-counter-uas-solution-supporting-jiatf-401/",
+      "url": "https://www.twz.com/land/fireant-mini-uncrewed-ground-vehicles-deploy-drone-detection-sensors-in-u-s-army-test",
       "f": "verified",
-      "note": "Shows the speed (months from contract to IOC) and the layered RF-plus-radar fixed-site architecture that JIATF-401's commercial marketplace model is actually fielding - a template for base-defence C-UAS acquisition.",
+      "note": "Robot-emplaced unattended sensor pickets offer a cheap, low-manpower way to extend counter-UAS early warning - directly relevant to how a small army could screen large areas without tying up soldiers.",
       "serial": "D-1",
       "saved": false,
-      "flagged": true,
-      "sourceType": "syndicated",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "https://www.droneshield.com/media/press-releases/droneshield-achieves-initial-operational-capability-for-layered-counter-uas-solution-supporting-jiatf-401",
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.army.mil/article/296893/us_morocco_test_autonomous_systems_at_africa_multidomain_training_and_experimentation_center_to_accelerate_warfighter_readiness",
       "unverifiedClaims": [
-        "IOC milestone company-claimed; no JIATF-401/Army/DoD confirmation; all coverage reproduces the release",
-        "September vehicle-mounted IOC likewise company-claimed",
-        "$24.9m currency unspecified in the ASX-listed release (initial $19.3m + $5.6m options over 5 years)",
-        "Locations and FOC timeline undisclosed"
+        "FireAnt identification and drone-detection payload typing is TWZ photo-based (detection mechanism unconfirmed)",
+        "Fort Hood Maple Seed sighting TWZ-reported single-channel",
+        "FireFLY acoustic variant per vendor material, demonstration unclear"
+      ],
+      "dateLastChecked": "2026-11-27"
+    },
+    {
+      "date": "2026-11-24",
+      "out": "army.mil",
+      "ttl": "NGC2 carries first trans-Pacific coalition digital call for fire from Australia to Fort Carson guns",
+      "sum": "[Official single channel, high confidence] The US Army announced that during 4th Infantry Division's Ivy Sting 7 exercise (19-30 Oct) an Australian Army forward observer in Canberra sent a digital call for fire roughly 8,500 miles into the Next Generation Command and Control (NGC2) common data layer, where 2nd Battalion, 12th Field Artillery at Fort Carson processed the mission and fired an M777, exchanging fire-mission messages and acknowledgments across two different national fires systems. NGC2 also cleared airspace using Australian reports and generated real-time combat power reports. The Army said the NGC2 baseline set after prototyping with 4th and 25th IDs is now being delivered to I Corps and downtrace formations for Pacific operations, with Talisman Sabre flagged as the next coalition rehearsal. [Verification corrections: The article does not explicitly state 2-12 FA processed the Australian mission and fired an M777 in response - that pairing comes from a photo caption; do not present unit-weapon-mission linkage as fact.]",
+      "tech": [
+        "data"
+      ],
+      "pf": "P3",
+      "desk": "US",
+      "url": "https://www.army.mil/article/297058/call_for_fires_down_under",
+      "f": "verified",
+      "note": "First demonstrated coalition fires interoperability through a common data layer across national C2 systems - the concrete benchmark for how a partner army could plug into US-led Pacific fires architectures.",
+      "serial": "D-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": false,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.army.mil/article/297058/call_for_fires_down_under",
+      "unverifiedClaims": [
+        "Entire account rests on US Army public affairs (army.mil + DVIDS, same channel)",
+        "8,500-mile figure, airspace clearing and combat-power reports Army-stated",
+        "I Corps baseline delivery Army-stated"
       ],
       "dateLastChecked": "2026-11-27"
     },
@@ -2236,31 +2687,32 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-27"
     },
     {
-      "date": "2026-11-21",
-      "out": "aljazeera.com",
-      "ttl": "CCW Seventh Review Conference adopts final document: two-year mandate to 'elaborate' a LAWS instrument, no negotiating mandate for a binding treaty",
-      "sum": "[Corroborated — official, high confidence] The Seventh CCW Review Conference closed in the early hours of 21 Nov with a consensus final document (CCW/CONF.VII/CRP.1/Rev.3, listed as adopted on UNODA's meeting page) that drops the proposed negotiating mandate: the 128 High Contracting Parties instead direct the expert group to 'elaborate, by consensus, an instrument, without prejudging its nature' on how IHL applies to LAWS, building on the elements agreed in September 2026, meeting in 2027-28 (first session reported for 1-5 March 2027) and reporting to the 2028 Meeting of High Contracting Parties with a recommendation on the instrument's legal nature and form, including whether it becomes a binding protocol. The US, Russia and Israel blocked the push by ~95 states (and a 7-state draft-protocol bloc: Austria, Belgium, Brazil, Ireland, Mexico, New Zealand, Panama) for a legally binding instrument; some states rejected even the word 'negotiate', and Russia's procedural objections over observer participation forced most work into informals and left the Convention itself unreviewed. President Julien Thoeni (Switzerland) called the outcome proof that 'multilateral diplomacy can still deliver concrete results'; ICRC, Stop Killer Robots and HRW criticised the diluted mandate as failing to chart a path to binding rules. UNGA plenary action on First Committee resolution L.37 (adopted 163-5-9 on 29 Oct) had not occurred by 27 Nov and is expected in early December. [Verification corrections: 128 HCPs is the Convention's membership acknowledged in the document, not states present; the March 2027 session is in the adopted decisions; add that the GGE is capped at 10 meeting days/year (down from 25-30 in rejected proposals), which materially slows the process.]",
+      "date": "2026-11-23",
+      "out": "suasnews.com",
+      "ttl": "DroneShield fixed-site layered counter-UAS system reaches IOC for Pentagon's JIATF-401",
+      "sum": "[Single-channel — syndicated, medium confidence] DroneShield announced on 23 November that its layered fixed-site counter-UAS solution - company RF sensing and electronic countermeasures paired with Echodyne's EchoShield radar - achieved initial operational capability supporting Joint Interagency Task Force 401, protecting designated US military sites. It complements the vehicle-mounted systems that reached IOC for the task force in September 2026 under a June 2026 contract worth USD 24.9 million, and DroneShield participates in the JIATF-401 C-UAS Marketplace. CEO Angus Bean said effective counter-drone defence demands multiple sensing and response layers working together; no new contract value was attached to the milestone. [Verification corrections: Write value as '$24.9m (currency unspecified)'; September milestone was company-announced installation/acceptance ~80 days from award.] [Re-checked 4 Dec] The IOC milestone itself remains company-claimed, but the underlying contractual relationship is government-documented: an official army.mil article (29 Sept) confirms DroneShield LLC holds a $500M base IDIQ and Echodyne a $250M base IDIQ among ten JIATF-401 Domestic Shield multiple-award IDIQs (combined $4.15B ceiling).",
       "tech": [
-        "ai"
+        "robo"
       ],
-      "pf": "P4",
-      "desk": "EU",
-      "url": "https://www.aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit",
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.suasnews.com/2026/11/droneshield-achieves-initial-operational-capability-for-layered-counter-uas-solution-supporting-jiatf-401/",
       "f": "verified",
-      "note": "Settles the Q6 regulatory baseline: no binding LAWS rules before 2029 at the earliest - Army autonomy assurance, ROE and human-authority frameworks will be shaped by national policy and the 2027-28 CCW elaboration process (whose September 2026 'elements' become the working text) rather than imminent treaty constraints.",
-      "serial": "S-1",
+      "note": "Shows the speed (months from contract to IOC) and the layered RF-plus-radar fixed-site architecture that JIATF-401's commercial marketplace model is actually fielding - a template for base-defence C-UAS acquisition.",
+      "serial": "D-1",
       "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-SeventhReview_Conference_(2026)/CCW-CONF.VII-CRP.1-Rev.3.pdf",
+      "flagged": true,
+      "sourceType": "syndicated",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "https://www.droneshield.com/media/press-releases/droneshield-achieves-initial-operational-capability-for-layered-counter-uas-solution-supporting-jiatf-401",
       "unverifiedClaims": [
-        "US/Russia/Israel blocking attribution is journalistic (text names no state)",
-        "~95-state count is a journalistic estimate (SKR recorded 98 supporting-or-open)",
-        "Russia-observer-objection causation rests on secondary accounts"
+        "IOC milestone company-claimed; no JIATF-401/Army/DoD confirmation; all coverage reproduces the release",
+        "September vehicle-mounted IOC likewise company-claimed",
+        "$24.9m currency unspecified in the ASX-listed release (initial $19.3m + $5.6m options over 5 years)",
+        "Locations and FOC timeline undisclosed"
       ],
-      "dateLastChecked": "2026-11-27"
+      "dateLastChecked": "2026-12-04"
     },
     {
       "date": "2026-11-21",
@@ -2289,28 +2741,29 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-27"
     },
     {
-      "date": "2026-11-20",
-      "out": "UNODA / Geneva Solutions",
-      "ttl": "CCW Seventh RevCon closes with no agreed LAWS outcome yet reported after week-long Russian procedural blockade",
-      "sum": "[Primary UNODA documents + editorially distinct press; final outcome unconfirmed at writing — re-check next sweep] The Seventh CCW Review Conference (Geneva, 16-20 Nov, president Amb Julien Thöni, confirmed by acclamation) was scheduled to close 20 Nov with no agreed outcome on autonomous weapons yet reported: the draft final document circulated 19 Nov (CCW/CONF.VII/CRP.1/Rev.1) still carries Decision 1 on LAWS as an empty bracketed placeholder and records (para 16) that parties could not adopt the agenda or rules of procedure after Russia blocked both from day one over EU/observer speaking rights, forcing all LAWS work into informal consultations. Three options contested the week: the presidency draft mandating the GGE to negotiate a new Protocol building on the 2026 'elements of an instrument' (15 days/year, draft Protocol due to the 2028 Meeting of High Contracting Parties); a Mexico-led seven-state proposal for 25 negotiating days in 2027; and a US paper for five more years of non-binding work. Stop Killer Robots' mid-conference tally counted 98 states supporting or open to a protocol-negotiation mandate (DroneXL counted 76 favouring negotiations at tabling), with the US and Russia the holdouts under the consensus rule; the UN Secretary-General and ICRC urged a binding instrument. NGOs flagged CCW Article 8 or a UNGA route as fallbacks. [Resolved 27 Nov] The final plenary adopted CCW/CONF.VII/CRP.1/Rev.3 in the early hours of 21 Nov — see the 21 Nov item for the settled mandate; this preview item is retained as the record of the blockade week.",
+      "date": "2026-11-21",
+      "out": "aljazeera.com",
+      "ttl": "CCW Seventh Review Conference adopts final document: two-year mandate to 'elaborate' a LAWS instrument, no negotiating mandate for a binding treaty",
+      "sum": "[Corroborated — official, high confidence] The Seventh CCW Review Conference closed in the early hours of 21 Nov with a consensus final document (CCW/CONF.VII/CRP.1/Rev.3, listed as adopted on UNODA's meeting page) that drops the proposed negotiating mandate: the 128 High Contracting Parties instead direct the expert group to 'elaborate, by consensus, an instrument, without prejudging its nature' on how IHL applies to LAWS, building on the elements agreed in September 2026, meeting in 2027-28 (first session reported for 1-5 March 2027) and reporting to the 2028 Meeting of High Contracting Parties with a recommendation on the instrument's legal nature and form, including whether it becomes a binding protocol. The US, Russia and Israel blocked the push by ~95 states (and a 7-state draft-protocol bloc: Austria, Belgium, Brazil, Ireland, Mexico, New Zealand, Panama) for a legally binding instrument; some states rejected even the word 'negotiate', and Russia's procedural objections over observer participation forced most work into informals and left the Convention itself unreviewed. President Julien Thoeni (Switzerland) called the outcome proof that 'multilateral diplomacy can still deliver concrete results'; ICRC, Stop Killer Robots and HRW criticised the diluted mandate as failing to chart a path to binding rules. UNGA plenary action on First Committee resolution L.37 (adopted 163-5-9 on 29 Oct) had not occurred by 27 Nov and is expected in early December. [Verification corrections: 128 HCPs is the Convention's membership acknowledged in the document, not states present; the March 2027 session is in the adopted decisions; add that the GGE is capped at 10 meeting days/year (down from 25-30 in rejected proposals), which materially slows the process.]",
       "tech": [
         "ai"
       ],
       "pf": "P4",
       "desk": "EU",
-      "url": "https://meetings.unoda.org/ccw-revcon/convention-on-certain-conventional-weapons-seventh-review-conference-2026",
+      "url": "https://www.aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit",
       "f": "verified",
-      "note": "Singapore is a credentialed CCW party and co-author (with Belgium, France, Germany) of a middle-path code-of-conduct proposal. Whether human-control rules arrive as a binding protocol by 2028, non-binding measures, or nothing sets the ROE and assurance baseline for Army autonomy. Flagged: outcome pending — re-check first thing next sweep.",
+      "note": "Settles the Q6 regulatory baseline: no binding LAWS rules before 2029 at the earliest - Army autonomy assurance, ROE and human-authority frameworks will be shaped by national policy and the 2027-28 CCW elaboration process (whose September 2026 'elements' become the working text) rather than imminent treaty constraints.",
       "serial": "S-1",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
       "corroborated": true,
-      "confidence": "medium",
-      "primarySourceUrl": "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-SeventhReview_Conference_(2026)/CCW-CONF.VII-CRP.1-Rev.1_Draft_Final_Document.pdf",
+      "confidence": "high",
+      "primarySourceUrl": "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-SeventhReview_Conference_(2026)/CCW-CONF.VII-CRP.1-Rev.3.pdf",
       "unverifiedClaims": [
-        "Final plenary result not yet reported at check time",
-        "State-count tallies are campaign estimates (98 SKR / 76 DroneXL)"
+        "US/Russia/Israel blocking attribution is journalistic (text names no state)",
+        "~95-state count is a journalistic estimate (SKR recorded 98 supporting-or-open)",
+        "Russia-observer-objection causation rests on secondary accounts"
       ],
       "dateLastChecked": "2026-11-27"
     },
@@ -2342,30 +2795,30 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-27"
     },
     {
-      "date": "2026-11-19",
-      "out": "DigitalToday (DART filing)",
-      "ttl": "Korea signs five-year KRW 6.31B programme for jam-proof AESA-radar-guided interceptor drones",
-      "sum": "[Official regulatory disclosure (SensorView DART filing, 18 Nov), single official channel; no KRIT/DAPA release found] KRIT (under DAPA) signed an agreement making SensorView lead research institution for an X-band AESA-radar counter-drone project under the Defense Innovation Company Support Program: five years (1 Nov 2026-31 Oct 2031), KRW 6,311,741,000 total with KRW 4.8B government-funded. The system is to detect and track threat drones and guide interceptor drones without communications links or GPS — a stated programme objective, not demonstrated capability — removing the jamming-vulnerable RF/GNSS dependencies of current interceptor kill chains.",
+      "date": "2026-11-20",
+      "out": "UNODA / Geneva Solutions",
+      "ttl": "CCW Seventh RevCon closes with no agreed LAWS outcome yet reported after week-long Russian procedural blockade",
+      "sum": "[Primary UNODA documents + editorially distinct press; final outcome unconfirmed at writing — re-check next sweep] The Seventh CCW Review Conference (Geneva, 16-20 Nov, president Amb Julien Thöni, confirmed by acclamation) was scheduled to close 20 Nov with no agreed outcome on autonomous weapons yet reported: the draft final document circulated 19 Nov (CCW/CONF.VII/CRP.1/Rev.1) still carries Decision 1 on LAWS as an empty bracketed placeholder and records (para 16) that parties could not adopt the agenda or rules of procedure after Russia blocked both from day one over EU/observer speaking rights, forcing all LAWS work into informal consultations. Three options contested the week: the presidency draft mandating the GGE to negotiate a new Protocol building on the 2026 'elements of an instrument' (15 days/year, draft Protocol due to the 2028 Meeting of High Contracting Parties); a Mexico-led seven-state proposal for 25 negotiating days in 2027; and a US paper for five more years of non-binding work. Stop Killer Robots' mid-conference tally counted 98 states supporting or open to a protocol-negotiation mandate (DroneXL counted 76 favouring negotiations at tabling), with the US and Russia the holdouts under the consensus rule; the UN Secretary-General and ICRC urged a binding instrument. NGOs flagged CCW Article 8 or a UNGA route as fallbacks. [Resolved 27 Nov] The final plenary adopted CCW/CONF.VII/CRP.1/Rev.3 in the early hours of 21 Nov — see the 21 Nov item for the settled mandate; this preview item is retained as the record of the blockade week.",
       "tech": [
-        "robo"
+        "ai"
       ],
-      "pf": "P5",
-      "desk": "APAC",
-      "url": "https://seoulz.com/news/sensorview-lead-aesa-radar-based-counter-drone-r-d-under-krit-program",
+      "pf": "P4",
+      "desk": "EU",
+      "url": "https://meetings.unoda.org/ccw-revcon/convention-on-certain-conventional-weapons-seventh-review-conference-2026",
       "f": "verified",
-      "note": "Radar-commanded, RF/GPS-independent interceptor guidance addresses exactly the EW-survivability gap Russia's Shahed-mounted jammers exposed — a design approach to track for the layered counter-drone architecture.",
-      "serial": "D-1",
+      "note": "Singapore is a credentialed CCW party and co-author (with Belgium, France, Germany) of a middle-path code-of-conduct proposal. Whether human-control rules arrive as a binding protocol by 2028, non-binding measures, or nothing sets the ROE and assurance baseline for Army autonomy. Flagged: outcome pending — re-check first thing next sweep.",
+      "serial": "S-1",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
-      "corroborated": false,
+      "corroborated": true,
       "confidence": "medium",
-      "primarySourceUrl": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=716489",
+      "primarySourceUrl": "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-SeventhReview_Conference_(2026)/CCW-CONF.VII-CRP.1-Rev.1_Draft_Final_Document.pdf",
       "unverifiedClaims": [
-        "Budget figures rest on the company's own filing",
-        "Capability is an objective, not demonstrated"
+        "Final plenary result not yet reported at check time",
+        "State-count tallies are campaign estimates (98 SKR / 76 DroneXL)"
       ],
-      "dateLastChecked": "2026-11-20"
+      "dateLastChecked": "2026-11-27"
     },
     {
       "date": "2026-11-19",
@@ -2393,29 +2846,105 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-20"
     },
     {
-      "date": "2026-11-18",
-      "out": "Korea JoongAng Daily / Yonhap",
-      "ttl": "Hanwha Systems wins first US radar order: counter-drone AESA paired with Rebellion Industries Sensor OS",
-      "sum": "[Single Hanwha announcement relayed across many outlets; no counterparty statement located] Hanwha Systems announced (18 Nov) its first US radar order — its second US export overall, after digital avionics to Boeing: short-range AESA radars for New York firm Rebellion Industries, delivery by early 2027 under a pilot project (value and quantities undisclosed). The companies will combine Hanwha's radar (company-claimed 10 km-class detection and AI-based bird/drone discrimination) with Rebellion's Sensor OS into a counter-drone system for military and civilian use, aimed at protecting US critical infrastructure including refineries, data centres and stadiums.",
+      "date": "2026-11-19",
+      "out": "DigitalToday (DART filing)",
+      "ttl": "Korea signs five-year KRW 6.31B programme for jam-proof AESA-radar-guided interceptor drones",
+      "sum": "[Official regulatory disclosure (SensorView DART filing, 18 Nov), single official channel; no KRIT/DAPA release found] KRIT (under DAPA) signed an agreement making SensorView lead research institution for an X-band AESA-radar counter-drone project under the Defense Innovation Company Support Program: five years (1 Nov 2026-31 Oct 2031), KRW 6,311,741,000 total with KRW 4.8B government-funded. The system is to detect and track threat drones and guide interceptor drones without communications links or GPS — a stated programme objective, not demonstrated capability — removing the jamming-vulnerable RF/GNSS dependencies of current interceptor kill chains.",
       "tech": [
         "robo"
       ],
       "pf": "P5",
       "desk": "APAC",
-      "url": "https://www.koreajoongangdaily.com/business/hanwha-systems-secures-first-us-radar-order/12978644",
+      "url": "https://seoulz.com/news/sensorview-lead-aesa-radar-based-counter-drone-r-d-under-krit-program",
       "f": "verified",
-      "note": "A proven Korean C-UAS sensor entering the US market signals a maturing, accessible regional supply base for the detection layer — a pilot order, not yet a production contract.",
+      "note": "Radar-commanded, RF/GPS-independent interceptor guidance addresses exactly the EW-survivability gap Russia's Shahed-mounted jammers exposed — a design approach to track for the layered counter-drone architecture.",
       "serial": "D-1",
       "saved": false,
       "flagged": false,
-      "sourceType": "syndicated",
+      "sourceType": "official",
       "corroborated": false,
       "confidence": "medium",
+      "primarySourceUrl": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=716489",
+      "unverifiedClaims": [
+        "Budget figures rest on the company's own filing",
+        "Capability is an objective, not demonstrated"
+      ],
+      "dateLastChecked": "2026-11-20"
+    },
+    {
+      "date": "2026-11-18",
+      "out": "CRS (IN12757)",
+      "ttl": "CRS frames the AUTOWARCOM decision for Congress: Senate RASCOM provision vs silent House bill",
+      "sum": "[Official CRS product, independently corroborated by June-November trade coverage] CRS Insight IN12757 (18 Nov) lays out the legislative state of the four-star Autonomous Warfare Command Hegseth's 30 Sep memo directed Project Agincourt/DRPM-UxS to stand up by 1 Oct 2027. The SASC-reported FY27 NDAA (S.4784) Sec 917 would permissively authorise ('may') a 'US Robotic and Autonomous Systems Command' with service component commands, dedicated career pipelines, operational test and evaluation authorities and acquisition authority capped at $20M per contract — excluding space, autonomous cyber, NC3, missile warning and Integrated Tactical Warning and Attack Assessment; the House-passed H.R.8800 contains no equivalent. CRS notes Congress may enact the Senate provision, the DoD proposal, or an amended version, and flags that DoD has not specified which 'service-like' manpower, budget and acquisition authorities it will seek. No commander has been nominated.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "X",
+      "desk": "US",
+      "url": "https://www.everycrsreport.com/reports/IN12757.html",
+      "f": "verified",
+      "note": "The clearest single document on how the US is choosing to organise, fund and bound a dedicated autonomy command — authority trade-offs (acquisition caps, career pipelines, excluded mission sets) are direct reference points for autonomy-organisation design. Clears part of the Agincourt verification debt: the legislative state is now independently documented.",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.congress.gov/crs-product/IN12757",
+      "unverifiedClaims": [],
+      "dateLastChecked": "2026-11-20"
+    },
+    {
+      "date": "2026-11-18",
+      "out": "Kyiv Post",
+      "ttl": "Ukrainian MP: Russia flight-testing 1,000 km/h jet Geran-6 as Geran-4/5 output hits ~4,000 a month",
+      "sum": "[Unverified intelligence claim — single MP interview citing Ukrainian intelligence; no independent confirmation] MP Fedir Venislavskyi (parliamentary national security, defence and intelligence committee) said (18 Nov) Russia is conducting experimental test flights of a jet-powered Geran-6 strike drone reaching up to 1,000 km/h with a large warhead — speeds comparable to a Kalibr cruise missile — assessing that at ~800 km/h-plus, kinetic drone-on-drone intercepts become impractical, leaving SAMs and fighters as effective counters (his own assessment). HUR October data (same single channel) puts Russian monthly production of jet-powered Geran-4/5 at ~4,000 units, twice reported Geran-2 output. [Re-checked 27 Nov — still-single-channel] Only attributed source remains MP Venislavskyi's 18 Nov interview (future-tense 'would be capable'). A 22 Nov analysis assesses the claim unproven - no test measurements or recovered specimen, low confidence in a distinct Geran-6, and possible conflation with HUR's 9 Nov Geran-5/K5-K figures. Adjacent: Forbes (26 Nov) reports first laser shoot-down of a jet-powered Shahed-type drone (single Ukrainian-adviser/company sourcing). Action: Keep flagged unverified; add possible-conflation note; watch for wreckage teardown or official technical release naming Geran-6. [Re-checked 4 Dec — flag retained] Still only the 18 Nov MP statement; no teardown, footage or telemetry; follow-on coverage traces to the same statement or unverified Russian Telegram specs; the Geran-5/K5-K conflation risk stands.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "EU",
+      "url": "https://www.kyivpost.com/post/90487",
+      "f": "verified",
+      "note": "If confirmed, a 1,000 km/h OWA drone collapses interceptor-drone cost-exchange entirely. Flagged: carry only as an unverified intelligence claim; watch for teardown or independent confirmation.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "single-secondary",
+      "corroborated": false,
+      "confidence": "low",
       "primarySourceUrl": "",
       "unverifiedClaims": [
-        "Value/quantities undisclosed",
-        "Performance figures are company claims",
-        "No Rebellion statement located"
+        "Geran-6 existence and 1,000 km/h speed (single MP citing intelligence)",
+        "800 km/h intercept threshold (his assessment)",
+        "~4,000/month production (single channel)"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-18",
+      "out": "France24 / Ukrainska Pravda / FDD LWJ",
+      "ttl": "Banderol, Dan-T and Filin: Russia industrialises sub-$100k quasi-cruise-missiles between drone and cruise-missile tiers",
+      "sum": "[Corroborated by editorially distinct outlets; individual figures single-channel as noted] France24 (18 Nov), corroborated by Ukrainska Pravda and FDD Long War Journal reporting, details Russia's new tier of cheap jet-powered munitions between Shahed-type drones and cruise missiles: Kronshtadt's Banderol (~500 km range, $50,000-100,000 analyst-estimated vs ~$2M for a Kh-101, Chinese-made Swiwin SW800Pro motor sold online, Kometa anti-jam antenna, air-launchable from Orion), Rostec's Dan-T (claimed 35% cheaper than Banderol — single Militarnyi report; some sources describe it as a reworked Dan-M target drone), and the ground-launched Filin, in which Ukrainian intelligence identified 81 components — 35 US-made and 22 Chinese, with a Chinese INS (single channel). Ukraine's Air Force spokesman says ~60% of new jet-powered drones are intercepted versus 90-95% of older types (via FT), and a CSIS analyst notes one such weapon can consume three interceptor drones.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "EU",
+      "url": "https://www.france24.com/en/europe/20261118-russia-new-low-cost-munitions-threat-ukraine",
+      "f": "verified",
+      "note": "An adversary industrialising sub-$100k anti-jam standoff munitions faster than defenders can scale interceptors — the cost-exchange problem island air defence must assume by the early 2030s, now a produced family, not a prototype.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "Unit costs are analyst estimates",
+        "Dan-T cheaper claim single report",
+        "Filin component breakdown single channel"
       ],
       "dateLastChecked": "2026-11-20"
     },
@@ -2447,156 +2976,54 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-18",
-      "out": "France24 / Ukrainska Pravda / FDD LWJ",
-      "ttl": "Banderol, Dan-T and Filin: Russia industrialises sub-$100k quasi-cruise-missiles between drone and cruise-missile tiers",
-      "sum": "[Corroborated by editorially distinct outlets; individual figures single-channel as noted] France24 (18 Nov), corroborated by Ukrainska Pravda and FDD Long War Journal reporting, details Russia's new tier of cheap jet-powered munitions between Shahed-type drones and cruise missiles: Kronshtadt's Banderol (~500 km range, $50,000-100,000 analyst-estimated vs ~$2M for a Kh-101, Chinese-made Swiwin SW800Pro motor sold online, Kometa anti-jam antenna, air-launchable from Orion), Rostec's Dan-T (claimed 35% cheaper than Banderol — single Militarnyi report; some sources describe it as a reworked Dan-M target drone), and the ground-launched Filin, in which Ukrainian intelligence identified 81 components — 35 US-made and 22 Chinese, with a Chinese INS (single channel). Ukraine's Air Force spokesman says ~60% of new jet-powered drones are intercepted versus 90-95% of older types (via FT), and a CSIS analyst notes one such weapon can consume three interceptor drones.",
+      "out": "Korea JoongAng Daily / Yonhap",
+      "ttl": "Hanwha Systems wins first US radar order: counter-drone AESA paired with Rebellion Industries Sensor OS",
+      "sum": "[Single Hanwha announcement relayed across many outlets; no counterparty statement located] Hanwha Systems announced (18 Nov) its first US radar order — its second US export overall, after digital avionics to Boeing: short-range AESA radars for New York firm Rebellion Industries, delivery by early 2027 under a pilot project (value and quantities undisclosed). The companies will combine Hanwha's radar (company-claimed 10 km-class detection and AI-based bird/drone discrimination) with Rebellion's Sensor OS into a counter-drone system for military and civilian use, aimed at protecting US critical infrastructure including refineries, data centres and stadiums.",
       "tech": [
         "robo"
       ],
-      "pf": "P2",
-      "desk": "EU",
-      "url": "https://www.france24.com/en/europe/20261118-russia-new-low-cost-munitions-threat-ukraine",
-      "f": "verified",
-      "note": "An adversary industrialising sub-$100k anti-jam standoff munitions faster than defenders can scale interceptors — the cost-exchange problem island air defence must assume by the early 2030s, now a produced family, not a prototype.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "Unit costs are analyst estimates",
-        "Dan-T cheaper claim single report",
-        "Filin component breakdown single channel"
-      ],
-      "dateLastChecked": "2026-11-20"
-    },
-    {
-      "date": "2026-11-18",
-      "out": "Kyiv Post",
-      "ttl": "Ukrainian MP: Russia flight-testing 1,000 km/h jet Geran-6 as Geran-4/5 output hits ~4,000 a month",
-      "sum": "[Unverified intelligence claim — single MP interview citing Ukrainian intelligence; no independent confirmation] MP Fedir Venislavskyi (parliamentary national security, defence and intelligence committee) said (18 Nov) Russia is conducting experimental test flights of a jet-powered Geran-6 strike drone reaching up to 1,000 km/h with a large warhead — speeds comparable to a Kalibr cruise missile — assessing that at ~800 km/h-plus, kinetic drone-on-drone intercepts become impractical, leaving SAMs and fighters as effective counters (his own assessment). HUR October data (same single channel) puts Russian monthly production of jet-powered Geran-4/5 at ~4,000 units, twice reported Geran-2 output. [Re-checked 27 Nov — still-single-channel] Only attributed source remains MP Venislavskyi's 18 Nov interview (future-tense 'would be capable'). A 22 Nov analysis assesses the claim unproven - no test measurements or recovered specimen, low confidence in a distinct Geran-6, and possible conflation with HUR's 9 Nov Geran-5/K5-K figures. Adjacent: Forbes (26 Nov) reports first laser shoot-down of a jet-powered Shahed-type drone (single Ukrainian-adviser/company sourcing). Action: Keep flagged unverified; add possible-conflation note; watch for wreckage teardown or official technical release naming Geran-6.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P2",
-      "desk": "EU",
-      "url": "https://www.kyivpost.com/post/90487",
-      "f": "verified",
-      "note": "If confirmed, a 1,000 km/h OWA drone collapses interceptor-drone cost-exchange entirely. Flagged: carry only as an unverified intelligence claim; watch for teardown or independent confirmation.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": true,
-      "sourceType": "single-secondary",
-      "corroborated": false,
-      "confidence": "low",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "Geran-6 existence and 1,000 km/h speed (single MP citing intelligence)",
-        "800 km/h intercept threshold (his assessment)",
-        "~4,000/month production (single channel)"
-      ],
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-11-18",
-      "out": "CRS (IN12757)",
-      "ttl": "CRS frames the AUTOWARCOM decision for Congress: Senate RASCOM provision vs silent House bill",
-      "sum": "[Official CRS product, independently corroborated by June-November trade coverage] CRS Insight IN12757 (18 Nov) lays out the legislative state of the four-star Autonomous Warfare Command Hegseth's 30 Sep memo directed Project Agincourt/DRPM-UxS to stand up by 1 Oct 2027. The SASC-reported FY27 NDAA (S.4784) Sec 917 would permissively authorise ('may') a 'US Robotic and Autonomous Systems Command' with service component commands, dedicated career pipelines, operational test and evaluation authorities and acquisition authority capped at $20M per contract — excluding space, autonomous cyber, NC3, missile warning and Integrated Tactical Warning and Attack Assessment; the House-passed H.R.8800 contains no equivalent. CRS notes Congress may enact the Senate provision, the DoD proposal, or an amended version, and flags that DoD has not specified which 'service-like' manpower, budget and acquisition authorities it will seek. No commander has been nominated.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "X",
-      "desk": "US",
-      "url": "https://www.everycrsreport.com/reports/IN12757.html",
-      "f": "verified",
-      "note": "The clearest single document on how the US is choosing to organise, fund and bound a dedicated autonomy command — authority trade-offs (acquisition caps, career pipelines, excluded mission sets) are direct reference points for autonomy-organisation design. Clears part of the Agincourt verification debt: the legislative state is now independently documented.",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.congress.gov/crs-product/IN12757",
-      "unverifiedClaims": [],
-      "dateLastChecked": "2026-11-20"
-    },
-    {
-      "date": "2026-11-17",
-      "out": "Breaking Defense",
-      "ttl": "Army 'manufacturing rodeo': solicitation for $3,000 one-way attack drones, 400 builds by March, path to 10,000",
-      "sum": "[Primary-media report of an official solicitation] The US Army kicked off its 'manufacturing rodeo' (16-17 Nov solicitation) to stress-test the small-drone industrial base: vendors receive government-furnished kits and must deliver 400 one-way-attack drone builds by March at a ~$3,000 price point, with a Feb-Mar delivery gauntlet, priced follow-on contracts scaling to 10,000 drones, and CONUS-only parts audits. A deliberate test of whether US industry can mass-produce attritable drones at Ukraine/Gauntlet-class price points under supply-chain provenance constraints. [Re-checked 27 Nov — no-change] No awards through 27 Nov; responses closed 19 Nov. Solicitation detail: 400 Group 1 OWA drones + 20 ground stations, $3,000 cap with BOM verification, 10% due 15 Feb 2027, full batch 1 Mar, options to 10,000 for Gauntlet III (March) performers; co-production at Rock Island and Tobyhanna. Action: Keep awards-wanted open; re-check ahead of the 15 Feb early-delivery milestone.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "X",
-      "desk": "US",
-      "url": "https://breakingdefense.com/2026/11/army-kicks-off-manufacturing-rodeo-with-focus-on-small-drones/",
-      "f": "verified",
-      "note": "Acquisition-reform marker: demand-aggregated attritable-drone buying is moving from CENTCOM deliveries to industrial-base stress-testing with provenance audits — the model to watch for any Army attritable-munitions line.",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "Price point and volumes per the solicitation as reported; award outcomes pending"
-      ],
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-11-17",
-      "out": "AEI/ISW China-Taiwan Update",
-      "ttl": "PLA 'Iron Triangle' layered counter-drone concept and grassroots autonomy experimentation — with a diffusion gap",
-      "sum": "[Think-tank analysis of PLA state media; underlying CCTV reports (4 Oct / ~13 Oct and 9 Nov) pre-date the window — the in-window event is the 17 Nov analysis; capability claims are single-channel state media] The AEI/ISW China-Taiwan Update synthesises new PLA counter-drone detail: a CCTV report describes an 'Iron Triangle' concept combining hard-kill and soft-kill with redundant detection via early-warning drones, helicopters and fixed-wing aircraft against low-altitude swarms, and a 9 Nov CCTV report says an infantry battalion made counter-drone training mandatory for all personnel. The update documents battalion- and brigade-level experimentation with unmanned-systems procedures, reports some PLA elements' interest in Russia's Rubikon Center for Advanced Unmanned Technologies (analyst assessment), and assesses the PLA 'does not appear to have' a force-wide body to spread lower-level innovations.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P2",
+      "pf": "P5",
       "desk": "APAC",
-      "url": "https://www.aei.org/commentary/china-taiwan-update-november-17-2026/",
+      "url": "https://www.koreajoongangdaily.com/business/hanwha-systems-secures-first-us-radar-order/12978644",
       "f": "verified",
-      "note": "Benchmarks how fast the PLA is institutionalising layered C-UAS and bottom-up drone adaptation — and where its diffusion machinery lags: the gap between unit-level innovation and force-wide spread is itself an exploitable net-assessment finding.",
-      "serial": "W-4",
+      "note": "A proven Korean C-UAS sensor entering the US market signals a maturing, accessible regional supply base for the detection layer — a pilot order, not yet a production contract.",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
-      "sourceType": "single-secondary",
-      "corroborated": true,
+      "sourceType": "syndicated",
+      "corroborated": false,
       "confidence": "medium",
-      "primarySourceUrl": "https://www.aei.org/commentary/china-taiwan-update-november-17-2026/",
+      "primarySourceUrl": "",
       "unverifiedClaims": [
-        "All PLA capability claims rest on CCTV/81.cn",
-        "Rubikon interest is an analyst read",
-        "Diffusion-gap assessment is hedged analysis"
+        "Value/quantities undisclosed",
+        "Performance figures are company claims",
+        "No Rebellion statement located"
       ],
       "dateLastChecked": "2026-11-20"
     },
     {
       "date": "2026-11-17",
-      "out": "Saronic / DIU (via Ocean News, Defense Daily)",
-      "ttl": "DIU prototype OTA to Saronic for autonomous beachable resupply vessel; Rudder and Sea Machines in parallel",
-      "sum": "[Corroborated: Saronic's 16 Nov OTA announcement plus DIU's 9 Nov three-way selection (pre-window) reported by distinct outlets] The Defense Innovation Unit awarded Saronic Technologies a prototype OTA for the Autonomous Low Profile Vessel: a beachable uncrewed connector required to carry at least 18,000 lb (8,200 kg) of any supply class, ship-to-ship and direct-to-beach, for dispersed Marine littoral forces; the OTA also funds government testing and USMC planning for operating, manning, training and sustaining the craft. DIU selected Rudder Industries and Sea Machines Robotics for parallel ALPV prototypes. Contract values, vessel counts and schedules undisclosed.",
+      "out": "UK MOD (gov.uk)",
+      "ttl": "UK buys hundreds of drones and EW kit for 4th Light Brigade in Estonia under GBP 25M rapid-procurement package",
+      "sum": "[Official MOD announcement, single government channel — no types or quantities disclosed] The UK MOD announced (17 Nov) a GBP 25M package, drawn from a GBP 50M Defence Investment Plan allocation and delivered through rapid-procurement vehicle Project RAPSTONE, to equip 4th Light Brigade in Estonia by April 2027: hundreds of one-way-attack and FPV drones, a doubling of the brigade's ISR drones, body-worn and vehicle-mounted counter-drone EW, additional counter-drone shotguns, multi-spectral camouflage and lightweight 4x4s. The Defence Secretary and CGS framed it as hardening NATO's eastern flank.",
       "tech": [
-        "robo"
+        "robo",
+        "dews"
       ],
-      "pf": "P7",
-      "desk": "US",
-      "url": "https://bairdmaritime.com/security/naval/unmanned-naval-systems/saronic-wins-autonomous-resupply-vessel",
+      "pf": "P5",
+      "desk": "EU",
+      "url": "https://www.gov.uk/government/news/army-buys-hundreds-more-drones-and-electronic-warfare-kit-in-25-million-boost-to-strengthen-britains-defences-on-natos-eastern-flank",
       "f": "verified",
-      "note": "Autonomous beachable connectors for contested littoral resupply map directly onto the archipelagic sustainment problem — and the OTA funds manning/training/support concepts, not just the platform.",
-      "serial": "W-2",
+      "note": "A worked example of a peer army fielding a complete brigade-level drone/counter-drone/EW layer on a fixed 18-month clock through a rapid-procurement pathway.",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
-      "corroborated": true,
-      "confidence": "medium",
-      "primarySourceUrl": "https://oceannews.com/news/defense/saronic-wins-diu-contract-to-deliver-autonomous-low-profile-vessel-for-marine-corps-logistics/",
+      "corroborated": false,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.gov.uk/government/news/army-buys-hundreds-more-drones-and-electronic-warfare-kit-in-25-million-boost-to-strengthen-britains-defences-on-natos-eastern-flank",
       "unverifiedClaims": [
-        "18,000 lb is the solicitation requirement, not demonstrated capability",
-        "Values and schedules undisclosed"
+        "All equipment specifics rest on the MOD release"
       ],
       "dateLastChecked": "2026-11-20"
     },
@@ -2629,27 +3056,155 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-17",
-      "out": "UK MOD (gov.uk)",
-      "ttl": "UK buys hundreds of drones and EW kit for 4th Light Brigade in Estonia under GBP 25M rapid-procurement package",
-      "sum": "[Official MOD announcement, single government channel — no types or quantities disclosed] The UK MOD announced (17 Nov) a GBP 25M package, drawn from a GBP 50M Defence Investment Plan allocation and delivered through rapid-procurement vehicle Project RAPSTONE, to equip 4th Light Brigade in Estonia by April 2027: hundreds of one-way-attack and FPV drones, a doubling of the brigade's ISR drones, body-worn and vehicle-mounted counter-drone EW, additional counter-drone shotguns, multi-spectral camouflage and lightweight 4x4s. The Defence Secretary and CGS framed it as hardening NATO's eastern flank.",
+      "out": "Saronic / DIU (via Ocean News, Defense Daily)",
+      "ttl": "DIU prototype OTA to Saronic for autonomous beachable resupply vessel; Rudder and Sea Machines in parallel",
+      "sum": "[Corroborated: Saronic's 16 Nov OTA announcement plus DIU's 9 Nov three-way selection (pre-window) reported by distinct outlets] The Defense Innovation Unit awarded Saronic Technologies a prototype OTA for the Autonomous Low Profile Vessel: a beachable uncrewed connector required to carry at least 18,000 lb (8,200 kg) of any supply class, ship-to-ship and direct-to-beach, for dispersed Marine littoral forces; the OTA also funds government testing and USMC planning for operating, manning, training and sustaining the craft. DIU selected Rudder Industries and Sea Machines Robotics for parallel ALPV prototypes. Contract values, vessel counts and schedules undisclosed.",
       "tech": [
-        "robo",
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://bairdmaritime.com/security/naval/unmanned-naval-systems/saronic-wins-autonomous-resupply-vessel",
+      "f": "verified",
+      "note": "Autonomous beachable connectors for contested littoral resupply map directly onto the archipelagic sustainment problem — and the OTA funds manning/training/support concepts, not just the platform.",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "https://oceannews.com/news/defense/saronic-wins-diu-contract-to-deliver-autonomous-low-profile-vessel-for-marine-corps-logistics/",
+      "unverifiedClaims": [
+        "18,000 lb is the solicitation requirement, not demonstrated capability",
+        "Values and schedules undisclosed"
+      ],
+      "dateLastChecked": "2026-11-20"
+    },
+    {
+      "date": "2026-11-17",
+      "out": "AEI/ISW China-Taiwan Update",
+      "ttl": "PLA 'Iron Triangle' layered counter-drone concept and grassroots autonomy experimentation — with a diffusion gap",
+      "sum": "[Think-tank analysis of PLA state media; underlying CCTV reports (4 Oct / ~13 Oct and 9 Nov) pre-date the window — the in-window event is the 17 Nov analysis; capability claims are single-channel state media] The AEI/ISW China-Taiwan Update synthesises new PLA counter-drone detail: a CCTV report describes an 'Iron Triangle' concept combining hard-kill and soft-kill with redundant detection via early-warning drones, helicopters and fixed-wing aircraft against low-altitude swarms, and a 9 Nov CCTV report says an infantry battalion made counter-drone training mandatory for all personnel. The update documents battalion- and brigade-level experimentation with unmanned-systems procedures, reports some PLA elements' interest in Russia's Rubikon Center for Advanced Unmanned Technologies (analyst assessment), and assesses the PLA 'does not appear to have' a force-wide body to spread lower-level innovations.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "APAC",
+      "url": "https://www.aei.org/commentary/china-taiwan-update-november-17-2026/",
+      "f": "verified",
+      "note": "Benchmarks how fast the PLA is institutionalising layered C-UAS and bottom-up drone adaptation — and where its diffusion machinery lags: the gap between unit-level innovation and force-wide spread is itself an exploitable net-assessment finding.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "single-secondary",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "https://www.aei.org/commentary/china-taiwan-update-november-17-2026/",
+      "unverifiedClaims": [
+        "All PLA capability claims rest on CCTV/81.cn",
+        "Rubikon interest is an analyst read",
+        "Diffusion-gap assessment is hedged analysis"
+      ],
+      "dateLastChecked": "2026-11-20"
+    },
+    {
+      "date": "2026-11-17",
+      "out": "Breaking Defense",
+      "ttl": "Army 'manufacturing rodeo': solicitation for $3,000 one-way attack drones, 400 builds by March, path to 10,000",
+      "sum": "[Primary-media report of an official solicitation] The US Army kicked off its 'manufacturing rodeo' (16-17 Nov solicitation) to stress-test the small-drone industrial base: vendors receive government-furnished kits and must deliver 400 one-way-attack drone builds by March at a ~$3,000 price point, with a Feb-Mar delivery gauntlet, priced follow-on contracts scaling to 10,000 drones, and CONUS-only parts audits. A deliberate test of whether US industry can mass-produce attritable drones at Ukraine/Gauntlet-class price points under supply-chain provenance constraints. [Re-checked 27 Nov — no-change] No awards through 27 Nov; responses closed 19 Nov. Solicitation detail: 400 Group 1 OWA drones + 20 ground stations, $3,000 cap with BOM verification, 10% due 15 Feb 2027, full batch 1 Mar, options to 10,000 for Gauntlet III (March) performers; co-production at Rock Island and Tobyhanna. Action: Keep awards-wanted open; re-check ahead of the 15 Feb early-delivery milestone.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "X",
+      "desk": "US",
+      "url": "https://breakingdefense.com/2026/11/army-kicks-off-manufacturing-rodeo-with-focus-on-small-drones/",
+      "f": "verified",
+      "note": "Acquisition-reform marker: demand-aggregated attritable-drone buying is moving from CENTCOM deliveries to industrial-base stress-testing with provenance audits — the model to watch for any Army attritable-munitions line.",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "Price point and volumes per the solicitation as reported; award outcomes pending"
+      ],
+      "dateLastChecked": "2026-11-27"
+    },
+    {
+      "date": "2026-11-17",
+      "out": "gpsworld.com",
+      "ttl": "Space Force pairs commercial LEO satcom with alternative PNT in $64M Eutelsat Warrior Plans award",
+      "sum": "[Recovered late — announced 17 Nov (sole-source selection ~June 2026) and missed by earlier sweeps; date corrected to the announcement.] [Corroborated — single-secondary, high confidence] Reported 30 Nov, the US Space Force Commercial Satellite Communications Office awarded Eutelsat Network Solutions (OneWeb Technologies) a two-year contract with a ceiling up to $64.46M under the Warrior Plans initiative: OneWeb LEO airtime, rapidly deployable terminals, technical support and - notably - alternative positioning, navigation and timing services for approved DoD users. The pairing is explicitly framed as redundant communications paths and backup timing where GPS and conventional links face jamming or denial; PNT provider and terminal quantities undisclosed. [Verification corrections: Announced 17 Nov 2026, awarded sole-source ~June 2026 as the second Warrior Plans task order; 'more than $60M over two years' per the company, $64.46M ceiling with ~$6.1M initially committed per procurement records.]",
+      "tech": [
+        "data"
+      ],
+      "pf": "P3",
+      "desk": "US",
+      "url": "https://www.gpsworld.com/u-s-space-force-awards-csco-contract-to-eutelsat-network-solutions-to-support-warrior-plans-initiative/",
+      "f": "verified",
+      "note": "Contracting commercial LEO connectivity and alternative PNT as one resilience package - a model for assured communications and timing in a jammed or GPS-denied theatre, and a counterweight to single-provider dependence.",
+      "serial": "D-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "single-secondary",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "PNT provider/technology and terminal quantities undisclosed",
+        "$64.46M is a ceiling from procurement records; company says 'more than $60M'"
+      ],
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-11-16",
+      "out": "DroneXL / UNODA WP.2",
+      "ttl": "US working paper proposes five-year non-binding LAWS track in place of protocol negotiations",
+      "sum": "[Official working paper, corroborated by SKR analysis and distinct press] US working paper CCW/CONF.VII/WP.2 (dated 4 Nov, tabled at the Review Conference) proposes a five-year GGE mandate of 10 meeting days a year to draft a non-binding instrument by consensus: version 1.0 by 2029, updates in 2030-31, and a report to the 2031 Eighth Review Conference, expressly 'without prejudice' to a future protocol. It argues existing law of war already governs autonomous attacks, that 'autonomy is a capability' rather than a certain conventional weapon, that no one has shown such systems to be inherently indiscriminate, and that autonomous functions may reduce civilian risk, while a protocol would bind only ratifiers and fragment international law. This sets Washington beside Moscow against the clear majority of CCW parties backing protocol negotiations (76 states per DroneXL's count at tabling; 98 supporting-or-open per Stop Killer Robots' 19 Nov tally), though the US backed observer participation against Russia's procedural block.",
+      "tech": [
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://dronexl.co/2026/11/16/us-five-year-nonbinding-autonomous-weapons-geneva/",
+      "f": "verified",
+      "note": "The clearest current statement of US doctrine that assurance and existing IHL, not new treaty law, govern weapon autonomy — the standards framework the Army will most likely interoperate with when integrating US-origin autonomous systems.",
+      "serial": "S-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://docs.un.org/en/CCW/CONF.VII/WP.2",
+      "unverifiedClaims": [
+        "State-count figures are campaign/outlet tallies"
+      ],
+      "dateLastChecked": "2026-11-20"
+    },
+    {
+      "date": "2026-11-16",
+      "out": "DoW (war.gov)",
+      "ttl": "Seven HEL teams named for JIATF-401 Phase II directed-energy shoot-off at Dugway in mid-December",
+      "sum": "[Official release (announced 16-18 Nov), single-channel for the selection; pilot independently pre-reported by DefenseScoop] The Pentagon named seven teams selected from 13 white papers for Phase II of the directed-energy counter-UAS pilot (FY26-NDAA-mandated per secondary reporting): Allen Control Systems (BULLFROG HEL), Aurelius Systems (ARCHIMEDES), AeroVironment/BlueHalo (LOCUST X1), Kord Technologies (FIREFLY), Lockheed Martin/IPG Photonics (Crossbow), Thor Dynamics (LASER ARMOR) and Yrikka (TALOS drone-mounted HEL). Live-fire target vignettes begin by mid-December at Dugway Proving Ground, Utah (moved from Yuma per DefenseScoop), with vendors completing laser-safety certification and C2 integration through November. JIATF-401 director Brig Gen Matthew Ross: the event is structured so systems that perform 'can immediately result in a purchase order'.",
+      "tech": [
         "dews"
       ],
       "pf": "P5",
-      "desk": "EU",
-      "url": "https://www.gov.uk/government/news/army-buys-hundreds-more-drones-and-electronic-warfare-kit-in-25-million-boost-to-strengthen-britains-defences-on-natos-eastern-flank",
+      "desk": "US",
+      "url": "https://www.war.gov/News/Releases/Release/Article/4648762/department-of-war-invites-seven-industry-teams-to-participate-in-phase-ii-direc/",
       "f": "verified",
-      "note": "A worked example of a peer army fielding a complete brigade-level drone/counter-drone/EW layer on a fixed 18-month clock through a rapid-procurement pathway.",
+      "note": "Will generate rare like-for-like live-fire performance data across seven counter-UAS lasers — and demonstrates a buy-on-performance acquisition model worth mirroring for directed-energy evaluations. December results are a priority watch item.",
       "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
       "corroborated": false,
       "confidence": "high",
-      "primarySourceUrl": "https://www.gov.uk/government/news/army-buys-hundreds-more-drones-and-electronic-warfare-kit-in-25-million-boost-to-strengthen-britains-defences-on-natos-eastern-flank",
+      "primarySourceUrl": "https://www.war.gov/News/Releases/Release/Article/4648762/department-of-war-invites-seven-industry-teams-to-participate-in-phase-ii-direc/",
       "unverifiedClaims": [
-        "All equipment specifics rest on the MOD release"
+        "Seven-team list and 13-paper count rest on the single DoW release"
       ],
       "dateLastChecked": "2026-11-20"
     },
@@ -2681,82 +3236,6 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-20"
     },
     {
-      "date": "2026-11-16",
-      "out": "DoW (war.gov)",
-      "ttl": "Seven HEL teams named for JIATF-401 Phase II directed-energy shoot-off at Dugway in mid-December",
-      "sum": "[Official release (announced 16-18 Nov), single-channel for the selection; pilot independently pre-reported by DefenseScoop] The Pentagon named seven teams selected from 13 white papers for Phase II of the directed-energy counter-UAS pilot (FY26-NDAA-mandated per secondary reporting): Allen Control Systems (BULLFROG HEL), Aurelius Systems (ARCHIMEDES), AeroVironment/BlueHalo (LOCUST X1), Kord Technologies (FIREFLY), Lockheed Martin/IPG Photonics (Crossbow), Thor Dynamics (LASER ARMOR) and Yrikka (TALOS drone-mounted HEL). Live-fire target vignettes begin by mid-December at Dugway Proving Ground, Utah (moved from Yuma per DefenseScoop), with vendors completing laser-safety certification and C2 integration through November. JIATF-401 director Brig Gen Matthew Ross: the event is structured so systems that perform 'can immediately result in a purchase order'.",
-      "tech": [
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://www.war.gov/News/Releases/Release/Article/4648762/department-of-war-invites-seven-industry-teams-to-participate-in-phase-ii-direc/",
-      "f": "verified",
-      "note": "Will generate rare like-for-like live-fire performance data across seven counter-UAS lasers — and demonstrates a buy-on-performance acquisition model worth mirroring for directed-energy evaluations. December results are a priority watch item.",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": false,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.war.gov/News/Releases/Release/Article/4648762/department-of-war-invites-seven-industry-teams-to-participate-in-phase-ii-direc/",
-      "unverifiedClaims": [
-        "Seven-team list and 13-paper count rest on the single DoW release"
-      ],
-      "dateLastChecked": "2026-11-20"
-    },
-    {
-      "date": "2026-11-16",
-      "out": "DroneXL / UNODA WP.2",
-      "ttl": "US working paper proposes five-year non-binding LAWS track in place of protocol negotiations",
-      "sum": "[Official working paper, corroborated by SKR analysis and distinct press] US working paper CCW/CONF.VII/WP.2 (dated 4 Nov, tabled at the Review Conference) proposes a five-year GGE mandate of 10 meeting days a year to draft a non-binding instrument by consensus: version 1.0 by 2029, updates in 2030-31, and a report to the 2031 Eighth Review Conference, expressly 'without prejudice' to a future protocol. It argues existing law of war already governs autonomous attacks, that 'autonomy is a capability' rather than a certain conventional weapon, that no one has shown such systems to be inherently indiscriminate, and that autonomous functions may reduce civilian risk, while a protocol would bind only ratifiers and fragment international law. This sets Washington beside Moscow against the clear majority of CCW parties backing protocol negotiations (76 states per DroneXL's count at tabling; 98 supporting-or-open per Stop Killer Robots' 19 Nov tally), though the US backed observer participation against Russia's procedural block.",
-      "tech": [
-        "ai"
-      ],
-      "pf": "P4",
-      "desk": "US",
-      "url": "https://dronexl.co/2026/11/16/us-five-year-nonbinding-autonomous-weapons-geneva/",
-      "f": "verified",
-      "note": "The clearest current statement of US doctrine that assurance and existing IHL, not new treaty law, govern weapon autonomy — the standards framework the Army will most likely interoperate with when integrating US-origin autonomous systems.",
-      "serial": "S-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://docs.un.org/en/CCW/CONF.VII/WP.2",
-      "unverifiedClaims": [
-        "State-count figures are campaign/outlet tallies"
-      ],
-      "dateLastChecked": "2026-11-20"
-    },
-    {
-      "date": "2026-11-15",
-      "out": "Jerusalem Post",
-      "ttl": "hiSky SmartLITE terminals on Ukrainian deep-strike drones: claim persists, still no official confirmation",
-      "sum": "[Low-confidence indicator — entire evidentiary chain traces to Russian military media claims and Russian-published crash photos; neither Ukrainian authorities nor hiSky confirm] The Jerusalem Post (15 Nov) reviewed claims that Ukraine is fitting hiSky SmartLITE satcom terminals to drones striking targets inside Russia: the claims trace to Russian military media relayed via Kyiv Post reporting (which added a Ukrainian research group's assessment of use as 'highly probable but not fully confirmed'). La Repubblica, working from the same Russian-published photos of a crashed drone, identified a SmartLITE device labelled 'Italian-made goods' with a production-plant address in Caserta province. Israeli export restrictions bar sales of offensively usable platforms to Ukraine. If real, a low-rate multi-constellation fallback for drone C2 under Starshield throttling. [Re-checked 27 Nov — still-single-channel] Babel.ua (18 Nov): claims originate with Russian military Telegram channels; Ukraine has not confirmed; Beskrestnov neither confirmed nor denied; hiSky's head declined comment. Handelsblatt got hiSky employees to confirm only that the company makes that terminal model; La Repubblica noted an Italian (Marcianise) production address on the label. Action: Keep Russian-sourced/unconfirmed; note the hiSky non-denial and production-address detail as partial hardware corroboration, not operational-use confirmation.",
-      "tech": [
-        "data"
-      ],
-      "pf": "P3",
-      "desk": "EU",
-      "url": "https://www.jpost.com/defense-and-tech/article-914912",
-      "f": "verified",
-      "note": "Registered as a caveated low-confidence indicator only: multi-constellation satcom as a degraded-mode drone C2 fallback is the capability question; the specific claim remains effectively single-channel.",
-      "serial": "D-2",
-      "saved": false,
-      "flagged": true,
-      "sourceType": "single-secondary",
-      "corroborated": false,
-      "confidence": "low",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "Operational use unconfirmed by Ukraine or hiSky",
-        "Identification works from Russian-published photos, not independently examined hardware"
-      ],
-      "dateLastChecked": "2026-11-27"
-    },
-    {
       "date": "2026-11-15",
       "out": "xTech / Janes / Army PIT",
       "ttl": "USARPAC ACE 27-01: five UGV makers win Army autonomous-resupply shoot-out; OTAs and 45-day operational assessments follow",
@@ -2782,29 +3261,30 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-27"
     },
     {
-      "date": "2026-11-13",
-      "out": "Militarnyi",
-      "ttl": "Ukraine hosts first scored UGV casualty-evacuation competition; 20 military and industry teams in Lviv region",
-      "sum": "[Single Ukrainian outlet, official event organisers] Ukraine held its first competition for evacuating wounded using UGVs (13 Nov, Lviv region), run by the Military Ombudsman and the Wild Family group: 20 Defense Forces and industry teams scored on mission planning, telemedicine-guided casualty recovery and obstacle driving, won by the 93rd Mechanized Brigade. A formalised, scored benchmark event for a task that two weeks earlier existed only as unit drills — converting combat improvisation into measurable standards.",
+      "date": "2026-11-15",
+      "out": "Jerusalem Post",
+      "ttl": "hiSky SmartLITE terminals on Ukrainian deep-strike drones: claim persists, still no official confirmation",
+      "sum": "[Low-confidence indicator — entire evidentiary chain traces to Russian military media claims and Russian-published crash photos; neither Ukrainian authorities nor hiSky confirm] The Jerusalem Post (15 Nov) reviewed claims that Ukraine is fitting hiSky SmartLITE satcom terminals to drones striking targets inside Russia: the claims trace to Russian military media relayed via Kyiv Post reporting (which added a Ukrainian research group's assessment of use as 'highly probable but not fully confirmed'). La Repubblica, working from the same Russian-published photos of a crashed drone, identified a SmartLITE device labelled 'Italian-made goods' with a production-plant address in Caserta province. Israeli export restrictions bar sales of offensively usable platforms to Ukraine. If real, a low-rate multi-constellation fallback for drone C2 under Starshield throttling. [Re-checked 27 Nov — still-single-channel] Babel.ua (18 Nov): claims originate with Russian military Telegram channels; Ukraine has not confirmed; Beskrestnov neither confirmed nor denied; hiSky's head declined comment. Handelsblatt got hiSky employees to confirm only that the company makes that terminal model; La Repubblica noted an Italian (Marcianise) production address on the label. Action: Keep Russian-sourced/unconfirmed; note the hiSky non-denial and production-address detail as partial hardware corroboration, not operational-use confirmation. [Re-checked 4 Dec — flag retained] Neither Ukrainian authorities nor hiSky confirm operational use; hiSky staff acknowledged to Handelsblatt only that the company makes the terminal model found — weak hardware corroboration, not operational-use confirmation.",
       "tech": [
-        "robo"
+        "data"
       ],
-      "pf": "P7",
+      "pf": "P3",
       "desk": "EU",
-      "url": "https://militarnyi.com/en/news/ukraine-first-competition-evacuating-wounded-using-ugvs/",
+      "url": "https://www.jpost.com/defense-and-tech/article-914912",
       "f": "verified",
-      "note": "A concrete, scored model for benchmarking autonomous casevac — directly emulatable as an Army experimentation event format alongside the US 45-day assessment model.",
-      "serial": "W-2",
+      "note": "Registered as a caveated low-confidence indicator only: multi-constellation satcom as a degraded-mode drone C2 fallback is the capability question; the specific claim remains effectively single-channel.",
+      "serial": "D-2",
       "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
+      "flagged": true,
+      "sourceType": "single-secondary",
       "corroborated": false,
-      "confidence": "medium",
+      "confidence": "low",
       "primarySourceUrl": "",
       "unverifiedClaims": [
-        "Event details from the single Militarnyi report of organisers' statements"
+        "Operational use unconfirmed by Ukraine or hiSky",
+        "Identification works from Russian-published photos, not independently examined hardware"
       ],
-      "dateLastChecked": "2026-11-20"
+      "dateLastChecked": "2026-12-04"
     },
     {
       "date": "2026-11-13",
@@ -2832,28 +3312,53 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-20"
     },
     {
-      "date": "2026-11-12",
-      "out": "Engadget / multiple",
-      "ttl": "Zelensky: Starshield throttled along entire front for days, blinding interceptor drones chasing jet-powered Shaheds",
-      "sum": "[Corroborated event — CBS, WSJ, Reuters, Kyiv Independent, TWZ with distinct sourcing; technical specifics are Ukrainian claims] Zelensky said (12 Nov) Starshield, Starlink's military service, suffered several days of systematic speed restrictions along the entire front line and over occupied territory, with terminals moving faster than 161 km/h losing connection — too slow for interceptor drones chasing jet-powered Shaheds approaching 500 km/h; he said some Russian strikes got through as a result and Ukraine's military ruled out random error. An earlier throttling ran 14-24 Oct and was lifted after political intervention; accounts of who ordered it diverge — Reuters reports an order from inside the White House, WSJ/CBS report Musk personally decided after conversations with administration officials, which Trump denies; Musk said Starshield is owned and controlled by the US government and limits are ultimately a presidential decision, separately alleging Ukraine violated terms of service (uncorroborated). No SpaceX or US-government confirmation of the technical restrictions.",
+      "date": "2026-11-13",
+      "out": "Militarnyi",
+      "ttl": "Ukraine hosts first scored UGV casualty-evacuation competition; 20 military and industry teams in Lviv region",
+      "sum": "[Single Ukrainian outlet, official event organisers] Ukraine held its first competition for evacuating wounded using UGVs (13 Nov, Lviv region), run by the Military Ombudsman and the Wild Family group: 20 Defense Forces and industry teams scored on mission planning, telemedicine-guided casualty recovery and obstacle driving, won by the 93rd Mechanized Brigade. A formalised, scored benchmark event for a task that two weeks earlier existed only as unit drills — converting combat improvisation into measurable standards.",
       "tech": [
-        "data"
+        "robo"
       ],
-      "pf": "P3",
+      "pf": "P7",
       "desk": "EU",
-      "url": "https://engadget.com/2315072/zelenskyy-says-starshield-has-been-slowed-again-endangering-ukraine-defense",
+      "url": "https://militarnyi.com/en/news/ukraine-first-competition-evacuating-wounded-using-ugvs/",
       "f": "verified",
-      "note": "Combat-critical drone C2 riding on a foreign-controlled satcom layer was throttled for political leverage mid-war — the sovereignty argument for multi-path, policy-resilient C2 in any autonomous-systems architecture, stated as fact by a head of state and corroborated in outline.",
-      "serial": "D-2",
+      "note": "A concrete, scored model for benchmarking autonomous casevac — directly emulatable as an Army experimentation event format alongside the US 45-day assessment model.",
+      "serial": "W-2",
       "saved": false,
       "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
+      "sourceType": "primary-media",
+      "corroborated": false,
+      "confidence": "medium",
       "primarySourceUrl": "",
       "unverifiedClaims": [
-        "161 km/h cap and whole-front scope (Ukrainian claims)",
-        "Attribution of ordering authority disputed across outlets"
+        "Event details from the single Militarnyi report of organisers' statements"
+      ],
+      "dateLastChecked": "2026-11-20"
+    },
+    {
+      "date": "2026-11-12",
+      "out": "Air & Space Forces Magazine / Merlin",
+      "ttl": "AFRICOM awards Merlin $500K for autonomous Cessna casualty-evacuation demonstration in Morocco",
+      "sum": "[Company-announced award, single channel — demonstration not yet occurred] Merlin Labs announced (11 Nov) a $500,000 contract under phase one of US Africa Command's Autonomous Casualty Evacuation Industry Technology Challenge (an identifiable official programme from July challenge documents). In a planned demonstration in Morocco — 'early December' per a Merlin statement; the formal release says early FY2027 — an uncrewed Cessna 208B Grand Caravan with the Merlin Pilot autonomy system and an air-ambulance medical module (supplemental oxygen, power, patient-monitor mounts; company-described) will autonomously plan a route, take off, fly to an austere casualty collection point, simulate patient loading, and return. AFRICOM's challenge documents cite a casualty-evacuation gap and the need to cut aircrew and medical-personnel exposure. Phase-one demonstration contract, not a fielding decision; no AFRICOM confirmation of the award located.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://www.airandspaceforces.com/africom-autonomous-cessna-casualty-evacuation-test/",
+      "f": "verified",
+      "note": "Fixed-wing autonomous casevac from austere strips — a template for evacuating casualties across dispersed terrain without risking scarce aircrew, relevant to medical-support and evacuation-chain concepts.",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "single-secondary",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "https://www.globenewswire.com/news-release/2026/11/11/3400616/0/en/merlin-awarded-contract-for-u-s-africa-command-autonomous-casualty-evacuation-technology-challenge.html",
+      "unverifiedClaims": [
+        "$500K value (company-announced)",
+        "Demo timing (company statement)"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -2887,155 +3392,78 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-12",
-      "out": "Air & Space Forces Magazine / Merlin",
-      "ttl": "AFRICOM awards Merlin $500K for autonomous Cessna casualty-evacuation demonstration in Morocco",
-      "sum": "[Company-announced award, single channel — demonstration not yet occurred] Merlin Labs announced (11 Nov) a $500,000 contract under phase one of US Africa Command's Autonomous Casualty Evacuation Industry Technology Challenge (an identifiable official programme from July challenge documents). In a planned demonstration in Morocco — 'early December' per a Merlin statement; the formal release says early FY2027 — an uncrewed Cessna 208B Grand Caravan with the Merlin Pilot autonomy system and an air-ambulance medical module (supplemental oxygen, power, patient-monitor mounts; company-described) will autonomously plan a route, take off, fly to an austere casualty collection point, simulate patient loading, and return. AFRICOM's challenge documents cite a casualty-evacuation gap and the need to cut aircrew and medical-personnel exposure. Phase-one demonstration contract, not a fielding decision; no AFRICOM confirmation of the award located.",
+      "out": "Engadget / multiple",
+      "ttl": "Zelensky: Starshield throttled along entire front for days, blinding interceptor drones chasing jet-powered Shaheds",
+      "sum": "[Corroborated event — CBS, WSJ, Reuters, Kyiv Independent, TWZ with distinct sourcing; technical specifics are Ukrainian claims] Zelensky said (12 Nov) Starshield, Starlink's military service, suffered several days of systematic speed restrictions along the entire front line and over occupied territory, with terminals moving faster than 161 km/h losing connection — too slow for interceptor drones chasing jet-powered Shaheds approaching 500 km/h; he said some Russian strikes got through as a result and Ukraine's military ruled out random error. An earlier throttling ran 14-24 Oct and was lifted after political intervention; accounts of who ordered it diverge — Reuters reports an order from inside the White House, WSJ/CBS report Musk personally decided after conversations with administration officials, which Trump denies; Musk said Starshield is owned and controlled by the US government and limits are ultimately a presidential decision, separately alleging Ukraine violated terms of service (uncorroborated). No SpaceX or US-government confirmation of the technical restrictions.",
       "tech": [
-        "robo"
+        "data"
       ],
-      "pf": "P7",
-      "desk": "US",
-      "url": "https://www.airandspaceforces.com/africom-autonomous-cessna-casualty-evacuation-test/",
+      "pf": "P3",
+      "desk": "EU",
+      "url": "https://engadget.com/2315072/zelenskyy-says-starshield-has-been-slowed-again-endangering-ukraine-defense",
       "f": "verified",
-      "note": "Fixed-wing autonomous casevac from austere strips — a template for evacuating casualties across dispersed terrain without risking scarce aircrew, relevant to medical-support and evacuation-chain concepts.",
-      "serial": "W-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "single-secondary",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "https://www.globenewswire.com/news-release/2026/11/11/3400616/0/en/merlin-awarded-contract-for-u-s-africa-command-autonomous-casualty-evacuation-technology-challenge.html",
-      "unverifiedClaims": [
-        "$500K value (company-announced)",
-        "Demo timing (company statement)"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-11",
-      "out": "Washington Times / US Army War College CLSC",
-      "ttl": "PLA flagship journal declares unmanned warfare a primary combat mode; plans mass civil-military drone mobilisation",
-      "sum": "[Translated primary document + independent analysis; underlying claims are the PLA authors'] A China Military Science article (2025 No. 1, pp. 81-91 — the in-window event is the Nov 2026 US Army War College China Landpower Studies Center translation/analysis and Washington Times coverage) by Zhao Hui and Zhang Yicheng declares unmanned warfare a primary mode of modern combat and calls for wartime mobilisation of China's civilian drone base — 2,300+ manufacturers, 3.17M+ units delivered (the journal's own figures) — including embedding manufacturer technicians in combat units. It treats drone decapitation strikes on enemy commanders as a coming mission and wrestles with keeping Party political control over machine-speed autonomous operations; CLSC analyst Joshua Arostegui assesses the PLA's greatest drone-warfare friction is institutional Party control, not hardware (one analyst's judgment).",
-      "tech": [
-        "ai",
-        "robo"
-      ],
-      "pf": "P2",
-      "desk": "APAC",
-      "url": "https://www.washingtontimes.com/news/2026/nov/11/inside-ring-china-shifting-military-forces-advanced-drone-warfare/",
-      "f": "verified",
-      "note": "Doctrinal confirmation the PLA intends to fight with massed civil-military drone capacity — and exposure of a Party-control bottleneck on autonomy that should inform adversary kill-chain and tempo assessments.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://press.armywarcollege.edu/articles_editorials/461/",
-      "unverifiedClaims": [
-        "Manufacturer/unit-count figures originate in the PLA article",
-        "Party-control-bottleneck judgment is one analyst's"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-11",
-      "out": "Unmanned Airspace / PLA media",
-      "ttl": "PLA 75th Group Army brigade makes counter-drone training compulsory after thermal drone defeats jungle camouflage in exercise",
-      "sum": "[Single PLA state-media channel (via SCMP); attribution inconsistent across versions] Per Chinese military media (reported 9-11 Nov), a brigade of the PLA's 75th Group Army made counter-UAS training mandatory for some infantry units after an exercise in which an opposing force's thermal-imaging drone detected soldiers concealed under jungle vegetation and cued artillery, producing simulated casualties and mission failure. The brigade reportedly issued new training manuals, tactical exercises and dedicated counter-drone facilities covering detection, disruption and coordinated infantry response. Former US Army attaché Dennis Blasko notes force-wide PLA counter-drone development but warns unit-level experimentation risks duplication without standardised procedures. Entire exercise account rests on one PLA channel.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P2",
-      "desk": "APAC",
-      "url": "https://unmannedairspace.info/counter-uas-systems-and-policies/chinas-pla-makes-counter-drone-training-compulsory-for-infantry-brigades",
-      "f": "verified",
-      "note": "Thermal-signature management and organic infantry counter-drone drills are now baseline for jungle warfare — a directly transferable training lesson for infantry in near-identical terrain.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "single-secondary",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "Exercise account and training-programme claims (single PLA state-media report)"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-11",
-      "out": "Taipei Times",
-      "ttl": "Taiwan to launch GUARD global drone alliance for trusted, democracy-focused UAV supply chains",
-      "sum": "[Single-source statement of intent — one Taipei Times report of the 10 Nov MOFA news conference] Taiwan's foreign ministry drone-diplomacy task force announced it will establish the Global UAV Alliance for Resilience and Democracy (GUARD) to share technology and build secure, trustworthy supply chains among democracies (the explicit 'non-red supply chain' framing belongs to earlier separate initiatives), building on the Global UAV Academy formally opened at the 30 Oct Taiwan Drone International Forum (350+ officials and industry attendees — organiser figure; Vice President Hsiao Bi-khim attended). MOUs signed between the academy, state-run NCSIST and the Polish Chamber of Unmanned Systems cover supply-chain links, technology exchange and training. No membership, funding, charter or launch date yet exists.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "X",
-      "desk": "APAC",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/11/2003867529",
-      "f": "verified",
-      "note": "An emerging trusted-supply-chain bloc for drones — potential source of non-PRC components and certification standards, and a marker of Taiwan industrialising its asymmetric drone programme through partnerships.",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "GUARD establishment is an announcement of intent, single-source"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-11",
-      "out": "Stars & Stripes / DVIDS",
-      "ttl": "US Army Pacific runs first Accelerated Capability Event: resupply and casevac UGVs through jungle, swamp and jamming in Hawaii",
-      "sum": "[Corroborated — official USARPAC DVIDS imagery + distinct outlets] Six companies ran autonomous ground vehicles through jungle, swamp and EW-jammed lanes at Marine Corps Training Area Bellows, Oahu (staged 7 Nov, soldier runs from 8 Nov) — the first Accelerated Capability Event the Army's Global Tactical Acquisitions Directorate (DVIDS naming; trade press: Global Tactical Edge Acquisition Directorate) has held with US Army Pacific, with quarterly events planned. Tasks covered logistics resupply, ammunition movement and casualty evacuation, including a 4,700 m contested resupply lane and GPS-denied/EW conditions; entrants ranged from Dataspeed's $30,000 Tweedle (500 lb payload, gasoline, ~125-mile range) and Stridar's $45,000 Siderunner Pro ('used in Ukraine' — vendor claims) to BlueSky's tracked jEKYLL and Australia's BIA5 ATR. 25th ID soldiers operated the vehicles after ~30 minutes of vendor training; winners were due 13 Nov (not yet published). Executes the follow-on to the registered 22 Oct Hawaii announcement. [Updated 20 Nov] Winners announced 15 Nov (see 15 Nov item): Cyborg, BlueSky Innovations, Dataspeed, Stridar and Swarmbotics AI — $150K each plus OTA prototype awards up to $2M, 45-day operational assessments to follow. Watch item closed.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P7",
-      "desk": "US",
-      "url": "https://www.stripes.com/theaters/asia_pacific/2026-11-11/army-autonomous-ground-vehicles-23438419.html",
-      "f": "verified",
-      "note": "A Pacific-theatre army rapidly screening cheap commercial UGVs for last-mile resupply and casevac under jungle, mud and EW conditions directly comparable to the Army's operating environment — with operator conversion in ~30 minutes.",
-      "serial": "W-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.dvidshub.net/image/10080137/us-army-pacific-hosts-global-tactical-acquisitions-directorate-accelerated-capability-event",
-      "unverifiedClaims": [
-        "Vendor-quoted prices",
-        "Ukraine-use claim (vendor)"
-      ],
-      "dateLastChecked": "2026-11-20"
-    },
-    {
-      "date": "2026-11-11",
-      "out": "Task & Purpose / army.mil",
-      "ttl": "Army-DIU ROADS challenge puts autonomous vehicles on Fort Benning roads — passenger shuttles first, logistics the goal",
-      "sum": "[Official army.mil confirmation; candidate framing corrected in verification] Five autonomous vehicles from ROADS (Robotic Operations for Autonomous Delivery and Sustainment) prize-challenge finalists — Applied Intuition, Forterra/May Mobility, Perrone Robotics at Fort Benning; Overland AI/Gatik and Bot Auto split to Fort Hood — arrived at Fort Benning 4 Nov (planned fleet six: four electric, two hybrid). The up-to-$30M Army/DIU challenge maps routes with human drivers first, then runs autonomy and safety tests with safety drivers through end-2026 before any driverless operation. The Fort Benning pilot is passenger shuttle service on pre-approved paved administrative routes — not cargo delivery — though the wider challenge covers logistics; Army CTO Alex Miller frames the goal as stopping soldiers spending time driving supplies around post, against a DoD non-tactical fleet of 150,000+ vehicles (Army/DIU figures).",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P7",
-      "desk": "US",
-      "url": "https://taskandpurpose.com/news/army-test-self-driving-vehicles/",
-      "f": "verified",
-      "note": "Garrison-level autonomy is the low-risk proving ground for driverless logistics and manpower savings — a model a manpower-constrained force could apply to camp and depot distribution; note the shuttle-first, logistics-later sequencing.",
-      "serial": "W-7",
+      "note": "Combat-critical drone C2 riding on a foreign-controlled satcom layer was throttled for political leverage mid-war — the sovereignty argument for multi-path, policy-resilient C2 in any autonomous-systems architecture, stated as fact by a head of state and corroborated in outline.",
+      "serial": "D-2",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://www.army.mil/article/296633/autonomous_fleet_arrives_at_fort_benning_for_roads_challenge",
+      "primarySourceUrl": "",
       "unverifiedClaims": [
-        "Prize value and fleet statistics (Army/DIU materials)"
+        "161 km/h cap and whole-front scope (Ukrainian claims)",
+        "Attribution of ordering authority disputed across outlets"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-11",
+      "out": "Breaking Defense",
+      "ttl": "US Army C5ISR proof of concept pushes fuel and ammunition data into the data fabric, pared down for contested networks",
+      "sum": "[Single-channel — reputable outlet quoting a named Army DEVCOM official on the record; remarks from a September webinar, published in-window] The Army C5ISR Center has a proof of concept that captures bulk-fuel data from fuelers and mobile fuel storage/distribution units, moves it autonomously into C2 nodes and then the Army data fabric for sustainment planners, with parallel work with the armaments and soldier centers to track ammunition from procurement through in-field consumption. Matthew Costanzi (lead, C5ISR Sustainment Transformation Predictive Logistics Team) called fuel and ammunition the Army's 'big heavy hitters' and warned data must be pared down for degraded networks or forces 'end up fighting blind'; NGC2 is slated to carry modernised logistics software including digitised PMCS, AI-assisted technical-manual navigation and casevac support (same single article).",
+      "tech": [
+        "data"
+      ],
+      "pf": "P6",
+      "desk": "US",
+      "url": "https://breakingdefense.com/2026/11/when-networks-are-contested-paring-down-the-data-may-mean-better-logistics-at-the-edge/",
+      "f": "verified",
+      "note": "Sustainment data autonomously fed into the battlefield data fabric, deliberately thinned for low-bandwidth contested networks — precisely the edge-data problem to solve for dispersed operations.",
+      "serial": "W-3",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "PoC maturity and timeline (single official via one outlet)",
+        "NGC2 logistics software scope (same article)"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-11",
+      "out": "AP / Der Spiegel",
+      "ttl": "Bundeswehr to stop using Chinese-made drones, citing technological sovereignty",
+      "sum": "[Corroborated — Der Spiegel reporting confirmed by the German Defence Ministry] Germany's military will stop using Chinese-made drones for training purposes, citing technological sovereignty and data-security risk, with risk-assessed commercial-off-the-shelf exceptions possible. The move purges PRC platforms from Bundeswehr training fleets and parallels the US Blue UAS list approach and South Korea's newly announced Chinese-component phase-out — three allied forces converging on drone-fleet provenance control in the same fortnight.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "X",
+      "desk": "EU",
+      "url": "https://www.cp24.com/news/world/2026/11/11/germanys-military-will-stop-using-chinese-made-drones-for-training-purposes/",
+      "f": "verified",
+      "note": "The European counterpart to Taiwan's GUARD supply-chain move and Korea's component phase-out — directly informs Army drone-fleet provenance policy: provenance screening is becoming an alliance norm, not a niche requirement.",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "Scope of COTS exceptions not yet defined"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -3069,43 +3497,69 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-11",
-      "out": "AP / Der Spiegel",
-      "ttl": "Bundeswehr to stop using Chinese-made drones, citing technological sovereignty",
-      "sum": "[Corroborated — Der Spiegel reporting confirmed by the German Defence Ministry] Germany's military will stop using Chinese-made drones for training purposes, citing technological sovereignty and data-security risk, with risk-assessed commercial-off-the-shelf exceptions possible. The move purges PRC platforms from Bundeswehr training fleets and parallels the US Blue UAS list approach and South Korea's newly announced Chinese-component phase-out — three allied forces converging on drone-fleet provenance control in the same fortnight.",
+      "out": "Task & Purpose / army.mil",
+      "ttl": "Army-DIU ROADS challenge puts autonomous vehicles on Fort Benning roads — passenger shuttles first, logistics the goal",
+      "sum": "[Official army.mil confirmation; candidate framing corrected in verification] Five autonomous vehicles from ROADS (Robotic Operations for Autonomous Delivery and Sustainment) prize-challenge finalists — Applied Intuition, Forterra/May Mobility, Perrone Robotics at Fort Benning; Overland AI/Gatik and Bot Auto split to Fort Hood — arrived at Fort Benning 4 Nov (planned fleet six: four electric, two hybrid). The up-to-$30M Army/DIU challenge maps routes with human drivers first, then runs autonomy and safety tests with safety drivers through end-2026 before any driverless operation. The Fort Benning pilot is passenger shuttle service on pre-approved paved administrative routes — not cargo delivery — though the wider challenge covers logistics; Army CTO Alex Miller frames the goal as stopping soldiers spending time driving supplies around post, against a DoD non-tactical fleet of 150,000+ vehicles (Army/DIU figures).",
       "tech": [
         "robo"
       ],
-      "pf": "X",
-      "desk": "EU",
-      "url": "https://www.cp24.com/news/world/2026/11/11/germanys-military-will-stop-using-chinese-made-drones-for-training-purposes/",
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://taskandpurpose.com/news/army-test-self-driving-vehicles/",
       "f": "verified",
-      "note": "The European counterpart to Taiwan's GUARD supply-chain move and Korea's component phase-out — directly informs Army drone-fleet provenance policy: provenance screening is becoming an alliance norm, not a niche requirement.",
-      "serial": "W-5",
+      "note": "Garrison-level autonomy is the low-risk proving ground for driverless logistics and manpower savings — a model a manpower-constrained force could apply to camp and depot distribution; note the shuttle-first, logistics-later sequencing.",
+      "serial": "W-7",
       "saved": false,
       "flagged": false,
-      "sourceType": "primary-media",
+      "sourceType": "official",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "",
+      "primarySourceUrl": "https://www.army.mil/article/296633/autonomous_fleet_arrives_at_fort_benning_for_roads_challenge",
       "unverifiedClaims": [
-        "Scope of COTS exceptions not yet defined"
+        "Prize value and fleet statistics (Army/DIU materials)"
       ],
       "dateLastChecked": "2026-11-13"
     },
     {
       "date": "2026-11-11",
-      "out": "Breaking Defense",
-      "ttl": "US Army C5ISR proof of concept pushes fuel and ammunition data into the data fabric, pared down for contested networks",
-      "sum": "[Single-channel — reputable outlet quoting a named Army DEVCOM official on the record; remarks from a September webinar, published in-window] The Army C5ISR Center has a proof of concept that captures bulk-fuel data from fuelers and mobile fuel storage/distribution units, moves it autonomously into C2 nodes and then the Army data fabric for sustainment planners, with parallel work with the armaments and soldier centers to track ammunition from procurement through in-field consumption. Matthew Costanzi (lead, C5ISR Sustainment Transformation Predictive Logistics Team) called fuel and ammunition the Army's 'big heavy hitters' and warned data must be pared down for degraded networks or forces 'end up fighting blind'; NGC2 is slated to carry modernised logistics software including digitised PMCS, AI-assisted technical-manual navigation and casevac support (same single article).",
+      "out": "Stars & Stripes / DVIDS",
+      "ttl": "US Army Pacific runs first Accelerated Capability Event: resupply and casevac UGVs through jungle, swamp and jamming in Hawaii",
+      "sum": "[Corroborated — official USARPAC DVIDS imagery + distinct outlets] Six companies ran autonomous ground vehicles through jungle, swamp and EW-jammed lanes at Marine Corps Training Area Bellows, Oahu (staged 7 Nov, soldier runs from 8 Nov) — the first Accelerated Capability Event the Army's Global Tactical Acquisitions Directorate (DVIDS naming; trade press: Global Tactical Edge Acquisition Directorate) has held with US Army Pacific, with quarterly events planned. Tasks covered logistics resupply, ammunition movement and casualty evacuation, including a 4,700 m contested resupply lane and GPS-denied/EW conditions; entrants ranged from Dataspeed's $30,000 Tweedle (500 lb payload, gasoline, ~125-mile range) and Stridar's $45,000 Siderunner Pro ('used in Ukraine' — vendor claims) to BlueSky's tracked jEKYLL and Australia's BIA5 ATR. 25th ID soldiers operated the vehicles after ~30 minutes of vendor training; winners were due 13 Nov (not yet published). Executes the follow-on to the registered 22 Oct Hawaii announcement. [Updated 20 Nov] Winners announced 15 Nov (see 15 Nov item): Cyborg, BlueSky Innovations, Dataspeed, Stridar and Swarmbotics AI — $150K each plus OTA prototype awards up to $2M, 45-day operational assessments to follow. Watch item closed.",
       "tech": [
-        "data"
+        "robo"
       ],
-      "pf": "P6",
+      "pf": "P7",
       "desk": "US",
-      "url": "https://breakingdefense.com/2026/11/when-networks-are-contested-paring-down-the-data-may-mean-better-logistics-at-the-edge/",
+      "url": "https://www.stripes.com/theaters/asia_pacific/2026-11-11/army-autonomous-ground-vehicles-23438419.html",
       "f": "verified",
-      "note": "Sustainment data autonomously fed into the battlefield data fabric, deliberately thinned for low-bandwidth contested networks — precisely the edge-data problem to solve for dispersed operations.",
-      "serial": "W-3",
+      "note": "A Pacific-theatre army rapidly screening cheap commercial UGVs for last-mile resupply and casevac under jungle, mud and EW conditions directly comparable to the Army's operating environment — with operator conversion in ~30 minutes.",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.dvidshub.net/image/10080137/us-army-pacific-hosts-global-tactical-acquisitions-directorate-accelerated-capability-event",
+      "unverifiedClaims": [
+        "Vendor-quoted prices",
+        "Ukraine-use claim (vendor)"
+      ],
+      "dateLastChecked": "2026-11-20"
+    },
+    {
+      "date": "2026-11-11",
+      "out": "Taipei Times",
+      "ttl": "Taiwan to launch GUARD global drone alliance for trusted, democracy-focused UAV supply chains",
+      "sum": "[Single-source statement of intent — one Taipei Times report of the 10 Nov MOFA news conference] Taiwan's foreign ministry drone-diplomacy task force announced it will establish the Global UAV Alliance for Resilience and Democracy (GUARD) to share technology and build secure, trustworthy supply chains among democracies (the explicit 'non-red supply chain' framing belongs to earlier separate initiatives), building on the Global UAV Academy formally opened at the 30 Oct Taiwan Drone International Forum (350+ officials and industry attendees — organiser figure; Vice President Hsiao Bi-khim attended). MOUs signed between the academy, state-run NCSIST and the Polish Chamber of Unmanned Systems cover supply-chain links, technology exchange and training. No membership, funding, charter or launch date yet exists.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "X",
+      "desk": "APAC",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/11/2003867529",
+      "f": "verified",
+      "note": "An emerging trusted-supply-chain bloc for drones — potential source of non-PRC components and certification standards, and a marker of Taiwan industrialising its asymmetric drone programme through partnerships.",
+      "serial": "W-5",
       "saved": false,
       "flagged": false,
       "sourceType": "primary-media",
@@ -3113,8 +3567,189 @@ window.SIO_DATA = {
       "confidence": "medium",
       "primarySourceUrl": "",
       "unverifiedClaims": [
-        "PoC maturity and timeline (single official via one outlet)",
-        "NGC2 logistics software scope (same article)"
+        "GUARD establishment is an announcement of intent, single-source"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-11",
+      "out": "Unmanned Airspace / PLA media",
+      "ttl": "PLA 75th Group Army brigade makes counter-drone training compulsory after thermal drone defeats jungle camouflage in exercise",
+      "sum": "[Single PLA state-media channel (via SCMP); attribution inconsistent across versions] Per Chinese military media (reported 9-11 Nov), a brigade of the PLA's 75th Group Army made counter-UAS training mandatory for some infantry units after an exercise in which an opposing force's thermal-imaging drone detected soldiers concealed under jungle vegetation and cued artillery, producing simulated casualties and mission failure. The brigade reportedly issued new training manuals, tactical exercises and dedicated counter-drone facilities covering detection, disruption and coordinated infantry response. Former US Army attaché Dennis Blasko notes force-wide PLA counter-drone development but warns unit-level experimentation risks duplication without standardised procedures. Entire exercise account rests on one PLA channel.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "APAC",
+      "url": "https://unmannedairspace.info/counter-uas-systems-and-policies/chinas-pla-makes-counter-drone-training-compulsory-for-infantry-brigades",
+      "f": "verified",
+      "note": "Thermal-signature management and organic infantry counter-drone drills are now baseline for jungle warfare — a directly transferable training lesson for infantry in near-identical terrain.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "single-secondary",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "Exercise account and training-programme claims (single PLA state-media report)"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-11",
+      "out": "Washington Times / US Army War College CLSC",
+      "ttl": "PLA flagship journal declares unmanned warfare a primary combat mode; plans mass civil-military drone mobilisation",
+      "sum": "[Translated primary document + independent analysis; underlying claims are the PLA authors'] A China Military Science article (2025 No. 1, pp. 81-91 — the in-window event is the Nov 2026 US Army War College China Landpower Studies Center translation/analysis and Washington Times coverage) by Zhao Hui and Zhang Yicheng declares unmanned warfare a primary mode of modern combat and calls for wartime mobilisation of China's civilian drone base — 2,300+ manufacturers, 3.17M+ units delivered (the journal's own figures) — including embedding manufacturer technicians in combat units. It treats drone decapitation strikes on enemy commanders as a coming mission and wrestles with keeping Party political control over machine-speed autonomous operations; CLSC analyst Joshua Arostegui assesses the PLA's greatest drone-warfare friction is institutional Party control, not hardware (one analyst's judgment).",
+      "tech": [
+        "ai",
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "APAC",
+      "url": "https://www.washingtontimes.com/news/2026/nov/11/inside-ring-china-shifting-military-forces-advanced-drone-warfare/",
+      "f": "verified",
+      "note": "Doctrinal confirmation the PLA intends to fight with massed civil-military drone capacity — and exposure of a Party-control bottleneck on autonomy that should inform adversary kill-chain and tempo assessments.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://press.armywarcollege.edu/articles_editorials/461/",
+      "unverifiedClaims": [
+        "Manufacturer/unit-count figures originate in the PLA article",
+        "Party-control-bottleneck judgment is one analyst's"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-10",
+      "out": "TWZ / CCTV",
+      "ttl": "CCTV airs GJ-11 internal weapon bays; PLAAF claims the stealth UCAV's first live-fire strike",
+      "sum": "[State-media claims analysed by reputable secondary; no independent verification of the strike] CCTV footage broadcast 9 Nov ahead of the PLAAF's 77th anniversary lifts the veil on the GJ-11 stealth UCAV: two internal weapon bays in the ~1,000-2,000 lb class, a claimed first weapon-release hit on target, and mission-planning footage showing teaming with J-16 and J-20 fighters. The live-fire claim and teaming constructs rest on the single CCTV/PLAAF channel; TWZ's analysis adds airframe and bay-dimension assessment but cannot verify the strike. A Q3 maturity marker distinct from the GJ-21 carrier-launch claim: land-based stealth UCAV moving from display to claimed weapons employment.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P2",
+      "desk": "APAC",
+      "url": "https://www.twz.com/air/china-lifts-the-veil-on-the-gj-11-mysterious-dragon-stealth-ucav",
+      "f": "verified",
+      "note": "PLA stealth-UCAV weapons employment, if real, moves adversary strike autonomy from reveal to practice. Flagged: single state channel; watch Zhuhai (7-13 Dec) for corroborating displays.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "syndicated",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "First live-fire strike (CCTV/PLAAF claim)",
+        "Manned-unmanned teaming constructs (state footage)"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-10",
+      "out": "UN Geneva",
+      "ttl": "Seventh CCW Review Conference convenes 16-20 Nov with a LAWS negotiating mandate the central decision",
+      "sum": "[Official UN Geneva release; corroborated] The Seventh CCW Review Conference meets at the Palais des Nations 16-20 Nov 2026 under Swiss Ambassador Julien Thoni, with lethal autonomous weapons the central issue: it weighs the GGE's consensus final report containing agreed 'elements of an instrument' — including affirmation that human control and judgment are required for legal compliance — and decides future CCW work. An Ireland-led joint statement on behalf of 50+ states (delivered 22 Oct in First Committee) seeks an ambitious negotiating mandate; Amnesty, HRW and Stop Killer Robots (12 Nov) urged time-bound negotiations on a new protocol with prohibitions and regulations (ICRC's president separately endorsed starting negotiations). Consensus rules make the outcome uncertain.",
+      "tech": [
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "EU",
+      "url": "https://www.ungeneva.org/en/news-media/press-release/2026/11/seventh-review-conference-high-contracting-parties-convention",
+      "f": "verified",
+      "note": "The RevCon decision determines whether binding autonomous-weapons rules get negotiated at all — the single most consequential near-term input to Army assumptions on permissible autonomy, human control and assurance obligations. Decision window: next week.",
+      "serial": "S-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.ungeneva.org/en/news-media/press-release/2026/11/seventh-review-conference-high-contracting-parties-convention",
+      "unverifiedClaims": [
+        "'First agreed working characterisation of LAWS' wording not independently confirmed"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-10",
+      "out": "Iran International / IRGC media",
+      "ttl": "IRGC unveils underground 'missile city', says missile and drone production lines moved underground",
+      "sum": "[Official IRGC channel, single-source; contents unverifiable from curated footage] Iran's IRGC unveiled (10 Nov; announced 7 Nov by spokesman Hossein Mohebbi) footage of a new underground missile complex at an undisclosed location, showing armed forces chief of staff Ali Abdollahi and IRGC Aerospace Force commander Majid Mousavi touring missile stores and launchers. Mohebbi said production lines had been moved underground to protect them from airstrikes and keep output running in wartime, and warned undisclosed weapons could be deployed if fighting with the US and Israel intensifies. Location, newness and actual contents are unverifiable; follows US strikes on Qeshm Island earlier in the month.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "ME",
+      "url": "https://www.iranintl.com/en/202611103208",
+      "f": "verified",
+      "note": "Hardened underground drone/missile production signals that precision air campaigns cannot reliably halt an adversary's strike regeneration — an argument for endurance and magazine depth in C-UAS planning.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": false,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.tehrantimes.com/news/532026/IRGC-Unveils-New-Underground-Missile-City-in-Show-of-Power",
+      "unverifiedClaims": [
+        "Production-relocation claim (IRGC)",
+        "Facility contents (curated footage)"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-10",
+      "out": "Jerusalem Post",
+      "ttl": "Israel to fold Iron Beam lasers deeper into war plans by end-2026; layers gun/net/EW/interceptor defences against FPVs",
+      "sum": "[Single-outlet sourcing on the headline claim; integration trajectory corroborated] JPost sources say Israeli laser defences will be more integrated into any war scenario by end-2026, with progress building additional Iron Beam platforms since first fielding in December 2025. [Context — official] The air force said (1 May) 14 batteries are needed for significant impact, and the IDF acknowledged (12 Mar) it was not using the laser regularly during the Iran war; the June 2026 Iron Dome-Iron Beam C2 integration test is official. In parallel the IDF has fielded short-range guns, nets, kamikaze interceptor drones, EW and improved detection against Hezbollah FPV drones, is developing high-power-microwave weapons, and two unnamed companies won a Defense Ministry counter-drone competition (JPost-sourced).",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "ME",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-914490",
+      "f": "verified",
+      "note": "The first national laser fielding yields hard sizing data — double-digit batteries needed, lasers embedded in a layered mix rather than replacing it — a benchmark for any directed-energy C-UAS plan.",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "End-2026 integration claim (anonymous JPost sources)",
+        "Competition winners unnamed"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-10",
+      "out": "Euromaidan Press / Ukrainian General Staff",
+      "ttl": "Russia scales area satcom-jamming EW; Ukraine strikes a jamming station in occupied Donetsk",
+      "sum": "[Official Ukrainian claims, single channels — no independent BDA] Ukraine's General Staff reported (9 Nov) a strike on a Russian satellite-communications jamming station near Sartana, occupied Donetsk Oblast ('Starlink-jammer' is the outlets' framing; the General Staff did not name the system). A week earlier (2 Nov) presidential adviser Beskrestnov warned Russia keeps increasing its satcom-EW fleet: each system shields a single site covering ~25 km2 (his estimate), almost all important sites in Crimea are now covered, and the systems spread along the front concealed in truck parks, car trailers and under plastic film — their giveaway being the antennas' need for unobstructed overhead view. All claims single-channel Ukrainian.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P3",
+      "desk": "EU",
+      "url": "https://euromaidanpress.com/2026/11/10/ukraine-says-it-hit-a-russian-starlink-jammer-in-occupied-donetsk-oblast-a-week-after-an-adviser-warned-russia-is-fielding-more/",
+      "f": "verified",
+      "note": "Scaled area-denial jamming of commercial LEO satcom directly attacks the proliferated-satcom backbone assumed in spectrum-survivable C2 architectures.",
+      "serial": "D-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "https://t.me/GeneralStaffZSU/42851",
+      "unverifiedClaims": [
+        "Strike effect (no independent BDA)",
+        "Coverage-area estimate and Crimea claim (Beskrestnov)"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -3147,158 +3782,30 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-13"
     },
     {
-      "date": "2026-11-10",
-      "out": "Euromaidan Press / Ukrainian General Staff",
-      "ttl": "Russia scales area satcom-jamming EW; Ukraine strikes a jamming station in occupied Donetsk",
-      "sum": "[Official Ukrainian claims, single channels — no independent BDA] Ukraine's General Staff reported (9 Nov) a strike on a Russian satellite-communications jamming station near Sartana, occupied Donetsk Oblast ('Starlink-jammer' is the outlets' framing; the General Staff did not name the system). A week earlier (2 Nov) presidential adviser Beskrestnov warned Russia keeps increasing its satcom-EW fleet: each system shields a single site covering ~25 km2 (his estimate), almost all important sites in Crimea are now covered, and the systems spread along the front concealed in truck parks, car trailers and under plastic film — their giveaway being the antennas' need for unobstructed overhead view. All claims single-channel Ukrainian.",
-      "tech": [
-        "dews"
-      ],
-      "pf": "P3",
-      "desk": "EU",
-      "url": "https://euromaidanpress.com/2026/11/10/ukraine-says-it-hit-a-russian-starlink-jammer-in-occupied-donetsk-oblast-a-week-after-an-adviser-warned-russia-is-fielding-more/",
-      "f": "verified",
-      "note": "Scaled area-denial jamming of commercial LEO satcom directly attacks the proliferated-satcom backbone assumed in spectrum-survivable C2 architectures.",
-      "serial": "D-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "https://t.me/GeneralStaffZSU/42851",
-      "unverifiedClaims": [
-        "Strike effect (no independent BDA)",
-        "Coverage-area estimate and Crimea claim (Beskrestnov)"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-10",
-      "out": "Jerusalem Post",
-      "ttl": "Israel to fold Iron Beam lasers deeper into war plans by end-2026; layers gun/net/EW/interceptor defences against FPVs",
-      "sum": "[Single-outlet sourcing on the headline claim; integration trajectory corroborated] JPost sources say Israeli laser defences will be more integrated into any war scenario by end-2026, with progress building additional Iron Beam platforms since first fielding in December 2025. [Context — official] The air force said (1 May) 14 batteries are needed for significant impact, and the IDF acknowledged (12 Mar) it was not using the laser regularly during the Iran war; the June 2026 Iron Dome-Iron Beam C2 integration test is official. In parallel the IDF has fielded short-range guns, nets, kamikaze interceptor drones, EW and improved detection against Hezbollah FPV drones, is developing high-power-microwave weapons, and two unnamed companies won a Defense Ministry counter-drone competition (JPost-sourced).",
-      "tech": [
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "ME",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-914490",
-      "f": "verified",
-      "note": "The first national laser fielding yields hard sizing data — double-digit batteries needed, lasers embedded in a layered mix rather than replacing it — a benchmark for any directed-energy C-UAS plan.",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "primary-media",
-      "corroborated": true,
-      "confidence": "medium",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "End-2026 integration claim (anonymous JPost sources)",
-        "Competition winners unnamed"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-10",
-      "out": "Iran International / IRGC media",
-      "ttl": "IRGC unveils underground 'missile city', says missile and drone production lines moved underground",
-      "sum": "[Official IRGC channel, single-source; contents unverifiable from curated footage] Iran's IRGC unveiled (10 Nov; announced 7 Nov by spokesman Hossein Mohebbi) footage of a new underground missile complex at an undisclosed location, showing armed forces chief of staff Ali Abdollahi and IRGC Aerospace Force commander Majid Mousavi touring missile stores and launchers. Mohebbi said production lines had been moved underground to protect them from airstrikes and keep output running in wartime, and warned undisclosed weapons could be deployed if fighting with the US and Israel intensifies. Location, newness and actual contents are unverifiable; follows US strikes on Qeshm Island earlier in the month.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P2",
-      "desk": "ME",
-      "url": "https://www.iranintl.com/en/202611103208",
-      "f": "verified",
-      "note": "Hardened underground drone/missile production signals that precision air campaigns cannot reliably halt an adversary's strike regeneration — an argument for endurance and magazine depth in C-UAS planning.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": false,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.tehrantimes.com/news/532026/IRGC-Unveils-New-Underground-Missile-City-in-Show-of-Power",
-      "unverifiedClaims": [
-        "Production-relocation claim (IRGC)",
-        "Facility contents (curated footage)"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-10",
-      "out": "UN Geneva",
-      "ttl": "Seventh CCW Review Conference convenes 16-20 Nov with a LAWS negotiating mandate the central decision",
-      "sum": "[Official UN Geneva release; corroborated] The Seventh CCW Review Conference meets at the Palais des Nations 16-20 Nov 2026 under Swiss Ambassador Julien Thoni, with lethal autonomous weapons the central issue: it weighs the GGE's consensus final report containing agreed 'elements of an instrument' — including affirmation that human control and judgment are required for legal compliance — and decides future CCW work. An Ireland-led joint statement on behalf of 50+ states (delivered 22 Oct in First Committee) seeks an ambitious negotiating mandate; Amnesty, HRW and Stop Killer Robots (12 Nov) urged time-bound negotiations on a new protocol with prohibitions and regulations (ICRC's president separately endorsed starting negotiations). Consensus rules make the outcome uncertain.",
-      "tech": [
-        "ai"
-      ],
-      "pf": "P4",
-      "desk": "EU",
-      "url": "https://www.ungeneva.org/en/news-media/press-release/2026/11/seventh-review-conference-high-contracting-parties-convention",
-      "f": "verified",
-      "note": "The RevCon decision determines whether binding autonomous-weapons rules get negotiated at all — the single most consequential near-term input to Army assumptions on permissible autonomy, human control and assurance obligations. Decision window: next week.",
-      "serial": "S-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.ungeneva.org/en/news-media/press-release/2026/11/seventh-review-conference-high-contracting-parties-convention",
-      "unverifiedClaims": [
-        "'First agreed working characterisation of LAWS' wording not independently confirmed"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-10",
-      "out": "TWZ / CCTV",
-      "ttl": "CCTV airs GJ-11 internal weapon bays; PLAAF claims the stealth UCAV's first live-fire strike",
-      "sum": "[State-media claims analysed by reputable secondary; no independent verification of the strike] CCTV footage broadcast 9 Nov ahead of the PLAAF's 77th anniversary lifts the veil on the GJ-11 stealth UCAV: two internal weapon bays in the ~1,000-2,000 lb class, a claimed first weapon-release hit on target, and mission-planning footage showing teaming with J-16 and J-20 fighters. The live-fire claim and teaming constructs rest on the single CCTV/PLAAF channel; TWZ's analysis adds airframe and bay-dimension assessment but cannot verify the strike. A Q3 maturity marker distinct from the GJ-21 carrier-launch claim: land-based stealth UCAV moving from display to claimed weapons employment.",
+      "date": "2026-11-09",
+      "out": "TechTimes / Ukrainian General Staff",
+      "ttl": "Ukraine October air-war data: 6,473 Shaheds launched, 66% jet-drone intercept rate; Russia mounts counter-interceptor jammers on Shaheds",
+      "sum": "[Official Ukrainian data — single national channel, corroborated across its own distinct outlets] Ukraine's General Staff October summary (2 Nov) recorded 6,473 Shahed-type drones launched in the month, 75% neutralised overall but only 66% of jet-powered variants (89% for conventional) — up from the 57% Zelensky disclosed 28 Sep; the 7-8 Nov wave scored a preliminary 137 of 164 overall (83.5%) and 88 of 112 jet-powered. First Deputy Defence Minister Oleksii Vyskub said Russia now mounts EW suppressors on Shaheds that swamp the 5.8 GHz analogue video link FPV interceptors use — roughly 5x stronger than the interceptor's own transmission, cutting operator video within ~3 seconds (Vyskub/Beskrestnov single-channel; no independent confirmation). FPV interceptors scored ~9,000 kills in H1 2026 against Geran output estimated at ~3,000/month (single-channel estimates). General Staff and Air Force counts differ; all figures are Ukrainian-sourced.",
       "tech": [
         "robo",
-        "ai"
-      ],
-      "pf": "P2",
-      "desk": "APAC",
-      "url": "https://www.twz.com/air/china-lifts-the-veil-on-the-gj-11-mysterious-dragon-stealth-ucav",
-      "f": "verified",
-      "note": "PLA stealth-UCAV weapons employment, if real, moves adversary strike autonomy from reveal to practice. Flagged: single state channel; watch Zhuhai (7-13 Dec) for corroborating displays.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": true,
-      "sourceType": "syndicated",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "",
-      "unverifiedClaims": [
-        "First live-fire strike (CCTV/PLAAF claim)",
-        "Manned-unmanned teaming constructs (state footage)"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-09",
-      "out": "army.mil / DefenseScoop",
-      "ttl": "Five-department MOU streamlines US counter-drone approvals; JIATF-401 taps Intelligence Community for threat assessments",
-      "sum": "[Corroborated — official statements, MOU text not public] JIATF-401 director Brig Gen Matt Ross said (9 Nov) the task force has tapped the Intelligence Community including ODNI for authoritative drone-threat assessments, urging agencies to define site-specific threats before buying from the counter-drone marketplace. A newly disclosed MOU signed by Defense, Transportation, Homeland Security, Energy and Justice — led by the White House Task Force to Restore American Airspace Sovereignty — streamlines C-UAS testing and deployment, routes systems through a single FAA safety risk assessment reusable across agencies, and will produce an interagency approved-technologies list; an FAA official said cross-agency approval can then happen within 24 hours 'in many cases' for already-reviewed systems (a hedged claim, not a standing commitment). JIATF-401 separately awarded DroneSec an adversary-drone threat-intelligence contract (value undisclosed; confirmed by official army.mil release).",
-      "tech": [
-        "robo"
+        "dews"
       ],
       "pf": "P5",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/11/12/counter-drone-task-force-intelligence-community-threat-assessments",
+      "desk": "EU",
+      "url": "https://www.techtimes.com/articles/330293/20261109/ukraine-hits-786-jet-drone-intercept-rate-russia-mounts-jammers-cuts-power-1-million.htm",
       "f": "verified",
-      "note": "Models the whole-of-government machinery for homeland counter-UAS: threat-intelligence-led requirements, a shared approved-systems catalogue, and mutual recognition of safety assessments across defence and civil agencies.",
+      "note": "Hard combat baselines on interceptor effectiveness against jet-powered one-way attack drones — and Russia's counter-interceptor move — define the speed, autonomy and link-hardening requirements any interceptor layer must meet.",
       "serial": "D-1",
       "saved": false,
       "flagged": false,
-      "sourceType": "primary-media",
+      "sourceType": "official",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://www.army.mil/article/296667/jiatf_401_awards_dronesec_contract_to_strengthen_unmanned_systems_intelligence",
+      "primarySourceUrl": "https://x.com/GeneralStaffUA/status/2117255419143782849",
       "unverifiedClaims": [
-        "Single-reusable-FAA-assessment mechanics rest on official statements (MOU text FOIA-only)",
-        "24-hour approval is one official's hedged estimate"
+        "Shahed-mounted jammer claim (single official)",
+        "5x signal / 3-second video-cut figures (Beskrestnov)",
+        "H1 interceptor-kill and Geran-output estimates"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -3330,55 +3837,53 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-09",
-      "out": "TechTimes / Ukrainian General Staff",
-      "ttl": "Ukraine October air-war data: 6,473 Shaheds launched, 66% jet-drone intercept rate; Russia mounts counter-interceptor jammers on Shaheds",
-      "sum": "[Official Ukrainian data — single national channel, corroborated across its own distinct outlets] Ukraine's General Staff October summary (2 Nov) recorded 6,473 Shahed-type drones launched in the month, 75% neutralised overall but only 66% of jet-powered variants (89% for conventional) — up from the 57% Zelensky disclosed 28 Sep; the 7-8 Nov wave scored a preliminary 137 of 164 overall (83.5%) and 88 of 112 jet-powered. First Deputy Defence Minister Oleksii Vyskub said Russia now mounts EW suppressors on Shaheds that swamp the 5.8 GHz analogue video link FPV interceptors use — roughly 5x stronger than the interceptor's own transmission, cutting operator video within ~3 seconds (Vyskub/Beskrestnov single-channel; no independent confirmation). FPV interceptors scored ~9,000 kills in H1 2026 against Geran output estimated at ~3,000/month (single-channel estimates). General Staff and Air Force counts differ; all figures are Ukrainian-sourced.",
+      "out": "army.mil / DefenseScoop",
+      "ttl": "Five-department MOU streamlines US counter-drone approvals; JIATF-401 taps Intelligence Community for threat assessments",
+      "sum": "[Corroborated — official statements, MOU text not public] JIATF-401 director Brig Gen Matt Ross said (9 Nov) the task force has tapped the Intelligence Community including ODNI for authoritative drone-threat assessments, urging agencies to define site-specific threats before buying from the counter-drone marketplace. A newly disclosed MOU signed by Defense, Transportation, Homeland Security, Energy and Justice — led by the White House Task Force to Restore American Airspace Sovereignty — streamlines C-UAS testing and deployment, routes systems through a single FAA safety risk assessment reusable across agencies, and will produce an interagency approved-technologies list; an FAA official said cross-agency approval can then happen within 24 hours 'in many cases' for already-reviewed systems (a hedged claim, not a standing commitment). JIATF-401 separately awarded DroneSec an adversary-drone threat-intelligence contract (value undisclosed; confirmed by official army.mil release).",
       "tech": [
-        "robo",
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "EU",
-      "url": "https://www.techtimes.com/articles/330293/20261109/ukraine-hits-786-jet-drone-intercept-rate-russia-mounts-jammers-cuts-power-1-million.htm",
-      "f": "verified",
-      "note": "Hard combat baselines on interceptor effectiveness against jet-powered one-way attack drones — and Russia's counter-interceptor move — define the speed, autonomy and link-hardening requirements any interceptor layer must meet.",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://x.com/GeneralStaffUA/status/2117255419143782849",
-      "unverifiedClaims": [
-        "Shahed-mounted jammer claim (single official)",
-        "5x signal / 3-second video-cut figures (Beskrestnov)",
-        "H1 interceptor-kill and Geran-output estimates"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-06",
-      "out": "Army Recognition / DVIDS",
-      "ttl": "101st Airborne employs 20 kW AMP-HEL laser on Infantry Squad Vehicle against drones on US southern border",
-      "sum": "[Corroborated — official NORTHCOM/DVIDS channels; employment figures are NORTHCOM's own counts] DVIDS imagery (3 Nov) shows 2-327th Infantry, 101st Airborne, assigned to JTF-Southern Border, training 2 Nov under Operation Ardent Vanguard with the Army Multi-Purpose High Energy Laser — a 20 kW LOCUST-based laser on a GM Defense Infantry Squad Vehicle — near Fort Hancock, Texas. NORTHCOM's 4 Sep operational update credits AMP-HEL with 11 cartel-linked drone defeats from first employment (24 Aug, first defeats nights of 25-26 Aug), within a JTF-SB tally of 300+ UAS defeated in 2026 by kinetic and non-kinetic means as of 4 Sep. 'Defeat' is undefined (destroyed vs disabled vs diverted) and attribution is NORTHCOM's characterisation. Laser operations governed by an April 2026 FAA/DoW safety assessment.",
-      "tech": [
-        "dews"
+        "robo"
       ],
       "pf": "P5",
       "desk": "US",
-      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-101st-airborne-trains-with-mobile-20-kw-amp-hel-laser-to-counter-drones-at-southern-border",
+      "url": "https://defensescoop.com/2026/11/12/counter-drone-task-force-intelligence-community-threat-assessments",
       "f": "verified",
-      "note": "Rare real-world employment data for a vehicle-mounted 20 kW laser in a peacetime homeland setting — informs cost-exchange and airspace-safety cases for laser C-UAS protecting installations.",
+      "note": "Models the whole-of-government machinery for homeland counter-UAS: threat-intelligence-led requirements, a shared approved-systems catalogue, and mutual recognition of safety assessments across defence and civil agencies.",
       "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "primary-media",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://www.northcom.mil/Newsroom/Press-Releases/Article/4585131/joint-task-force-southern-border-uses-high-energy-laser-system-to-mitigate-cart/",
+      "primarySourceUrl": "https://www.army.mil/article/296667/jiatf_401_awards_dronesec_contract_to_strengthen_unmanned_systems_intelligence",
       "unverifiedClaims": [
-        "All defeat tallies are NORTHCOM's own counts",
-        "'Defeat' undefined"
+        "Single-reusable-FAA-assessment mechanics rest on official statements (MOU text FOIA-only)",
+        "24-hour approval is one official's hedged estimate"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-06",
+      "out": "Euromaidan Press / Forces News",
+      "ttl": "Largest UGV assault of the war: ~28 Ukrainian ground robots defeated — per Russian channels — by FPV drones",
+      "sum": "[Event corroborated by distinct outlets; outcome narrative is single-channel Russian claims] Around 30 Oct Ukraine's 3rd Assault Brigade sent at least 28 UGVs — eight kamikaze vehicles, 18 with paired single-shot weapons (Forces News: Swedish AT4s) and two with automatic grenade launchers — against Russian positions near Druzheliubivka, Kharkiv Oblast: the largest confirmed UGV attack of the war. Russian military Telegram channels claim the daylight column was spotted at range and defeated mostly with explosive FPV drones, with no UGV reaching engagement distance — the destroyed count is unverified and the composition derives from Russian-posted video. Follows successful smaller all-robot assaults under the 3rd Army Corps' Operation Vivaldi since March; Ukraine reportedly planned 25,000 UGV buys in H1 2026 (single Fedorov claim).",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "EU",
+      "url": "https://euromaidanpress.com/2026/11/06/28-ugv-assault/",
+      "f": "verified",
+      "note": "First massed assault-UGV action shows ground robots remain detectable and defeatable by cheap FPVs — tempering assault-UGV employment concepts and flagging counter-UGV as an emerging task.",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "primary-media",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "",
+      "unverifiedClaims": [
+        "Defeat narrative and destroyed count (Russian Telegram channels)",
+        "25,000-UGV procurement plan (single official)"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -3410,54 +3915,27 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-06",
-      "out": "Euromaidan Press / Forces News",
-      "ttl": "Largest UGV assault of the war: ~28 Ukrainian ground robots defeated — per Russian channels — by FPV drones",
-      "sum": "[Event corroborated by distinct outlets; outcome narrative is single-channel Russian claims] Around 30 Oct Ukraine's 3rd Assault Brigade sent at least 28 UGVs — eight kamikaze vehicles, 18 with paired single-shot weapons (Forces News: Swedish AT4s) and two with automatic grenade launchers — against Russian positions near Druzheliubivka, Kharkiv Oblast: the largest confirmed UGV attack of the war. Russian military Telegram channels claim the daylight column was spotted at range and defeated mostly with explosive FPV drones, with no UGV reaching engagement distance — the destroyed count is unverified and the composition derives from Russian-posted video. Follows successful smaller all-robot assaults under the 3rd Army Corps' Operation Vivaldi since March; Ukraine reportedly planned 25,000 UGV buys in H1 2026 (single Fedorov claim).",
+      "out": "Army Recognition / DVIDS",
+      "ttl": "101st Airborne employs 20 kW AMP-HEL laser on Infantry Squad Vehicle against drones on US southern border",
+      "sum": "[Corroborated — official NORTHCOM/DVIDS channels; employment figures are NORTHCOM's own counts] DVIDS imagery (3 Nov) shows 2-327th Infantry, 101st Airborne, assigned to JTF-Southern Border, training 2 Nov under Operation Ardent Vanguard with the Army Multi-Purpose High Energy Laser — a 20 kW LOCUST-based laser on a GM Defense Infantry Squad Vehicle — near Fort Hancock, Texas. NORTHCOM's 4 Sep operational update credits AMP-HEL with 11 cartel-linked drone defeats from first employment (24 Aug, first defeats nights of 25-26 Aug), within a JTF-SB tally of 300+ UAS defeated in 2026 by kinetic and non-kinetic means as of 4 Sep. 'Defeat' is undefined (destroyed vs disabled vs diverted) and attribution is NORTHCOM's characterisation. Laser operations governed by an April 2026 FAA/DoW safety assessment.",
       "tech": [
-        "robo"
+        "dews"
       ],
-      "pf": "P7",
-      "desk": "EU",
-      "url": "https://euromaidanpress.com/2026/11/06/28-ugv-assault/",
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-101st-airborne-trains-with-mobile-20-kw-amp-hel-laser-to-counter-drones-at-southern-border",
       "f": "verified",
-      "note": "First massed assault-UGV action shows ground robots remain detectable and defeatable by cheap FPVs — tempering assault-UGV employment concepts and flagging counter-UGV as an emerging task.",
-      "serial": "W-2",
+      "note": "Rare real-world employment data for a vehicle-mounted 20 kW laser in a peacetime homeland setting — informs cost-exchange and airspace-safety cases for laser C-UAS protecting installations.",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "primary-media",
       "corroborated": true,
-      "confidence": "medium",
-      "primarySourceUrl": "",
+      "confidence": "high",
+      "primarySourceUrl": "https://www.northcom.mil/Newsroom/Press-Releases/Article/4585131/joint-task-force-southern-border-uses-high-energy-laser-system-to-mitigate-cart/",
       "unverifiedClaims": [
-        "Defeat narrative and destroyed count (Russian Telegram channels)",
-        "25,000-UGV procurement plan (single official)"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-05",
-      "out": "Iran International / FT",
-      "ttl": "FT: leaked documents show Russia agreed to supply Iran 90 helicopter missile launchers as strike-tech axis deepens",
-      "sum": "[Single FT investigation built on one leaked-document channel; delivery unconfirmed] A Financial Times report based on a leaked 2024-25 Russian production schedule (a May 2024 Vympel letter provided by Ukrainian intelligence firm Dallas Analytics) shows Russia agreed to supply buyer K-10 — the FT's document-based identification of Iran — 90 APU-L launchers for LMUR (Izdeliye 305) guided missiles fitted to Mi-28 attack helicopters; manufacture and delivery unconfirmed. The FT separately reported a Verba MANPADS deal (Feb 2026, FT-only). Russian engineers reportedly continued through the 2026 war to assist Iran's C430L supersonic cruise-missile programme — fuel systems, combustion stability, intakes — with the ramjet built and flight-tested but no evidence of operational service. Western intelligence officials say the partnership strengthened during the conflict, reversing the flow that began with Iran's Shahed transfers.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P2",
-      "desk": "ME",
-      "url": "https://www.iranintl.com/en/202611054124",
-      "f": "verified",
-      "note": "Combat-proven Russian strike technology flowing back to Iran accelerates proliferation of mature missile/drone capability along supply chains that reach actors relevant to the region.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "single-secondary",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "https://www.ft.com/content/19ec7782-9f22-4101-ba55-da88860310bc",
-      "unverifiedClaims": [
-        "90-launcher order (leaked documents, single channel)",
-        "K-10 = Iran attribution (FT)",
-        "C430L assistance details (FT-only)"
+        "All defeat tallies are NORTHCOM's own counts",
+        "'Defeat' undefined"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -3489,29 +3967,29 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-13"
     },
     {
-      "date": "2026-11-04",
-      "out": "DoW (war.gov)",
-      "ttl": "Pentagon details 25,000+ UAS/C-UAS delivered to CENTCOM under Project Agincourt; Gauntlet buys scale toward 150,000 drones",
-      "sum": "[Official claim, single-channel] DRPM-UxS director Owen West said the office has delivered 25,000+ unmanned and counter-drone systems to CENTCOM this year for ~$782M — 1,300+ one-way attack UAVs, 100+ USV/UUV, 24,000+ counter-UAS via JIATF-401 — and reaffirmed the 1 Oct 2027 target for standing up the four-star Autonomous Warfare Command (an aim contingent on Congressional authorisation, not an established command). The release lays out the Drone Dominance Gauntlet trajectory: Gauntlet 1 closed in July (12 vendors, 30,000 drones at $5,000 each, $150M); Gauntlet 2 closes January (~60,000 units, 10 vendors); Gauntlet 4 (ends Jan 2028) targets 150,000 drones at $2,300 apiece — a stated objective and target price, not placed orders. Every figure rests on the single Pentagon channel; no spending breakdown or performance data published.",
+      "date": "2026-11-05",
+      "out": "Iran International / FT",
+      "ttl": "FT: leaked documents show Russia agreed to supply Iran 90 helicopter missile launchers as strike-tech axis deepens",
+      "sum": "[Single FT investigation built on one leaked-document channel; delivery unconfirmed] A Financial Times report based on a leaked 2024-25 Russian production schedule (a May 2024 Vympel letter provided by Ukrainian intelligence firm Dallas Analytics) shows Russia agreed to supply buyer K-10 — the FT's document-based identification of Iran — 90 APU-L launchers for LMUR (Izdeliye 305) guided missiles fitted to Mi-28 attack helicopters; manufacture and delivery unconfirmed. The FT separately reported a Verba MANPADS deal (Feb 2026, FT-only). Russian engineers reportedly continued through the 2026 war to assist Iran's C430L supersonic cruise-missile programme — fuel systems, combustion stability, intakes — with the ramjet built and flight-tested but no evidence of operational service. Western intelligence officials say the partnership strengthened during the conflict, reversing the flow that began with Iran's Shahed transfers.",
       "tech": [
         "robo"
       ],
-      "pf": "X",
-      "desk": "US",
-      "url": "https://www.war.gov/News/News-Stories/Article/Article/4641652/centcom-benefits-from-project-agincourt-drone-dominance-efforts/",
+      "pf": "P2",
+      "desk": "ME",
+      "url": "https://www.iranintl.com/en/202611054124",
       "f": "verified",
-      "note": "Concrete benchmark for what a demand-aggregated, competition-driven attritable-drone acquisition model delivers in volume, unit cost and tempo within one year.",
-      "serial": "W-5",
+      "note": "Combat-proven Russian strike technology flowing back to Iran accelerates proliferation of mature missile/drone capability along supply chains that reach actors relevant to the region.",
+      "serial": "W-4",
       "saved": false,
       "flagged": false,
-      "sourceType": "official",
+      "sourceType": "single-secondary",
       "corroborated": false,
       "confidence": "medium",
-      "primarySourceUrl": "https://www.war.gov/News/News-Stories/Article/Article/4641652/centcom-benefits-from-project-agincourt-drone-dominance-efforts/",
+      "primarySourceUrl": "https://www.ft.com/content/19ec7782-9f22-4101-ba55-da88860310bc",
       "unverifiedClaims": [
-        "$782M/25,000-system delivery totals (single DoW release)",
-        "Gauntlet 1-2 vendor/volume/price specifics",
-        "150,000 at $2,300 is a target, not orders"
+        "90-launcher order (leaked documents, single channel)",
+        "K-10 = Iran attribution (FT)",
+        "C430L assistance details (FT-only)"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -3538,6 +4016,33 @@ window.SIO_DATA = {
       "unverifiedClaims": [
         "Handover completeness and ownership terms (Helsing-stated)",
         "Programme value (secondary)"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-04",
+      "out": "DoW (war.gov)",
+      "ttl": "Pentagon details 25,000+ UAS/C-UAS delivered to CENTCOM under Project Agincourt; Gauntlet buys scale toward 150,000 drones",
+      "sum": "[Official claim, single-channel] DRPM-UxS director Owen West said the office has delivered 25,000+ unmanned and counter-drone systems to CENTCOM this year for ~$782M — 1,300+ one-way attack UAVs, 100+ USV/UUV, 24,000+ counter-UAS via JIATF-401 — and reaffirmed the 1 Oct 2027 target for standing up the four-star Autonomous Warfare Command (an aim contingent on Congressional authorisation, not an established command). The release lays out the Drone Dominance Gauntlet trajectory: Gauntlet 1 closed in July (12 vendors, 30,000 drones at $5,000 each, $150M); Gauntlet 2 closes January (~60,000 units, 10 vendors); Gauntlet 4 (ends Jan 2028) targets 150,000 drones at $2,300 apiece — a stated objective and target price, not placed orders. Every figure rests on the single Pentagon channel; no spending breakdown or performance data published.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "X",
+      "desk": "US",
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4641652/centcom-benefits-from-project-agincourt-drone-dominance-efforts/",
+      "f": "verified",
+      "note": "Concrete benchmark for what a demand-aggregated, competition-driven attritable-drone acquisition model delivers in volume, unit cost and tempo within one year.",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "https://www.war.gov/News/News-Stories/Article/Article/4641652/centcom-benefits-from-project-agincourt-drone-dominance-efforts/",
+      "unverifiedClaims": [
+        "$782M/25,000-system delivery totals (single DoW release)",
+        "Gauntlet 1-2 vendor/volume/price specifics",
+        "150,000 at $2,300 is a target, not orders"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -3570,28 +4075,51 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-02",
-      "out": "Leonardo DRS / DefenseScoop",
-      "ttl": "Leonardo DRS joins AeroVironment on E-HEL — US Army's first directed-energy production programme builds its supply chain",
-      "sum": "[Corroborated programme; subcontract company-announced] Leonardo DRS announced (2 Nov) selection by prime AeroVironment to provide vehicle integration, power and thermal-management subsystems for the Army's Enduring High Energy Laser programme, under the $464.8M September production OTA that officials call the first production contract for directed-energy weapons in US history (their characterisation). AV expects to deliver 'well into the dozens' of LOCUST X3 30 kW systems (company projection; quantities undisclosed), with integration options spanning JLTV, Infantry Squad Vehicle and palletised configurations. [Context — corroborated] AV's Palletized High-Energy Laser is separately one of four systems picked for JIATF-401's directed-energy pilot ahead of a December shoot-off at Dugway (Breaking Defense, Air & Space Forces Magazine).",
+      "out": "L3Harris",
+      "ttl": "L3Harris claims $121M in US Army production orders for LOCODA LPI/LPD vehicle data radios",
+      "sum": "[Vendor announcement, uncorroborated — no matching DoD contract announcement found] L3Harris announced (2 Nov) multiple US Army production orders totalling $121M for its Low-Cost Data Radio (LOCODA), a vehicle radio the company says leverages existing installation kits to cut fielding time and cost (the release does not explicitly confirm the kits are already fitted on Army vehicles today). Company-stated capabilities: narrowband and wideband waveforms including anti-jam, low-probability-of-intercept/low-probability-of-detection and MANET modes plus SINCGARS, giving commanders access to Army C2 applications over multiple transports on one platform. Quantities, order breakdown and delivery schedules undisclosed. All other coverage derives from the release.",
       "tech": [
-        "dews"
+        "data"
       ],
-      "pf": "P5",
+      "pf": "P3",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/11/02/army-high-energy-laser-program-leonardo-drs-av/",
+      "url": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-receives-121-million-orders-support-army-command-control",
       "f": "verified",
-      "note": "20 kW-class counter-drone lasers are past prototyping into a real production supply chain — the maturity signal needed before committing to directed energy in a layered C-UAS mix.",
-      "serial": "D-1",
+      "note": "Production-scale buying of LPI/LPD- and MANET-capable radios that retrofit existing vehicle install kits — a fast, low-cost path to spectrum-survivable mounted C2 transport worth benchmarking.",
+      "serial": "D-2",
       "saved": false,
       "flagged": false,
-      "sourceType": "primary-media",
+      "sourceType": "official",
+      "corroborated": false,
+      "confidence": "medium",
+      "primarySourceUrl": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-receives-121-million-orders-support-army-command-control",
+      "unverifiedClaims": [
+        "$121M combined value (company-claimed)",
+        "All waveform/capability claims vendor-stated"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-11-02",
+      "out": "DroneLife / SAM.gov",
+      "ttl": "US Navy opens TRUAS Increment II competition for Marine Corps tactical resupply cargo drones",
+      "sum": "[Official SAM.gov solicitation (30 Oct), independently reported by DroneLife, Navy Times and Aviation Week] The Navy's Direct Reporting Portfolio Manager for Robotic and Autonomous Systems opened Tactical Resupply UAS Increment II — follow-on to the Marine Corps' TRV-150, shifting from battery-electric to heavy-fuel/hybrid propulsion — under the Unmanned Logistics System-Air mission. Demonstrators up to 350 lb MGTOW must carry 100 lb out 40 nm and return, and 150 lb over a 10 nm leg, without refuelling, at 50+ knots, no catapult or net. Flight demonstration at Huntsville, Alabama, 25 Jan-5 Feb 2027; white papers due 30 Nov via the Naval Aviation Systems Consortium (membership required for OT eligibility), with OT prototype agreements possible, a sole-source production follow-on for a successful prototype, and flight data potentially shared to the Army's Drones.Mil Marketplace.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://dronelife.com/2026/11/02/navy-drpm-ras-seeks-cargo-drones-for-marine-corps/",
+      "f": "verified",
+      "note": "Sets the emerging benchmark payload-range points (100 lb over 40 nm) for small-unit aerial resupply and shows a fast OT route from demonstration to production worth watching for mature candidates.",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://www.leonardodrs.com/news/press-releases/leonardo-drs-selected-by-av-for-u-s-armys-enduring-high-energy-laser-production-program/",
-      "unverifiedClaims": [
-        "Subcontract value undisclosed",
-        "Delivery quantities are AV projections"
-      ],
+      "primarySourceUrl": "https://sam.gov/workspace/contract/opp/adbd42e01785460883a13bde9a726b65/view",
+      "unverifiedClaims": [],
       "dateLastChecked": "2026-11-13"
     },
     {
@@ -3622,50 +4150,27 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-11-02",
-      "out": "DroneLife / SAM.gov",
-      "ttl": "US Navy opens TRUAS Increment II competition for Marine Corps tactical resupply cargo drones",
-      "sum": "[Official SAM.gov solicitation (30 Oct), independently reported by DroneLife, Navy Times and Aviation Week] The Navy's Direct Reporting Portfolio Manager for Robotic and Autonomous Systems opened Tactical Resupply UAS Increment II — follow-on to the Marine Corps' TRV-150, shifting from battery-electric to heavy-fuel/hybrid propulsion — under the Unmanned Logistics System-Air mission. Demonstrators up to 350 lb MGTOW must carry 100 lb out 40 nm and return, and 150 lb over a 10 nm leg, without refuelling, at 50+ knots, no catapult or net. Flight demonstration at Huntsville, Alabama, 25 Jan-5 Feb 2027; white papers due 30 Nov via the Naval Aviation Systems Consortium (membership required for OT eligibility), with OT prototype agreements possible, a sole-source production follow-on for a successful prototype, and flight data potentially shared to the Army's Drones.Mil Marketplace.",
+      "out": "Leonardo DRS / DefenseScoop",
+      "ttl": "Leonardo DRS joins AeroVironment on E-HEL — US Army's first directed-energy production programme builds its supply chain",
+      "sum": "[Corroborated programme; subcontract company-announced] Leonardo DRS announced (2 Nov) selection by prime AeroVironment to provide vehicle integration, power and thermal-management subsystems for the Army's Enduring High Energy Laser programme, under the $464.8M September production OTA that officials call the first production contract for directed-energy weapons in US history (their characterisation). AV expects to deliver 'well into the dozens' of LOCUST X3 30 kW systems (company projection; quantities undisclosed), with integration options spanning JLTV, Infantry Squad Vehicle and palletised configurations. [Context — corroborated] AV's Palletized High-Energy Laser is separately one of four systems picked for JIATF-401's directed-energy pilot ahead of a December shoot-off at Dugway (Breaking Defense, Air & Space Forces Magazine).",
       "tech": [
-        "robo"
+        "dews"
       ],
-      "pf": "P7",
+      "pf": "P5",
       "desk": "US",
-      "url": "https://dronelife.com/2026/11/02/navy-drpm-ras-seeks-cargo-drones-for-marine-corps/",
+      "url": "https://defensescoop.com/2026/11/02/army-high-energy-laser-program-leonardo-drs-av/",
       "f": "verified",
-      "note": "Sets the emerging benchmark payload-range points (100 lb over 40 nm) for small-unit aerial resupply and shows a fast OT route from demonstration to production worth watching for mature candidates.",
-      "serial": "W-2",
+      "note": "20 kW-class counter-drone lasers are past prototyping into a real production supply chain — the maturity signal needed before committing to directed energy in a layered C-UAS mix.",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
-      "sourceType": "official",
+      "sourceType": "primary-media",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://sam.gov/workspace/contract/opp/adbd42e01785460883a13bde9a726b65/view",
-      "unverifiedClaims": [],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-11-02",
-      "out": "L3Harris",
-      "ttl": "L3Harris claims $121M in US Army production orders for LOCODA LPI/LPD vehicle data radios",
-      "sum": "[Vendor announcement, uncorroborated — no matching DoD contract announcement found] L3Harris announced (2 Nov) multiple US Army production orders totalling $121M for its Low-Cost Data Radio (LOCODA), a vehicle radio the company says leverages existing installation kits to cut fielding time and cost (the release does not explicitly confirm the kits are already fitted on Army vehicles today). Company-stated capabilities: narrowband and wideband waveforms including anti-jam, low-probability-of-intercept/low-probability-of-detection and MANET modes plus SINCGARS, giving commanders access to Army C2 applications over multiple transports on one platform. Quantities, order breakdown and delivery schedules undisclosed. All other coverage derives from the release.",
-      "tech": [
-        "data"
-      ],
-      "pf": "P3",
-      "desk": "US",
-      "url": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-receives-121-million-orders-support-army-command-control",
-      "f": "verified",
-      "note": "Production-scale buying of LPI/LPD- and MANET-capable radios that retrofit existing vehicle install kits — a fast, low-cost path to spectrum-survivable mounted C2 transport worth benchmarking.",
-      "serial": "D-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": false,
-      "confidence": "medium",
-      "primarySourceUrl": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-receives-121-million-orders-support-army-command-control",
+      "primarySourceUrl": "https://www.leonardodrs.com/news/press-releases/leonardo-drs-selected-by-av-for-u-s-armys-enduring-high-energy-laser-production-program/",
       "unverifiedClaims": [
-        "$121M combined value (company-claimed)",
-        "All waveform/capability claims vendor-stated"
+        "Subcontract value undisclosed",
+        "Delivery quantities are AV projections"
       ],
       "dateLastChecked": "2026-11-13"
     },
@@ -3697,6 +4202,32 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-10-30",
+      "out": "UN (press.un.org) / dig.watch",
+      "ttl": "First Committee mandates 2027-28 Geneva structured dialogues on military AI, 171-4",
+      "sum": "[Official UN record; secondary detail partially single-source] The First Committee approved A/C.1/81/L.34 on AI in the military domain (30 Oct) by 171-4-6; North Korea, Israel, Russia and the US voted against. The resolution convenes structured dialogues in Geneva in 2027 and 2028 on military AI beyond autonomous weapons — intelligence analysis, surveillance, targeting support, planning and operational decision-making — building on resolutions 79/239 and 80/58 (the two-three-day format and ROK/Netherlands lead on this draft are reported but not independently verified; the L.34 text itself was unfetchable). Plenary adoption pending December.",
+      "tech": [
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://dig.watch/updates/un-approves-dialogue-on-military-ai",
+      "f": "verified",
+      "note": "These dialogues will shape accountability and human-judgment norms for exactly the AI decision-support and targeting tools armies are now adopting — with the US, Russia and (by abstention) China outside the consensus.",
+      "serial": "S-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "medium",
+      "primarySourceUrl": "https://press.un.org/en/2026/gadis3782.doc.htm",
+      "unverifiedClaims": [
+        "Dialogue duration/format details",
+        "Sponsor lead on L.34"
+      ],
+      "dateLastChecked": "2026-11-13"
+    },
+    {
+      "date": "2026-10-30",
       "out": "Xinhua via Reuters",
       "ttl": "China claims first GJ-21 stealth drone catapult launch and recovery from Type 076 amphibious assault ship Sichuan",
       "sum": "[State-media claim, single channel — no independent imagery] Xinhua announced (30 Oct) the GJ-21 carrier-based stealth reconnaissance-strike drone completed its first launch and landing aboard Sichuan, lead Type 076 amphibious assault ship (40,000+ tonnes, full-length flight deck); the electromagnetic-catapult and arrested-recovery detail appears in the PLAN statement, and state-linked commentary adds claims the flying-wing UCAV is reusable with a substantial combat radius, able to deliver small glide-guided bombs. No photos or video of the actual flights released; date and location undisclosed; sustained operations unproven (CCTV's computer-generated launch depiction aired in July, not footage of this event). 'Breakthrough' is state media's characterisation.",
@@ -3723,55 +4254,26 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-13"
     },
     {
-      "date": "2026-10-30",
-      "out": "UN (press.un.org) / dig.watch",
-      "ttl": "First Committee mandates 2027-28 Geneva structured dialogues on military AI, 171-4",
-      "sum": "[Official UN record; secondary detail partially single-source] The First Committee approved A/C.1/81/L.34 on AI in the military domain (30 Oct) by 171-4-6; North Korea, Israel, Russia and the US voted against. The resolution convenes structured dialogues in Geneva in 2027 and 2028 on military AI beyond autonomous weapons — intelligence analysis, surveillance, targeting support, planning and operational decision-making — building on resolutions 79/239 and 80/58 (the two-three-day format and ROK/Netherlands lead on this draft are reported but not independently verified; the L.34 text itself was unfetchable). Plenary adoption pending December.",
+      "date": "2026-10-29",
+      "out": "UN (press.un.org)",
+      "ttl": "UN First Committee passes LAWS resolution 163-5 over US and Russian opposition",
+      "sum": "[Official UN record] The UN General Assembly First Committee approved draft resolution A/C.1/81/L.37 on lethal autonomous weapons systems (29 Oct) by 163-5 with 9 abstentions, calling for progress towards negotiations on an international instrument. Belarus, North Korea, Israel, Russia and the United States voted against; abstainers included China, Iran, Poland, Saudi Arabia and Türkiye. Plenary adoption expected in December (expectation, not yet fact); the text feeds directly into the CCW Review Conference opening 16 November.",
       "tech": [
         "ai"
       ],
       "pf": "P4",
       "desk": "US",
-      "url": "https://dig.watch/updates/un-approves-dialogue-on-military-ai",
+      "url": "https://press.un.org/en/2026/gadis3781.doc.htm",
       "f": "verified",
-      "note": "These dialogues will shape accountability and human-judgment norms for exactly the AI decision-support and targeting tools armies are now adopting — with the US, Russia and (by abstention) China outside the consensus.",
+      "note": "The treaty track on autonomous weapons is hardening while every major military-AI power stands outside it — the normative baseline Army autonomy ROE and procurement policy will be measured against.",
       "serial": "S-1",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
       "corroborated": true,
-      "confidence": "medium",
-      "primarySourceUrl": "https://press.un.org/en/2026/gadis3782.doc.htm",
-      "unverifiedClaims": [
-        "Dialogue duration/format details",
-        "Sponsor lead on L.34"
-      ],
-      "dateLastChecked": "2026-11-13"
-    },
-    {
-      "date": "2026-10-29",
-      "out": "Euromaidan Press / Vlasiuk",
-      "ttl": "Russia fits Geran drones with magnetometer heading units to ride through GPS jamming — built on Western electronics",
-      "sum": "[Two institutionally distinct Ukrainian government channels; no non-Ukrainian verification] Ukraine's sanctions commissioner Vladyslav Vlasiuk published teardown findings (28 Oct) showing Russia installs magnetometers in Geran tail sections, giving a heading reference that holds course through satnav jamming (he named no specific models). The component identification — a 'MOKh' unit built around a PNI5GA magnetometer from US firm PNI Sensor, paired with the SADRA inertial module to reduce gyroscope drift — comes from a separate HUR report (5 Oct, specific to the upgraded Geran-4); no statement from PNI Sensor or US agencies. Vlasiuk: 'Western electronics are at the core everywhere'; Ukraine is also studying a newly observed Russian jamming device. Sits alongside Russia's wider shift to satnav-independent guidance (optical correlation on Geran-4/5).",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P2",
-      "desk": "EU",
-      "url": "https://euromaidanpress.com/2026/10/29/ukraine-finds-russias-geran-drones-fitted-with-a-compass-that-works-through-gps-jamming-but-western-electronics-still-at-their-core/",
-      "f": "verified",
-      "note": "Adversary one-way attack drones are shedding GNSS dependence faster than sanctions bite — a C-UAS concept leaning on GPS denial alone will fail; the layer needs hard-kill and sensor-agnostic defeat options.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "medium",
-      "primarySourceUrl": "https://gur.gov.ua/en/content/warsanctions-optychna-navihatsiia-nova-bch-ta-kompas-hur-publikuie-dani-pro-novu-modyfikatsiiu-vorozhykh-heran4",
-      "unverifiedClaims": [
-        "PNI5GA/PNI Sensor attribution (HUR claim)",
-        "SADRA pairing and drift-reduction effect (HUR technical claims)"
-      ],
+      "confidence": "high",
+      "primarySourceUrl": "https://press.un.org/en/2026/gadis3781.doc.htm",
+      "unverifiedClaims": [],
       "dateLastChecked": "2026-11-13"
     },
     {
@@ -3803,25 +4305,28 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-10-29",
-      "out": "UN (press.un.org)",
-      "ttl": "UN First Committee passes LAWS resolution 163-5 over US and Russian opposition",
-      "sum": "[Official UN record] The UN General Assembly First Committee approved draft resolution A/C.1/81/L.37 on lethal autonomous weapons systems (29 Oct) by 163-5 with 9 abstentions, calling for progress towards negotiations on an international instrument. Belarus, North Korea, Israel, Russia and the United States voted against; abstainers included China, Iran, Poland, Saudi Arabia and Türkiye. Plenary adoption expected in December (expectation, not yet fact); the text feeds directly into the CCW Review Conference opening 16 November.",
+      "out": "Euromaidan Press / Vlasiuk",
+      "ttl": "Russia fits Geran drones with magnetometer heading units to ride through GPS jamming — built on Western electronics",
+      "sum": "[Two institutionally distinct Ukrainian government channels; no non-Ukrainian verification] Ukraine's sanctions commissioner Vladyslav Vlasiuk published teardown findings (28 Oct) showing Russia installs magnetometers in Geran tail sections, giving a heading reference that holds course through satnav jamming (he named no specific models). The component identification — a 'MOKh' unit built around a PNI5GA magnetometer from US firm PNI Sensor, paired with the SADRA inertial module to reduce gyroscope drift — comes from a separate HUR report (5 Oct, specific to the upgraded Geran-4); no statement from PNI Sensor or US agencies. Vlasiuk: 'Western electronics are at the core everywhere'; Ukraine is also studying a newly observed Russian jamming device. Sits alongside Russia's wider shift to satnav-independent guidance (optical correlation on Geran-4/5).",
       "tech": [
-        "ai"
+        "robo"
       ],
-      "pf": "P4",
-      "desk": "US",
-      "url": "https://press.un.org/en/2026/gadis3781.doc.htm",
+      "pf": "P2",
+      "desk": "EU",
+      "url": "https://euromaidanpress.com/2026/10/29/ukraine-finds-russias-geran-drones-fitted-with-a-compass-that-works-through-gps-jamming-but-western-electronics-still-at-their-core/",
       "f": "verified",
-      "note": "The treaty track on autonomous weapons is hardening while every major military-AI power stands outside it — the normative baseline Army autonomy ROE and procurement policy will be measured against.",
-      "serial": "S-1",
+      "note": "Adversary one-way attack drones are shedding GNSS dependence faster than sanctions bite — a C-UAS concept leaning on GPS denial alone will fail; the layer needs hard-kill and sensor-agnostic defeat options.",
+      "serial": "W-4",
       "saved": false,
       "flagged": false,
       "sourceType": "official",
       "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://press.un.org/en/2026/gadis3781.doc.htm",
-      "unverifiedClaims": [],
+      "confidence": "medium",
+      "primarySourceUrl": "https://gur.gov.ua/en/content/warsanctions-optychna-navihatsiia-nova-bch-ta-kompas-hur-publikuie-dani-pro-novu-modyfikatsiiu-vorozhykh-heran4",
+      "unverifiedClaims": [
+        "PNI5GA/PNI Sensor attribution (HUR claim)",
+        "SADRA pairing and drift-reduction effect (HUR technical claims)"
+      ],
       "dateLastChecked": "2026-11-13"
     },
     {
@@ -3877,47 +4382,90 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-10-23",
-      "out": "U.S. Department of War",
-      "ttl": "Project Agincourt Leaders Reach Out to Industry With Path Forward",
-      "sum": "Official DoD news story (war.gov, 23 Oct 2026, C. Todd Lopez — byline and page unverifiable directly, HTTP 403/no archive) reporting an open letter [official claim, uncorroborated as a document] from Project Agincourt leads Owen West and Senior Chief Max Strasiser setting two missions: stand up a four-star Autonomous Warfare Command (AUTOWARCOM) by 1 Oct 2027 as tasked by SecWar Hegseth's 30 Sep State of the Force address, and continue DRPM-UxS work under a 'combat-first' acquisition model pushing procurement decisions and funding to frontline units [official claim, single-channel]. Core thresholds — the 1 Oct 2027 deadline, West/Strasiser leadership, four-star status, and service-like authorities contingent on Congressional legislation — are independently corroborated (army.mil, PA wire, GT Law, EDR Magazine, defence-industry.eu) [corroborated fact]; the letter's acquisition-model specifics and two-mission framing rest on DoD channels alone [uncorroborated]. Treat as official hardening of the registered ~20 Oct Agincourt serial (companion war.gov release 21 Oct precedes it), fixing Q7 thresholds as stated policy pending legislation — an organisational/resourcing commitment, not evidence of capability or effectiveness. [Re-checked 13 Nov — flag retained] The letter's acquisition specifics remain single-channel (Military Aerospace's account derives from the letter itself). Independently reported legislative state (Arms Control Today, Nov): AUTOWARCOM requires Congressional authorisation and remains unenacted — the SASC draft FY27 NDAA recommends a similar four-star command under a different name, the House-passed NDAA has no such provision, the $53.6B autonomy investment rides on a reconciliation bill of doubtful passage, and the Defense Autonomous Warfare Group has been folded into a task force under SOCOM. Re-check at FY27 NDAA conference. [Re-checked 20 Nov] The legislative state is now independently documented by CRS Insight IN12757 (18 Nov; see separate item): Senate S.4784 Sec 917 would permissively authorise a renamed 'RASCOM' with bounded authorities, the House bill is silent, and no commander has been nominated. The letter's own acquisition specifics remain single-channel.",
+      "out": "L3Harris",
+      "ttl": "L3Harris Receives Contract to Develop Long-Range Drone Interceptor (Xtended Range Counter-sUAS Missile)",
+      "sum": "[Contracted — vendor announcement, uncorroborated] L3Harris announced (23 Oct 2026) that US Army DEVCOM Aviation & Missile Center awarded it up to $60M over three years under the Xtended Range Counter-sUAS Missile (XRC) S&T effort, advancing to the project's second phase: flight performance testing of a fully integrated interceptor combining air-breathing ramjet propulsion with 'advanced seeker technologies' against small-to-medium UAS and traditional SHORAD threats. Resourcing fact, not capability: the $60M is an 'up to' ceiling the company cautions is not guaranteed; no range, speed, unit-cost or seeker figures are disclosed; 'modular, cost-effective, deployable from existing launch platforms' are unverified vendor claims; and same-day Defense War Room coverage derives from the release, with no Army/DoD confirmation located. [Context — independently established] The XRC program itself is real (Northrop Grumman previously held an $18.8M XRC ramjet-propulsion contract with the same customer), making this a credible phase advance on the affordable long-range C-UAS interceptor track — maturity remains 'reported' until flight tests occur. [Re-checked 13 Nov — flag retained] No confirmation independent of L3Harris found through 13 Nov: Inside Defense and Army Technology coverage is company-sourced; no DoD contracts announcement located; one outlet diverges on whether the award covers propulsion only or an integrated interceptor. Re-check next sweep. [Re-checked 20 Nov — flag retained] Still no DoD contracts entry, Army statement or budget-document confirmation; all coverage remains company-sourced. The $60M is a three-year ceiling for Phase 2 flight testing, not a committed value. Next check: war.gov daily contracts and FY28 Army RDT&E justification books. [Re-checked 27 Nov — still-single-channel] All coverage still traces to the 23 Oct release; no defense.gov daily-contracts entry, Army statement or budget-document confirmation through 27 Nov. Action: Keep company-only caveat; re-check defense.gov daily contracts and FY28 RDT&E books next sweep. [Re-checked 4 Dec — flag retained] Still company-sourced; programme existence (not award value) grounded in a 2024 DEVCOM AvMC SAM.gov sources-sought notice.",
       "tech": [
-        "robo",
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.l3harris.com/newsroom/press-release/2026/10/l3harris-receives-contract-develop-long-range-drone-interceptor",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "vendor",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": "https://www.l3harris.com/newsroom/press-release/2026/10/l3harris-receives-contract-develop-long-range-drone-interceptor",
+      "unverifiedClaims": "No independent Army/DoD confirmation of the award located; Defense War Room's same-day article restates the release (sole quote is L3Harris's Scott Alexander) and is not corroboration. The $60M is an 'up to' ceiling L3Harris itself cautions is not guaranteed funding. All performance claims are vendor-sourced and figure-free: 'greater range, speed and operational flexibility than current systems', air-breathing ramjet fuel-efficiency/range benefit, 'advanced seeker technologies', and 'modular, cost-effective, deployable from existing launch platforms'. Number of phase-two performers undisclosed. 'XRC' abbreviation and the S&T/not-program-of-record characterization come from secondary coverage, not the release body (though consistent with the independently documented DEVCOM AvMC XRC effort, e.g. Northrop's $18.8M XRC propulsion contract).",
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-10-23",
+      "out": "The Aviationist",
+      "ttl": "TRV-150 Drone Uses Three-Pod APKWS Launcher in Counter-UAS Test",
+      "sum": "BAE Systems announced (vendor claim, 22-23 Oct 2026) that a SURVICE-adapted TRV-150 (Malloy T-150) quadcopter fitted with a FalconWorks three-pod APKWS launcher intercepted multiple one-way attack drones in a single sortie without landing to reload, during OUSD(R&E)'s Mission Capabilities Joint Readiness Experimentation at Eglin AFB in late September 2026 (reported 21-25 Sep); the exercise is a verified DoD event, but all intercept results are vendor-reported with no independent or official confirmation, and BAE withheld kill counts (\"up to three\" is journalist inference). The claim builds on a July 2025 single-shot APKWS firing at Dugway and a May 2026 three-shot launcher evaluation at Fort Rucker (both vendor-stated); maritime counter-UAS use is a stated future objective, not demonstrated. If accurate, this converts a logistics UAS into a reusable multi-kill airborne interceptor — a cost-exchange and magazine-depth mover for Q1 with Q4 crossover — though the ~$35k rocket cost and Shahed-class target characterization are analyst gloss, not in the reporting. [Re-checked 13 Nov — flag retained] All coverage traces to one BAE Systems announcement (trials 21-25 Sept, Eglin AFB, OUSD R&E Joint Readiness Experimentation); no US government statement, intercept count or target-type disclosure. Primary is the BAE announcement; watch for OUSD R&E/Army confirmation and flagged maritime follow-on trials. [Re-checked 20 Nov — flag retained] Coverage still rests on BAE's release (the SURVICE partner quote is not government corroboration); no OUSD R&E/Army/Eglin statement, and the flagged maritime follow-on has not been reported. [Re-checked 27 Nov — still-single-channel] Sourcing remains BAE release/social plus SURVICE; no government official quoted; maritime use only a plan to explore. No confirmation or maritime trial through 27 Nov. Action: Hold BAE-only; watch for the maritime trial and any OUSD(R&E)/Army readout. [Re-checked 4 Dec — flag retained, context recovered] The Eglin intercept claim remains BAE-only, but the separate May 2026 Fort Rucker three-shot APKWS live-fire WAS announced in an Army release — prior government corroboration of the integration, though not of the October intercept claim. No maritime trial yet.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://theaviationist.com/2026/10/23/trv-150-drone-three-pod-apkws-counter-uas-test/",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "single-secondary",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": "https://www.baesystems.com/en/article/UK-built-uncrewed-air-system-advanced-low-cost-counter-drone-capability",
+      "unverifiedClaims": "Exact number of drones intercepted (BAE withheld it; \"up to three\" is journalist inference from launcher capacity); overall success rate and whether any shots missed; \"production-ready\" status of the three-pod launcher (vendor description); target drones being Shahed-class (BAE says only \"one-way attack drones\"; Shahed-class is the trawler's gloss); the ~$35k per-rocket cost (analyst figure, not in the reporting); any naval capability (stated future objective only, not demonstrated).",
+      "dateLastChecked": "2026-12-04"
+    },
+    {
+      "date": "2026-10-23",
+      "out": "Baltic Sentinel",
+      "ttl": "Hunted by drones, hampered by jamming: how Ukraine currently uses HIMARS",
+      "sum": "[Reported — single crew, uncorroborated] Front-line interview (Baltic Sentinel/Postimees Grupp, 23 Oct 2026) with one Ukrainian HIMARS operator: GPS is 'often jammed', degrading launcher navigation, with interference from both Russian EW and friendly Ukrainian counter-drone jamming, and crews cannot determine whether EW affected a rocket in flight. [Reported — crew estimates] Russian ZALA/Supercam ISR has expanded the kill zone, pushing launchers deeper and compressing exposure to ~95% shelter time and up to 15 minutes out per mission; the crew states munition stocks are currently sufficient and asks for anti-jam/anti-spoof protection. Admissions against interest, consistent with independent 2023-25 reporting of GMLRS degradation under Russian jamming, but all figures are one crew's estimates — treat as corroborating texture for Q2's PNT-denial premise and as the register's first direct evidence of friendly-EW interference with own PNT-dependent fires, not as measured data.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P3",
+      "desk": "EU",
+      "url": "https://balticsentinel.eu/8570131/hunted-by-drones-hampered-by-jamming-how-ukraine-currently-uses-himars",
+      "f": "verified",
+      "serial": "D-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "general_press",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": "https://balticsentinel.eu/8570131/hunted-by-drones-hampered-by-jamming-how-ukraine-currently-uses-himars",
+      "unverifiedClaims": "All quantitative and operational specifics are a single crew's own estimates, uncorroborated: ~95% time in shelter and up to 15 minutes exposure per mission; munition stocks 'sufficient' (crew-level view, no official confirmation); friendly Ukrainian counter-drone EW affecting crew operations (admission against interest, but one crew's experience); ZALA/Supercam specifically hunting HIMARS and shelters becoming Iskander targets (crew belief, not experienced by this crew); whether EW ever affected a rocket in flight (the crew itself says it cannot determine this). The core qualitative claim — Russian jamming degrading HIMARS/GMLRS navigation and accuracy — is consistent with independent 2023-25 reporting chains but this interview adds no independent confirmation.",
+      "dateLastChecked": "2026-10-24"
+    },
+    {
+      "date": "2026-10-23",
+      "out": "DefenseScoop",
+      "ttl": "Pentagon issues guidance on AI procurements to support Trump's 'truth-seeking' and 'ideological neutrality' directives",
+      "sum": "DefenseScoop (trade press, 23 Oct 2026; sole outlet found, uncorroborated) reports a 20 Oct 2026 memo from John Tenaglia, Principal Director for Defense Pricing, Contracting and Acquisition Policy, giving acquisition leaders of the military departments, SOCOM, CYBERCOM, TRANSCOM and DoD agencies/field activities adaptable templates and standardized solicitation and contract language to document and enforce \"Unbiased AI Principles\" in LLM procurements, implementing EO 14319 (\"Preventing Woke AI\") and OMB memo M-26-04 (both independently verified primary documents, Jul/Dec 2025). Reported fact: Tenaglia states compliance with the White House directives is mandatory, and vendors must supply enough information for DoD to judge LLM compliance, scaled to the contractor's position in the software supply chain; the memo itself is not public, so all memo content rests on DefenseScoop's account. This is a process/resourcing fact about US military AI acquisition governance — the DoD-binding implementation of a directive set in Dec 2025 — not evidence of effect on model availability, vendor behaviour or acquisition tempo.",
+      "tech": [
         "ai"
       ],
       "pf": "P4",
       "desk": "US",
-      "url": "https://www.war.gov/News/News-Stories/Article/Article/4632827/project-agincourt-leaders-reach-out-to-industry-with-path-forward/",
+      "url": "https://defensescoop.com/2026/10/23/pentagon-guidance-ai-procurement-trump-directive/",
       "f": "verified",
       "serial": "W-5",
       "saved": false,
       "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
+      "sourceType": "trade_press",
+      "corroborated": false,
       "confidence": "moderate",
-      "primarySourceUrl": "https://www.war.gov/News/News-Stories/Article/Article/4632827/project-agincourt-leaders-reach-out-to-industry-with-path-forward/",
-      "unverifiedClaims": "The 23 Oct war.gov article itself (HTTP 403 on fetch, no Wayback capture, no search-index hit for the exact title or a C. Todd Lopez-Agincourt byline); the existence and text of the West/Strasiser open letter to the joint force and industry; the 'combat-first' acquisition model relocating procurement decisions and funding to frontline units with speed-to-fielding as the success metric; the explicit two-mission framing; the companion war.gov release article 4630269 (21 Oct), which was also not independently located.",
-      "dateLastChecked": "2026-11-20"
-    },
-    {
-      "date": "2026-10-23",
-      "out": "NPR",
-      "ttl": "The Pentagon's guidelines for 'responsible AI' aren't always followed, report shows",
-      "sum": "NPR (23 Oct 2026, general press) reports GAO-27-107837 (official audit, published 14 Oct) finding DoD's responsible-AI framework under-enforced: verified against the GAO product page and independent Military Times/Stars & Stripes coverage (21 Oct) are the CDAO Responsible AI Division filling only 3 of 10 authorised posts as of Feb 2026, the RAI Working Council not meeting from late 2024 to Aug 2025, DoD concurring with both GAO recommendations, and (trade-press-corroborated) 29 of 64 RAI Strategy pathway efforts incomplete as of Apr 2026. NPR-only claims, labelled as such: the 10-of-300+ project survey breakdown (6 identified operational-environment risks, 4 said requirements misaligned with RAI tenets, 3 unsure of post-deployment monitoring), the GAO review lead's characterisation of the 2021 tenets as a non-binding memo, GAO judging the vacancies unlikely to be filled, and non-implementation as of 22 Oct — the GAO highlights page frames the same survey differently, so treat NPR's breakdown as that outlet's reading of the full report. Dating: underlying development first reported 14 Oct (GAO)/21 Oct (trade press); this 23 Oct piece is in-window only as the first broad mainstream treatment — deduplicate against any already-registered GAO or Military Times entries.",
-      "tech": [
-        "ai"
-      ],
-      "pf": "P4",
-      "desk": "US",
-      "url": "https://npr.org/2026/10/23/nx-s1-6012296/ai-department-of-defense-war",
-      "f": "verified",
-      "serial": "S-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "general_press",
-      "corroborated": true,
-      "confidence": "moderate",
-      "primarySourceUrl": "https://www.gao.gov/products/gao-27-107837",
-      "unverifiedClaims": "Single-source to NPR (not confirmable against the GAO product page, full PDF not fetched): the 10-project survey breakdown as framed (6 of 10 identified operational-environment risks; 4 said requirements not aligned with RAI tenets; 3 did not know about post-deployment continuous monitoring) — the GAO highlights page describes the 10-component survey differently (6 of 10 said resource-sharing would benefit; 4 faced implementation challenges during the council's dormancy), so NPR's figures are its reading of the full report; the characterisation of the 2021 tenets as a non-binding memo (interview quote from the GAO review lead, not report text); GAO judging DoD 'unlikely' to fill the remaining posts; recommendations unimplemented as of 22 Oct; the survey including target-identification and surveillance-processing tools; KPBS/KUNM/WBGO syndication (immaterial, unchecked). The 29-of-64 figure is trade-press-corroborated (Military Times, Stripes) but not on the GAO highlights page.",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "The memo text itself — not publicly posted, known only through DefenseScoop's account quoting it; the characterisation of templates as \"mandatory\" (article: compliance mandatory, templates adaptable); disclosure requirements scaling with \"acquisition risk level\" (article confirms scaling by contractor supply-chain position only); any downstream effect on which models the US military can buy or on acquisition speed (the trawl's whyMaterial inference, not a reported fact).",
       "dateLastChecked": "2026-10-24"
     },
     {
@@ -3945,114 +4493,48 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-10-23",
-      "out": "DefenseScoop",
-      "ttl": "Pentagon issues guidance on AI procurements to support Trump's 'truth-seeking' and 'ideological neutrality' directives",
-      "sum": "DefenseScoop (trade press, 23 Oct 2026; sole outlet found, uncorroborated) reports a 20 Oct 2026 memo from John Tenaglia, Principal Director for Defense Pricing, Contracting and Acquisition Policy, giving acquisition leaders of the military departments, SOCOM, CYBERCOM, TRANSCOM and DoD agencies/field activities adaptable templates and standardized solicitation and contract language to document and enforce \"Unbiased AI Principles\" in LLM procurements, implementing EO 14319 (\"Preventing Woke AI\") and OMB memo M-26-04 (both independently verified primary documents, Jul/Dec 2025). Reported fact: Tenaglia states compliance with the White House directives is mandatory, and vendors must supply enough information for DoD to judge LLM compliance, scaled to the contractor's position in the software supply chain; the memo itself is not public, so all memo content rests on DefenseScoop's account. This is a process/resourcing fact about US military AI acquisition governance — the DoD-binding implementation of a directive set in Dec 2025 — not evidence of effect on model availability, vendor behaviour or acquisition tempo.",
+      "out": "NPR",
+      "ttl": "The Pentagon's guidelines for 'responsible AI' aren't always followed, report shows",
+      "sum": "NPR (23 Oct 2026, general press) reports GAO-27-107837 (official audit, published 14 Oct) finding DoD's responsible-AI framework under-enforced: verified against the GAO product page and independent Military Times/Stars & Stripes coverage (21 Oct) are the CDAO Responsible AI Division filling only 3 of 10 authorised posts as of Feb 2026, the RAI Working Council not meeting from late 2024 to Aug 2025, DoD concurring with both GAO recommendations, and (trade-press-corroborated) 29 of 64 RAI Strategy pathway efforts incomplete as of Apr 2026. NPR-only claims, labelled as such: the 10-of-300+ project survey breakdown (6 identified operational-environment risks, 4 said requirements misaligned with RAI tenets, 3 unsure of post-deployment monitoring), the GAO review lead's characterisation of the 2021 tenets as a non-binding memo, GAO judging the vacancies unlikely to be filled, and non-implementation as of 22 Oct — the GAO highlights page frames the same survey differently, so treat NPR's breakdown as that outlet's reading of the full report. Dating: underlying development first reported 14 Oct (GAO)/21 Oct (trade press); this 23 Oct piece is in-window only as the first broad mainstream treatment — deduplicate against any already-registered GAO or Military Times entries.",
       "tech": [
         "ai"
       ],
       "pf": "P4",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/10/23/pentagon-guidance-ai-procurement-trump-directive/",
+      "url": "https://npr.org/2026/10/23/nx-s1-6012296/ai-department-of-defense-war",
       "f": "verified",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": false,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "The memo text itself — not publicly posted, known only through DefenseScoop's account quoting it; the characterisation of templates as \"mandatory\" (article: compliance mandatory, templates adaptable); disclosure requirements scaling with \"acquisition risk level\" (article confirms scaling by contractor supply-chain position only); any downstream effect on which models the US military can buy or on acquisition speed (the trawl's whyMaterial inference, not a reported fact).",
-      "dateLastChecked": "2026-10-24"
-    },
-    {
-      "date": "2026-10-23",
-      "out": "Baltic Sentinel",
-      "ttl": "Hunted by drones, hampered by jamming: how Ukraine currently uses HIMARS",
-      "sum": "[Reported — single crew, uncorroborated] Front-line interview (Baltic Sentinel/Postimees Grupp, 23 Oct 2026) with one Ukrainian HIMARS operator: GPS is 'often jammed', degrading launcher navigation, with interference from both Russian EW and friendly Ukrainian counter-drone jamming, and crews cannot determine whether EW affected a rocket in flight. [Reported — crew estimates] Russian ZALA/Supercam ISR has expanded the kill zone, pushing launchers deeper and compressing exposure to ~95% shelter time and up to 15 minutes out per mission; the crew states munition stocks are currently sufficient and asks for anti-jam/anti-spoof protection. Admissions against interest, consistent with independent 2023-25 reporting of GMLRS degradation under Russian jamming, but all figures are one crew's estimates — treat as corroborating texture for Q2's PNT-denial premise and as the register's first direct evidence of friendly-EW interference with own PNT-dependent fires, not as measured data.",
-      "tech": [
-        "dews"
-      ],
-      "pf": "P3",
-      "desk": "EU",
-      "url": "https://balticsentinel.eu/8570131/hunted-by-drones-hampered-by-jamming-how-ukraine-currently-uses-himars",
-      "f": "verified",
-      "serial": "D-2",
+      "serial": "S-1",
       "saved": false,
       "flagged": false,
       "sourceType": "general_press",
-      "corroborated": false,
+      "corroborated": true,
       "confidence": "moderate",
-      "primarySourceUrl": "https://balticsentinel.eu/8570131/hunted-by-drones-hampered-by-jamming-how-ukraine-currently-uses-himars",
-      "unverifiedClaims": "All quantitative and operational specifics are a single crew's own estimates, uncorroborated: ~95% time in shelter and up to 15 minutes exposure per mission; munition stocks 'sufficient' (crew-level view, no official confirmation); friendly Ukrainian counter-drone EW affecting crew operations (admission against interest, but one crew's experience); ZALA/Supercam specifically hunting HIMARS and shelters becoming Iskander targets (crew belief, not experienced by this crew); whether EW ever affected a rocket in flight (the crew itself says it cannot determine this). The core qualitative claim — Russian jamming degrading HIMARS/GMLRS navigation and accuracy — is consistent with independent 2023-25 reporting chains but this interview adds no independent confirmation.",
+      "primarySourceUrl": "https://www.gao.gov/products/gao-27-107837",
+      "unverifiedClaims": "Single-source to NPR (not confirmable against the GAO product page, full PDF not fetched): the 10-project survey breakdown as framed (6 of 10 identified operational-environment risks; 4 said requirements not aligned with RAI tenets; 3 did not know about post-deployment continuous monitoring) — the GAO highlights page describes the 10-component survey differently (6 of 10 said resource-sharing would benefit; 4 faced implementation challenges during the council's dormancy), so NPR's figures are its reading of the full report; the characterisation of the 2021 tenets as a non-binding memo (interview quote from the GAO review lead, not report text); GAO judging DoD 'unlikely' to fill the remaining posts; recommendations unimplemented as of 22 Oct; the survey including target-identification and surveillance-processing tools; KPBS/KUNM/WBGO syndication (immaterial, unchecked). The 29-of-64 figure is trade-press-corroborated (Military Times, Stripes) but not on the GAO highlights page.",
       "dateLastChecked": "2026-10-24"
     },
     {
       "date": "2026-10-23",
-      "out": "The Aviationist",
-      "ttl": "TRV-150 Drone Uses Three-Pod APKWS Launcher in Counter-UAS Test",
-      "sum": "BAE Systems announced (vendor claim, 22-23 Oct 2026) that a SURVICE-adapted TRV-150 (Malloy T-150) quadcopter fitted with a FalconWorks three-pod APKWS launcher intercepted multiple one-way attack drones in a single sortie without landing to reload, during OUSD(R&E)'s Mission Capabilities Joint Readiness Experimentation at Eglin AFB in late September 2026 (reported 21-25 Sep); the exercise is a verified DoD event, but all intercept results are vendor-reported with no independent or official confirmation, and BAE withheld kill counts (\"up to three\" is journalist inference). The claim builds on a July 2025 single-shot APKWS firing at Dugway and a May 2026 three-shot launcher evaluation at Fort Rucker (both vendor-stated); maritime counter-UAS use is a stated future objective, not demonstrated. If accurate, this converts a logistics UAS into a reusable multi-kill airborne interceptor — a cost-exchange and magazine-depth mover for Q1 with Q4 crossover — though the ~$35k rocket cost and Shahed-class target characterization are analyst gloss, not in the reporting. [Re-checked 13 Nov — flag retained] All coverage traces to one BAE Systems announcement (trials 21-25 Sept, Eglin AFB, OUSD R&E Joint Readiness Experimentation); no US government statement, intercept count or target-type disclosure. Primary is the BAE announcement; watch for OUSD R&E/Army confirmation and flagged maritime follow-on trials. [Re-checked 20 Nov — flag retained] Coverage still rests on BAE's release (the SURVICE partner quote is not government corroboration); no OUSD R&E/Army/Eglin statement, and the flagged maritime follow-on has not been reported. [Re-checked 27 Nov — still-single-channel] Sourcing remains BAE release/social plus SURVICE; no government official quoted; maritime use only a plan to explore. No confirmation or maritime trial through 27 Nov. Action: Hold BAE-only; watch for the maritime trial and any OUSD(R&E)/Army readout.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://theaviationist.com/2026/10/23/trv-150-drone-three-pod-apkws-counter-uas-test/",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "single-secondary",
-      "corroborated": false,
-      "confidence": "moderate",
-      "primarySourceUrl": "https://www.baesystems.com/en/article/UK-built-uncrewed-air-system-advanced-low-cost-counter-drone-capability",
-      "unverifiedClaims": "Exact number of drones intercepted (BAE withheld it; \"up to three\" is journalist inference from launcher capacity); overall success rate and whether any shots missed; \"production-ready\" status of the three-pod launcher (vendor description); target drones being Shahed-class (BAE says only \"one-way attack drones\"; Shahed-class is the trawler's gloss); the ~$35k per-rocket cost (analyst figure, not in the reporting); any naval capability (stated future objective only, not demonstrated).",
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-10-23",
-      "out": "L3Harris",
-      "ttl": "L3Harris Receives Contract to Develop Long-Range Drone Interceptor (Xtended Range Counter-sUAS Missile)",
-      "sum": "[Contracted — vendor announcement, uncorroborated] L3Harris announced (23 Oct 2026) that US Army DEVCOM Aviation & Missile Center awarded it up to $60M over three years under the Xtended Range Counter-sUAS Missile (XRC) S&T effort, advancing to the project's second phase: flight performance testing of a fully integrated interceptor combining air-breathing ramjet propulsion with 'advanced seeker technologies' against small-to-medium UAS and traditional SHORAD threats. Resourcing fact, not capability: the $60M is an 'up to' ceiling the company cautions is not guaranteed; no range, speed, unit-cost or seeker figures are disclosed; 'modular, cost-effective, deployable from existing launch platforms' are unverified vendor claims; and same-day Defense War Room coverage derives from the release, with no Army/DoD confirmation located. [Context — independently established] The XRC program itself is real (Northrop Grumman previously held an $18.8M XRC ramjet-propulsion contract with the same customer), making this a credible phase advance on the affordable long-range C-UAS interceptor track — maturity remains 'reported' until flight tests occur. [Re-checked 13 Nov — flag retained] No confirmation independent of L3Harris found through 13 Nov: Inside Defense and Army Technology coverage is company-sourced; no DoD contracts announcement located; one outlet diverges on whether the award covers propulsion only or an integrated interceptor. Re-check next sweep. [Re-checked 20 Nov — flag retained] Still no DoD contracts entry, Army statement or budget-document confirmation; all coverage remains company-sourced. The $60M is a three-year ceiling for Phase 2 flight testing, not a committed value. Next check: war.gov daily contracts and FY28 Army RDT&E justification books. [Re-checked 27 Nov — still-single-channel] All coverage still traces to the 23 Oct release; no defense.gov daily-contracts entry, Army statement or budget-document confirmation through 27 Nov. Action: Keep company-only caveat; re-check defense.gov daily contracts and FY28 RDT&E books next sweep.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://www.l3harris.com/newsroom/press-release/2026/10/l3harris-receives-contract-develop-long-range-drone-interceptor",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "vendor",
-      "corroborated": false,
-      "confidence": "moderate",
-      "primarySourceUrl": "https://www.l3harris.com/newsroom/press-release/2026/10/l3harris-receives-contract-develop-long-range-drone-interceptor",
-      "unverifiedClaims": "No independent Army/DoD confirmation of the award located; Defense War Room's same-day article restates the release (sole quote is L3Harris's Scott Alexander) and is not corroboration. The $60M is an 'up to' ceiling L3Harris itself cautions is not guaranteed funding. All performance claims are vendor-sourced and figure-free: 'greater range, speed and operational flexibility than current systems', air-breathing ramjet fuel-efficiency/range benefit, 'advanced seeker technologies', and 'modular, cost-effective, deployable from existing launch platforms'. Number of phase-two performers undisclosed. 'XRC' abbreviation and the S&T/not-program-of-record characterization come from secondary coverage, not the release body (though consistent with the independently documented DEVCOM AvMC XRC effort, e.g. Northrop's $18.8M XRC propulsion contract).",
-      "dateLastChecked": "2026-11-27"
-    },
-    {
-      "date": "2026-10-22",
-      "out": "Defence Blog",
-      "ttl": "U.S. Army to test robot supply vehicles in Hawaii",
-      "sum": "Official program fact (verified against primary sources): the Army's G-TEAD, with USARPAC via Army FUZE xTech, named nine finalists in the ACE 27-01 Autonomous Sustainment competition — eight ground delivery systems (Ark Robotics, BlueSky Innovations, Cyborg, Dataspeed, Hypercraft, Raptor Defense, Stridar, Swarmbotics AI) and one air, Phenix Solutions' Ultra 2XL heavy-lift UAS — for a live soldier exercise at JPMRC Hawaii 4-15 Nov 2026. The xTech page and army.mil notice confirm TRL 6+ entry, $25k per finalist plus $25k integration awards, up to five $150k winners (announced ~15 Nov), a follow-on OTA window of up to $2M (30 Nov 26-31 Mar 27), and a stated — not yet demonstrated — path to fielded capability within 90 days of evaluation. Resourcing/maturity signal only: system performance in GPS/comms-denied island resupply is an untested requirement until the November event, which is the watchpoint for results.",
+      "out": "U.S. Department of War",
+      "ttl": "Project Agincourt Leaders Reach Out to Industry With Path Forward",
+      "sum": "Official DoD news story (war.gov, 23 Oct 2026, C. Todd Lopez — byline and page unverifiable directly, HTTP 403/no archive) reporting an open letter [official claim, uncorroborated as a document] from Project Agincourt leads Owen West and Senior Chief Max Strasiser setting two missions: stand up a four-star Autonomous Warfare Command (AUTOWARCOM) by 1 Oct 2027 as tasked by SecWar Hegseth's 30 Sep State of the Force address, and continue DRPM-UxS work under a 'combat-first' acquisition model pushing procurement decisions and funding to frontline units [official claim, single-channel]. Core thresholds — the 1 Oct 2027 deadline, West/Strasiser leadership, four-star status, and service-like authorities contingent on Congressional legislation — are independently corroborated (army.mil, PA wire, GT Law, EDR Magazine, defence-industry.eu) [corroborated fact]; the letter's acquisition-model specifics and two-mission framing rest on DoD channels alone [uncorroborated]. Treat as official hardening of the registered ~20 Oct Agincourt serial (companion war.gov release 21 Oct precedes it), fixing Q7 thresholds as stated policy pending legislation — an organisational/resourcing commitment, not evidence of capability or effectiveness. [Re-checked 13 Nov — flag retained] The letter's acquisition specifics remain single-channel (Military Aerospace's account derives from the letter itself). Independently reported legislative state (Arms Control Today, Nov): AUTOWARCOM requires Congressional authorisation and remains unenacted — the SASC draft FY27 NDAA recommends a similar four-star command under a different name, the House-passed NDAA has no such provision, the $53.6B autonomy investment rides on a reconciliation bill of doubtful passage, and the Defense Autonomous Warfare Group has been folded into a task force under SOCOM. Re-check at FY27 NDAA conference. [Re-checked 20 Nov] The legislative state is now independently documented by CRS Insight IN12757 (18 Nov; see separate item): Senate S.4784 Sec 917 would permissively authorise a renamed 'RASCOM' with bounded authorities, the House bill is silent, and no commander has been nominated. The letter's own acquisition specifics remain single-channel.",
       "tech": [
         "robo",
         "ai"
       ],
-      "pf": "P7",
+      "pf": "P4",
       "desk": "US",
-      "url": "https://defence-blog.com/u-s-army-to-test-robot-supply-vehicles-in-hawaii/",
+      "url": "https://www.war.gov/News/News-Stories/Article/Article/4632827/project-agincourt-leaders-reach-out-to-industry-with-path-forward/",
       "f": "verified",
-      "serial": "W-7",
+      "serial": "W-5",
       "saved": false,
-      "flagged": true,
-      "sourceType": "trade_press",
+      "flagged": false,
+      "sourceType": "official",
       "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://xtech.army.mil/competition/g-tead-usarpac-ace-27-01/",
-      "unverifiedClaims": "(1) The \"fielded capability within 90 days of evaluation\" is the Army's stated intent (army.mil, 5 Aug), not a demonstrated outcome — G-TEAD's track record on that timeline is unproven for this event. (2) All finalist system capabilities (e.g. Ultra 2XL heavy lift, FIREANT attritable resupply, GPS/comms-denied operation) are vendor/program descriptors; nothing has been demonstrated — the 4-15 Nov exercise is future. (3) All facts originate with the Army itself (official announcement material accurately relayed by trade press); no independent observation of any system exists yet.",
-      "dateLastChecked": "2026-10-24"
+      "confidence": "moderate",
+      "primarySourceUrl": "https://www.war.gov/News/News-Stories/Article/Article/4632827/project-agincourt-leaders-reach-out-to-industry-with-path-forward/",
+      "unverifiedClaims": "The 23 Oct war.gov article itself (HTTP 403 on fetch, no Wayback capture, no search-index hit for the exact title or a C. Todd Lopez-Agincourt byline); the existence and text of the West/Strasiser open letter to the joint force and industry; the 'combat-first' acquisition model relocating procurement decisions and funding to frontline units with speed-to-fielding as the success metric; the explicit two-mission framing; the companion war.gov release article 4630269 (21 Oct), which was also not independently located.",
+      "dateLastChecked": "2026-11-20"
     },
     {
       "date": "2026-10-22",
@@ -4078,27 +4560,27 @@ window.SIO_DATA = {
       "note": " Official corroboration: https://www.dvidshub.net/video/1028235"
     },
     {
-      "date": "2026-10-20",
-      "out": "The Defense Watch",
-      "ttl": "Army Task Force Partners With Acquisition Office to Speed Counter-Drone Fielding",
-      "sum": "JIATF-401 is partnering with Army acquisition to move evaluated counter-UAS technologies into fielding without platform-specific procurement programmes, using common characterisation criteria to produce comparable performance data across candidate systems — the pipeline mechanics behind the tempo directive and the Domestic Shield marketplace, now with a stated common-evaluation method.",
+      "date": "2026-10-22",
+      "out": "Defence Blog",
+      "ttl": "U.S. Army to test robot supply vehicles in Hawaii",
+      "sum": "Official program fact (verified against primary sources): the Army's G-TEAD, with USARPAC via Army FUZE xTech, named nine finalists in the ACE 27-01 Autonomous Sustainment competition — eight ground delivery systems (Ark Robotics, BlueSky Innovations, Cyborg, Dataspeed, Hypercraft, Raptor Defense, Stridar, Swarmbotics AI) and one air, Phenix Solutions' Ultra 2XL heavy-lift UAS — for a live soldier exercise at JPMRC Hawaii 4-15 Nov 2026. The xTech page and army.mil notice confirm TRL 6+ entry, $25k per finalist plus $25k integration awards, up to five $150k winners (announced ~15 Nov), a follow-on OTA window of up to $2M (30 Nov 26-31 Mar 27), and a stated — not yet demonstrated — path to fielded capability within 90 days of evaluation. Resourcing/maturity signal only: system performance in GPS/comms-denied island resupply is an untested requirement until the November event, which is the watchpoint for results.",
       "tech": [
-        "dews",
-        "robo"
+        "robo",
+        "ai"
       ],
-      "pf": "P5",
+      "pf": "P7",
       "desk": "US",
-      "url": "https://thedefensewatch.com/military-ordnance/army-counter-drone-acquisition-fielding/",
+      "url": "https://defence-blog.com/u-s-army-to-test-robot-supply-vehicles-in-hawaii/",
       "f": "verified",
-      "serial": "D-1",
+      "serial": "W-7",
       "saved": false,
-      "flagged": false,
+      "flagged": true,
       "sourceType": "trade_press",
-      "corroborated": false,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Single sighting; no contract values or named systems in available text; date approximate.",
-      "dateLastChecked": "2026-10-23"
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://xtech.army.mil/competition/g-tead-usarpac-ace-27-01/",
+      "unverifiedClaims": "(1) The \"fielded capability within 90 days of evaluation\" is the Army's stated intent (army.mil, 5 Aug), not a demonstrated outcome — G-TEAD's track record on that timeline is unproven for this event. (2) All finalist system capabilities (e.g. Ultra 2XL heavy lift, FIREANT attritable resupply, GPS/comms-denied operation) are vendor/program descriptors; nothing has been demonstrated — the 4-15 Nov exercise is future. (3) All facts originate with the Army itself (official announcement material accurately relayed by trade press); no independent observation of any system exists yet.",
+      "dateLastChecked": "2026-10-24"
     },
     {
       "date": "2026-10-20",
@@ -4121,6 +4603,29 @@ window.SIO_DATA = {
       "confidence": "moderate",
       "primarySourceUrl": null,
       "unverifiedClaims": "Exclusive based on a letter not independently reviewed; the 1 Oct 2027 target matches prior corroborated reporting, the Project Agincourt name is single-source.",
+      "dateLastChecked": "2026-10-23"
+    },
+    {
+      "date": "2026-10-20",
+      "out": "The Defense Watch",
+      "ttl": "Army Task Force Partners With Acquisition Office to Speed Counter-Drone Fielding",
+      "sum": "JIATF-401 is partnering with Army acquisition to move evaluated counter-UAS technologies into fielding without platform-specific procurement programmes, using common characterisation criteria to produce comparable performance data across candidate systems — the pipeline mechanics behind the tempo directive and the Domestic Shield marketplace, now with a stated common-evaluation method.",
+      "tech": [
+        "dews",
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://thedefensewatch.com/military-ordnance/army-counter-drone-acquisition-fielding/",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Single sighting; no contract values or named systems in available text; date approximate.",
       "dateLastChecked": "2026-10-23"
     },
     {
@@ -4192,29 +4697,6 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-10-14",
-      "out": "Defence Blog",
-      "ttl": "Uncrewed truck with anti-drone laser shown at AUSA",
-      "sum": "Industry integrations at AUSA put counter-drone lasers on uncrewed ground platforms: Harbinger's uncrewed Praesidia hybrid truck powering a LOCUST X3 30kW laser (American Rheinmetall booth), and Aurelius Systems' Archimedes autonomous laser on an American Rheinmetall UGV — exhibition integrations with no stated contract or test, but a visible convergence of two register threads (DE effectors, uncrewed platforms) into self-contained counter-drone nodes.",
-      "tech": [
-        "dews",
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://defence-blog.com/uncrewed-truck-with-anti-drone-laser-shown-at-ausa/",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Exhibition configurations; vendors state no contract or test attached; power/endurance on the hybrid platform unverified.",
-      "dateLastChecked": "2026-10-17"
-    },
-    {
-      "date": "2026-10-14",
       "out": "Defense News",
       "ttl": "US Army taps 9 companies to build next-gen command and control software",
       "sum": "The Army awarded nine companies approximately $93.6M in one-year contracts for NGC2 application development, announced on AUSA's final day, with the program stated to be moving from the experimental phase to the fielding phase. This verifies and corrects the register's 7 Oct single-source item: the nine-vendor software award is $93.6M of one-year contracts within the up-to-$1.8B I Corps package, not $1.8B itself; Anduril leads the common data baseline (June decision) with the architecture built on its data layer.",
@@ -4237,26 +4719,26 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-10-17"
     },
     {
-      "date": "2026-10-13",
-      "out": "Army Times",
-      "ttl": "US Army to stand up command for unmanned and autonomous warfare",
-      "sum": "The Army ordered creation of its autonomous-systems command, with the establishing memo stating it will 'define joint needs and integrate Service-provided forces in support of geographic combatant commanders' — the execution step on the FASCOM directive this register logged 2 Oct, following the Pentagon-level AutoWarCom announcement. Directed and now being stood up; not yet an operating organisation.",
+      "date": "2026-10-14",
+      "out": "Defence Blog",
+      "ttl": "Uncrewed truck with anti-drone laser shown at AUSA",
+      "sum": "Industry integrations at AUSA put counter-drone lasers on uncrewed ground platforms: Harbinger's uncrewed Praesidia hybrid truck powering a LOCUST X3 30kW laser (American Rheinmetall booth), and Aurelius Systems' Archimedes autonomous laser on an American Rheinmetall UGV — exhibition integrations with no stated contract or test, but a visible convergence of two register threads (DE effectors, uncrewed platforms) into self-contained counter-drone nodes.",
       "tech": [
-        "robo",
-        "ai"
+        "dews",
+        "robo"
       ],
-      "pf": "P4",
+      "pf": "P5",
       "desk": "US",
-      "url": "https://www.armytimes.com/news/your-military/2026/10/13/us-army-to-stand-up-command-for-unmanned-and-autonomous-warfare/",
+      "url": "https://defence-blog.com/uncrewed-truck-with-anti-drone-laser-shown-at-ausa/",
       "f": "verified",
-      "serial": "W-5",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
       "corroborated": true,
-      "confidence": "high",
+      "confidence": "moderate",
       "primarySourceUrl": null,
-      "unverifiedClaims": null,
+      "unverifiedClaims": "Exhibition configurations; vendors state no contract or test attached; power/endurance on the hybrid platform unverified.",
       "dateLastChecked": "2026-10-17"
     },
     {
@@ -4282,27 +4764,27 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-13"
     },
     {
-      "date": "2026-10-08",
-      "out": "Army Recognition",
-      "ttl": "U.S. Army Successfully Integrates Three Electronic Warfare Systems to Detect and Disrupt Enemy Communications",
-      "sum": "CONFIRMED via official US Army release (DEVCOM C5ISR Center, army.mil, 8 Oct 2026) with derivative trade-press coverage (Army Recognition, 9 Oct): C5ISR Center and 11th Cyber Battalion soldiers ran the first integrated demonstration of TRAC, TDK and Warped Alloy at Aberdeen Proving Ground, 5-8 Aug 2026, in which TRAC detected a simulated hostile signal, TDK (AI/ML against a forward-deployed adversary-signal library) identified its frequency/waveform, and a protocol-level Warped Alloy effect was delivered through TRAC's hosted SDR. DEMONSTRATED (Army self-report, scripted scenario, no independent observation): the end-to-end detect-identify-deny chain after about a year of integration work. CLAIMED ONLY: sustained denial as an adversary shifts across PACE channels and the 'develop once, deploy everywhere' modular-effects concept; the Warped Alloy framework was per the release opened to industry in January 2026, with further soldier demonstrations and interface unification still to come.",
+      "date": "2026-10-13",
+      "out": "Army Times",
+      "ttl": "US Army to stand up command for unmanned and autonomous warfare",
+      "sum": "The Army ordered creation of its autonomous-systems command, with the establishing memo stating it will 'define joint needs and integrate Service-provided forces in support of geographic combatant commanders' — the execution step on the FASCOM directive this register logged 2 Oct, following the Pentagon-level AutoWarCom announcement. Directed and now being stood up; not yet an operating organisation.",
       "tech": [
-        "dews",
-        "data"
+        "robo",
+        "ai"
       ],
-      "pf": "P3",
+      "pf": "P4",
       "desk": "US",
-      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-successfully-integrates-three-electronic-warfare-systems-to-detect-and-disrupt-enemy-communications",
+      "url": "https://www.armytimes.com/news/your-military/2026/10/13/us-army-to-stand-up-command-for-unmanned-and-autonomous-warfare/",
       "f": "verified",
-      "serial": "D-2",
+      "serial": "W-5",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://www.army.mil/article/296023/army_combines_c5isr_developed_technologies_to_advance_ew_counter_measure_capabilities",
-      "unverifiedClaims": "Sustained communications denial as an adversary shifts across PACE channels — described in the official release as a Warped Alloy capability, not demonstrated. Demo outcomes themselves are Army self-report from a scripted simulated scenario with no independent observation; effectiveness, latency and robustness outside that scenario are unproven ('next steps' in the release confirm further soldier demonstrations and refinement are still needed). 'Develop once, deploy everywhere' is the Army's/article's framing of a concept, not a validated property. The January industry release of the Warped Alloy framework (year implied 2026) is stated in the release but not independently confirmed.",
-      "dateLastChecked": "2026-10-10"
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-10-17"
     },
     {
       "date": "2026-10-08",
@@ -4327,26 +4809,49 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-10-10"
     },
     {
-      "date": "2026-10-07",
+      "date": "2026-10-08",
       "out": "Army Recognition",
-      "ttl": "U.S. Army Expands $1.8 Billion AI Battle Network to Connect Forces and Weapons Across the Pacific",
-      "sum": "The Army announced NGC2 expansion to I Corps in the Indo-Pacific under contracts worth up to $1.8B, with initial software awards across nine vendors — converting the September fielding decision into awarded money and a deliberately plural vendor structure (background reporting: 40+ applications from 60+ vendors on a common data layer, with vendors excluded on failed security requirements).",
+      "ttl": "U.S. Army Successfully Integrates Three Electronic Warfare Systems to Detect and Disrupt Enemy Communications",
+      "sum": "CONFIRMED via official US Army release (DEVCOM C5ISR Center, army.mil, 8 Oct 2026) with derivative trade-press coverage (Army Recognition, 9 Oct): C5ISR Center and 11th Cyber Battalion soldiers ran the first integrated demonstration of TRAC, TDK and Warped Alloy at Aberdeen Proving Ground, 5-8 Aug 2026, in which TRAC detected a simulated hostile signal, TDK (AI/ML against a forward-deployed adversary-signal library) identified its frequency/waveform, and a protocol-level Warped Alloy effect was delivered through TRAC's hosted SDR. DEMONSTRATED (Army self-report, scripted scenario, no independent observation): the end-to-end detect-identify-deny chain after about a year of integration work. CLAIMED ONLY: sustained denial as an adversary shifts across PACE channels and the 'develop once, deploy everywhere' modular-effects concept; the Warped Alloy framework was per the release opened to industry in January 2026, with further soldier demonstrations and interface unification still to come.",
+      "tech": [
+        "dews",
+        "data"
+      ],
+      "pf": "P3",
+      "desk": "US",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-successfully-integrates-three-electronic-warfare-systems-to-detect-and-disrupt-enemy-communications",
+      "f": "verified",
+      "serial": "D-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.army.mil/article/296023/army_combines_c5isr_developed_technologies_to_advance_ew_counter_measure_capabilities",
+      "unverifiedClaims": "Sustained communications denial as an adversary shifts across PACE channels — described in the official release as a Warped Alloy capability, not demonstrated. Demo outcomes themselves are Army self-report from a scripted simulated scenario with no independent observation; effectiveness, latency and robustness outside that scenario are unproven ('next steps' in the release confirm further soldier demonstrations and refinement are still needed). 'Develop once, deploy everywhere' is the Army's/article's framing of a concept, not a validated property. The January industry release of the Warped Alloy framework (year implied 2026) is stated in the release but not independently confirmed.",
+      "dateLastChecked": "2026-10-10"
+    },
+    {
+      "date": "2026-10-07",
+      "out": "U.S. Government Accountability Office (gao.gov)",
+      "ttl": "Precision Navigation Systems: Challenges Remain with Fielding New Capabilities (GAO-27-107676)",
+      "sum": "GAO audit (official, GAO-27-107676, 7 Oct 2026) confirms DOD terminated the OCX GPS ground-control programme in April 2026, first GPS IIIF delivery has slipped to July 2027 (risking the 24 operational M-code-satellite requirement), M-code receiver accuracy requirements were relaxed to SAASM levels in June 2026, M-code chip supply is constrained after the ASIC line shut, and full Army aviation M-code fielding is not expected until 2049 — all audited programme facts. Combat-degradation figures (one PGM up to 80% less effective under jamming/spoofing; another disrupted up to 40% of the time with countermeasures) are GAO-cited third-party (Secure World Foundation) analysis of 2023–24 Ukraine data, not GAO audit findings. GAO's three consolidation-assessment recommendations (DOD concurred) are proposals, not remediations; single official source, not independently corroborated.",
       "tech": [
         "data",
-        "ai"
+        "dews"
       ],
-      "pf": "P6",
+      "pf": "P3",
       "desk": "US",
-      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-expands-1-8-billion-ai-battle-network-to-connect-forces-and-weapons-across-the-pacific",
+      "url": "https://files.gao.gov/reports/GAO-27-107676/index.html",
       "f": "verified",
-      "serial": "W-3",
+      "serial": "D-2",
       "saved": false,
-      "flagged": true,
-      "sourceType": "trade_press",
+      "flagged": false,
+      "sourceType": "official",
       "corroborated": false,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Contract ceiling and nine-vendor award list from a single secondary summary of the 7 Oct announcement — verify against the official release before any figure is reused in staff work.",
+      "confidence": "high",
+      "primarySourceUrl": "https://files.gao.gov/reports/GAO-27-107676/index.html",
+      "unverifiedClaims": "Independent press corroboration not obtained (search budget exhausted) — all verification is against the single official GAO source. The Ukraine PGM degradation figures (up to 80% less effective; up to 40% disruption with countermeasures) are GAO citing a Secure World Foundation study of 2023–2024 eastern Ukraine data, not GAO's own audit work, and are not independently verified here. The 2049 Army aviation fielding date is a plan/funding projection, not an audited certainty.",
       "dateLastChecked": "2026-10-10"
     },
     {
@@ -4374,47 +4879,25 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-10-07",
-      "out": "U.S. Government Accountability Office (gao.gov)",
-      "ttl": "Precision Navigation Systems: Challenges Remain with Fielding New Capabilities (GAO-27-107676)",
-      "sum": "GAO audit (official, GAO-27-107676, 7 Oct 2026) confirms DOD terminated the OCX GPS ground-control programme in April 2026, first GPS IIIF delivery has slipped to July 2027 (risking the 24 operational M-code-satellite requirement), M-code receiver accuracy requirements were relaxed to SAASM levels in June 2026, M-code chip supply is constrained after the ASIC line shut, and full Army aviation M-code fielding is not expected until 2049 — all audited programme facts. Combat-degradation figures (one PGM up to 80% less effective under jamming/spoofing; another disrupted up to 40% of the time with countermeasures) are GAO-cited third-party (Secure World Foundation) analysis of 2023–24 Ukraine data, not GAO audit findings. GAO's three consolidation-assessment recommendations (DOD concurred) are proposals, not remediations; single official source, not independently corroborated.",
+      "out": "Army Recognition",
+      "ttl": "U.S. Army Expands $1.8 Billion AI Battle Network to Connect Forces and Weapons Across the Pacific",
+      "sum": "The Army announced NGC2 expansion to I Corps in the Indo-Pacific under contracts worth up to $1.8B, with initial software awards across nine vendors — converting the September fielding decision into awarded money and a deliberately plural vendor structure (background reporting: 40+ applications from 60+ vendors on a common data layer, with vendors excluded on failed security requirements).",
       "tech": [
         "data",
-        "dews"
+        "ai"
       ],
-      "pf": "P3",
+      "pf": "P6",
       "desk": "US",
-      "url": "https://files.gao.gov/reports/GAO-27-107676/index.html",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-expands-1-8-billion-ai-battle-network-to-connect-forces-and-weapons-across-the-pacific",
       "f": "verified",
-      "serial": "D-2",
+      "serial": "W-3",
       "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": false,
-      "confidence": "high",
-      "primarySourceUrl": "https://files.gao.gov/reports/GAO-27-107676/index.html",
-      "unverifiedClaims": "Independent press corroboration not obtained (search budget exhausted) — all verification is against the single official GAO source. The Ukraine PGM degradation figures (up to 80% less effective; up to 40% disruption with countermeasures) are GAO citing a Secure World Foundation study of 2023–2024 eastern Ukraine data, not GAO's own audit work, and are not independently verified here. The 2049 Army aviation fielding date is a plan/funding projection, not an audited certainty.",
-      "dateLastChecked": "2026-10-10"
-    },
-    {
-      "date": "2026-10-06",
-      "out": "Military Times",
-      "ttl": "Pentagon names 4 directed-energy weapons for counter-drone program at US bases",
-      "sum": "The Pentagon named the four directed-energy systems for the JIATF-401 year-long base-defence pilot: AeroVironment's Palletized High-Energy Laser, Epirus' Leonidas high-power microwave, Kord's Firefly HEL and Boeing's Compact Laser Weapon System, across installations including Fort Huachuca, Fort Bliss, Naval Base Kitsap, Grand Forks AFB and Whiteman AFB — a multi-vendor HEL+HPM mix, operated by military personnel, with the pilot's composition now public.",
-      "tech": [
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://www.militarytimes.com/industry/techwatch/2026/10/06/pentagon-names-4-directed-energy-weapons-for-counter-drone-program-at-us-bases/",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
+      "flagged": true,
       "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
+      "corroborated": false,
+      "confidence": "moderate",
       "primarySourceUrl": null,
-      "unverifiedClaims": "Selection corroborated across outlets; per-system performance under the pilot will only be evidenced by its results.",
+      "unverifiedClaims": "Contract ceiling and nine-vendor award list from a single secondary summary of the 7 Oct announcement — verify against the official release before any figure is reused in staff work.",
       "dateLastChecked": "2026-10-10"
     },
     {
@@ -4441,92 +4924,25 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-10-10"
     },
     {
-      "date": "2026-10-05",
-      "out": "The Defense Watch",
-      "ttl": "China Shows PLA Laser and Microwave Counter-Drone Weapons",
-      "sum": "CCTV footage showed a PLA Army brigade running a live-fire counter-UAS exercise combining directed-energy weapons, interceptor drones and gun-missile defences — the counter-unmanned and DE categories showcased at the 3 Sep parade now evidenced in live-fire brigade training, moving them from displayed to demonstrated-in-training on this register's ladder (state-media origin, graded accordingly).",
+      "date": "2026-10-06",
+      "out": "Military Times",
+      "ttl": "Pentagon names 4 directed-energy weapons for counter-drone program at US bases",
+      "sum": "The Pentagon named the four directed-energy systems for the JIATF-401 year-long base-defence pilot: AeroVironment's Palletized High-Energy Laser, Epirus' Leonidas high-power microwave, Kord's Firefly HEL and Boeing's Compact Laser Weapon System, across installations including Fort Huachuca, Fort Bliss, Naval Base Kitsap, Grand Forks AFB and Whiteman AFB — a multi-vendor HEL+HPM mix, operated by military personnel, with the pilot's composition now public.",
       "tech": [
-        "dews",
-        "robo"
+        "dews"
       ],
-      "pf": "P2",
-      "desk": "APAC",
-      "url": "https://thedefensewatch.com/military-ordnance/china-pla-laser-microwave-counter-drone-drill/",
-      "f": "verified",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": true,
-      "sourceType": "state_linked",
-      "corroborated": false,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "CCTV-origin footage relayed by secondary outlet: a state-selected training demonstration, not independently observed performance; engagement results unverifiable.",
-      "dateLastChecked": "2026-10-10"
-    },
-    {
-      "date": "2026-10-05",
-      "out": "Congressional Research Service (CRS Insight IN12669, v4)",
-      "ttl": "Pentagon-Anthropic Dispute over Autonomous Weapon Systems: Potential Issues for Congress",
-      "sum": "CRS Insight IN12669 v4 (official, updated 5 Oct 26, verified at congress.gov with LoC signature) documents the DoD-Anthropic dispute: Anthropic refused 'all lawful purposes' access, declining mass domestic surveillance and fully autonomous weapon systems on stated reliability grounds, after which DoD designated it a supply-chain risk; on 25 Sep a D.C. Circuit panel (2-1, corroborated by independent AP coverage) upheld DoD's authority under 41 U.S.C. 4713 to enforce removal of Claude, in contrast to — not a formal reversal of — an August N.D. Cal. injunction in a parallel case. Demonstrated record: the designation, both litigation outcomes, and NDAA reporting requirements (FY24 s.251, FY25 s.1066). Reported/claimed only: each side's reliability assertions and the refused use cases; CRS notes DoD is not publicly known to use any frontier AI model inside an autonomous weapon system.",
-      "tech": [
-        "ai"
-      ],
-      "pf": "P4",
+      "pf": "P5",
       "desk": "US",
-      "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12669/IN12669.4.pdf",
+      "url": "https://www.militarytimes.com/industry/techwatch/2026/10/06/pentagon-names-4-directed-energy-weapons-for-counter-drone-program-at-us-bases/",
       "f": "verified",
-      "serial": "S-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.congress.gov/crs_external_products/IN/PDF/IN12669/IN12669.4.pdf",
-      "unverifiedClaims": "Both sides' reliability assertions remain claims: Anthropic's position that frontier AI is not reliable enough for fully autonomous weapons (Amodei statement) and DoD's claim that Claude refusals impeded government tasks (cited in the panel majority). The reported use of Claude in the January 2026 Maduro capture operation is press-reported only. Whether DoD sought frontier models for autonomous weapon systems at all is unestablished — CRS states DoD is not publicly known to use any frontier model inside an autonomous weapon system. The trawled summary's 'reversing an August district-court injunction' overstates: the D.C. Circuit ruled in a parallel petition-for-review, not a formal reversal of the N.D. Cal. injunction.",
-      "dateLastChecked": "2026-10-10"
-    },
-    {
-      "date": "2026-10-05",
-      "out": "Army Recognition",
-      "ttl": "U.S. Army Creates New Robotics Technician Specialty to Keep Drones and Autonomous Systems Fighting Without GPS",
-      "sum": "DEMONSTRATED: The US Army activated the 390A Robotics Technician warrant officer specialty at Fort Bragg (MOS activated 1 Oct 2026; first 10 warrant officers graduated the 19-week pilot course and were inducted into the Special Forces branch on 2 Oct 2026) — corroborated by the official USAJFKSWCS/DVIDS announcement plus independent DefenseScoop and Task & Purpose reporting. The course covered edge AI, coding, CAD/additive manufacturing, RF systems, mesh networking and GPS/comms-denied operation, producing brigade/group-level technical advisers who prototype countermeasures in the field; the specialty remains within ARSOF for now. ANNOUNCED INTENT only: Army-wide expansion rests on the acting Chief of Staff's 'We are scaling this across the Army' and a spokesperson's 'may scale' — the originally claimed '2 Oct Telle memo' directing Army-wide 390A authorisations could not be verified and is struck.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P4",
-      "desk": "US",
-      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-creates-new-robotics-technician-specialty-to-keep-drones-and-autonomous-systems-fighting-without-gps",
-      "f": "verified",
-      "serial": "W-5",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": "https://defensescoop.com/?p=131900",
-      "unverifiedClaims": "The '2 Oct Telle memo' directing 390A authorisations Army-wide — no such memo is cited in the article or found in independent reporting or searches. Army-wide expansion beyond ARSOF is verified only as stated intent (acting CSA LaNeve press-release quote 'We are scaling this across the Army'; USASOC spokesperson 'may scale'), not as a signed directive or authorisation document. Course-content specifics (edge AI, additive manufacturing curriculum detail) rest on the Army's own announcement, not independent observation.",
-      "dateLastChecked": "2026-10-10"
-    },
-    {
-      "date": "2026-10-05",
-      "out": "United24 Media (citing Militarnyi / Russian MoD)",
-      "ttl": "Russia Drops Armed Ground Robot From Il-76 for First Time in Military Exercise",
-      "sum": "Russian airborne forces parachute-dropped a Kurier armed tracked UGV (7.62 mm MG / rocket-flamethrower modules) from an Il-76 at ~600 m on a P-7 platform during Tsentr-2026, a claimed first — DEMONSTRATED on Russian MoD-released exercise footage, relayed via Militarnyi/United24 and covered by TASS and Janes, with no independent observation of the drop. Follow-on tasks behind simulated enemy lines (fire support, resupply, CASEVAC, road interdiction) were scenario play, not proven capability — CLAIMED only; MoD statements also name Bogomol, Impuls and Depesha logistics UGVs in the same serial. Kurier's prior combat use in Ukraine is widely reported but the cited piece supports only 'moving beyond frontline testing'; the register-relevant signal is the air-delivery employment concept, not the platform.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P2",
-      "desk": "EU",
-      "url": "https://united24media.com/war-in-ukraine/russia-drops-armed-ground-robot-from-il-76-for-first-time-in-military-exercise-23117",
-      "f": "verified",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "state_linked",
-      "corroborated": true,
-      "confidence": "moderate",
-      "primarySourceUrl": "https://tass.com/defense/2196943",
-      "unverifiedClaims": "That the drop occurred as depicted beyond state-selected MoD footage (no independent observation); post-landing mission effectiveness (fire support, resupply, CASEVAC, road interdiction were exercise scenario tasks only); the 'first time' characterisation (Russian MoD claim); and the extent of Kurier's combat employment in Ukraine (cited article supports only 'moving beyond frontline testing').",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Selection corroborated across outlets; per-system performance under the pilot will only be evidenced by its results.",
       "dateLastChecked": "2026-10-10"
     },
     {
@@ -4553,48 +4969,114 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-10-10"
     },
     {
-      "date": "2026-10-02",
-      "out": "U.S. Army (army.mil)",
-      "ttl": "Army announces Futures and Autonomous Systems Command",
-      "sum": "Official US Army release (2 Oct 2026, verified at source) confirms Acting Secretary Telle signed a 1 Oct 2026 memorandum directing establishment of the Futures and Autonomous Systems Command (FASCOM), following Secretary of War Hegseth's 30 Sep Autonomous Warfare Command announcement. Directed (not yet executed): autonomy integration into at least six formation areas, a Portfolio Acquisition Executive for Autonomy with fielding priorities (autonomous fires, combat vehicles, watercraft resupply, breaching, RSTA, crewed-uncrewed teaming) NLT FY28, and expanded 15X UAS-specialist and 390A robotics-technician authorizations. Demonstrated so far: only the signed memo and the earlier 2026 activation of the Portfolio Management Executive for Mission Autonomy; single official source, no independent corroboration yet.",
-      "tech": [
-        "robo",
-        "ai"
-      ],
-      "pf": "P4",
-      "desk": "US",
-      "url": "https://www.army.mil/article/295913/army_announces_futures_and_autonomous_systems_command",
-      "f": "verified",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": true,
-      "sourceType": "official",
-      "corroborated": false,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Independent (non-army.mil) press confirmation not obtained this pass. Execution remains unverified by nature: FASCOM has not stood up, the Portfolio Acquisition Executive for Autonomy is not yet named, 15X/390A expansion and FY28 fielding priorities are directed intent only. Hegseth's 30 Sep Autonomous Warfare Command announcement is attested only within this same official article.",
-      "dateLastChecked": "2026-10-10"
-    },
-    {
-      "date": "2026-10-02",
-      "out": "TASS",
-      "ttl": "Russia tests several new ground robotic systems at Center-2026 drills",
-      "sum": "Russian MoD, via TASS (state media), says Bogomol, Impuls and Depesha UGVs resupplied assault units with ammunition, Kurier UGVs with rocket-flamethrower modules provided fire support, and robots bridged trenches during the Center-2026 strategic exercise at Chebarkul (50+ robotic systems claimed at that training ground). This is a demonstrated claim only — scripted, state-selected exercise activity with all performance detail sourced to the Ministry; Ukrainian OSINT outlets re-reported the same MoD footage, which is syndication, not independent confirmation. The verified signal is institutional, not effectiveness: Russia is formalising UGV resupply and fire-support roles at strategic-exercise level rather than only ad hoc frontline use.",
+      "date": "2026-10-05",
+      "out": "United24 Media (citing Militarnyi / Russian MoD)",
+      "ttl": "Russia Drops Armed Ground Robot From Il-76 for First Time in Military Exercise",
+      "sum": "Russian airborne forces parachute-dropped a Kurier armed tracked UGV (7.62 mm MG / rocket-flamethrower modules) from an Il-76 at ~600 m on a P-7 platform during Tsentr-2026, a claimed first — DEMONSTRATED on Russian MoD-released exercise footage, relayed via Militarnyi/United24 and covered by TASS and Janes, with no independent observation of the drop. Follow-on tasks behind simulated enemy lines (fire support, resupply, CASEVAC, road interdiction) were scenario play, not proven capability — CLAIMED only; MoD statements also name Bogomol, Impuls and Depesha logistics UGVs in the same serial. Kurier's prior combat use in Ukraine is widely reported but the cited piece supports only 'moving beyond frontline testing'; the register-relevant signal is the air-delivery employment concept, not the platform.",
       "tech": [
         "robo"
       ],
       "pf": "P2",
       "desk": "EU",
-      "url": "https://tass.com/defense/2196943",
+      "url": "https://united24media.com/war-in-ukraine/russia-drops-armed-ground-robot-from-il-76-for-first-time-in-military-exercise-23117",
       "f": "verified",
       "serial": "W-4",
       "saved": false,
       "flagged": false,
       "sourceType": "state_linked",
-      "corroborated": false,
+      "corroborated": true,
       "confidence": "moderate",
       "primarySourceUrl": "https://tass.com/defense/2196943",
-      "unverifiedClaims": "All performance claims (uninterrupted logistical support, fire damage on shelters/firing points, successful trench crossings) rest solely on Russian MoD statements and state-selected footage; no independent verification of UGV effectiveness, reliability, autonomy level (likely teleoperated), or whether the named systems performed as described. Kurier performance figures in third-party coverage are open-source estimates, not verified specifications.",
+      "unverifiedClaims": "That the drop occurred as depicted beyond state-selected MoD footage (no independent observation); post-landing mission effectiveness (fire support, resupply, CASEVAC, road interdiction were exercise scenario tasks only); the 'first time' characterisation (Russian MoD claim); and the extent of Kurier's combat employment in Ukraine (cited article supports only 'moving beyond frontline testing').",
+      "dateLastChecked": "2026-10-10"
+    },
+    {
+      "date": "2026-10-05",
+      "out": "Army Recognition",
+      "ttl": "U.S. Army Creates New Robotics Technician Specialty to Keep Drones and Autonomous Systems Fighting Without GPS",
+      "sum": "DEMONSTRATED: The US Army activated the 390A Robotics Technician warrant officer specialty at Fort Bragg (MOS activated 1 Oct 2026; first 10 warrant officers graduated the 19-week pilot course and were inducted into the Special Forces branch on 2 Oct 2026) — corroborated by the official USAJFKSWCS/DVIDS announcement plus independent DefenseScoop and Task & Purpose reporting. The course covered edge AI, coding, CAD/additive manufacturing, RF systems, mesh networking and GPS/comms-denied operation, producing brigade/group-level technical advisers who prototype countermeasures in the field; the specialty remains within ARSOF for now. ANNOUNCED INTENT only: Army-wide expansion rests on the acting Chief of Staff's 'We are scaling this across the Army' and a spokesperson's 'may scale' — the originally claimed '2 Oct Telle memo' directing Army-wide 390A authorisations could not be verified and is struck.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-creates-new-robotics-technician-specialty-to-keep-drones-and-autonomous-systems-fighting-without-gps",
+      "f": "verified",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://defensescoop.com/?p=131900",
+      "unverifiedClaims": "The '2 Oct Telle memo' directing 390A authorisations Army-wide — no such memo is cited in the article or found in independent reporting or searches. Army-wide expansion beyond ARSOF is verified only as stated intent (acting CSA LaNeve press-release quote 'We are scaling this across the Army'; USASOC spokesperson 'may scale'), not as a signed directive or authorisation document. Course-content specifics (edge AI, additive manufacturing curriculum detail) rest on the Army's own announcement, not independent observation.",
+      "dateLastChecked": "2026-10-10"
+    },
+    {
+      "date": "2026-10-05",
+      "out": "Congressional Research Service (CRS Insight IN12669, v4)",
+      "ttl": "Pentagon-Anthropic Dispute over Autonomous Weapon Systems: Potential Issues for Congress",
+      "sum": "CRS Insight IN12669 v4 (official, updated 5 Oct 26, verified at congress.gov with LoC signature) documents the DoD-Anthropic dispute: Anthropic refused 'all lawful purposes' access, declining mass domestic surveillance and fully autonomous weapon systems on stated reliability grounds, after which DoD designated it a supply-chain risk; on 25 Sep a D.C. Circuit panel (2-1, corroborated by independent AP coverage) upheld DoD's authority under 41 U.S.C. 4713 to enforce removal of Claude, in contrast to — not a formal reversal of — an August N.D. Cal. injunction in a parallel case. Demonstrated record: the designation, both litigation outcomes, and NDAA reporting requirements (FY24 s.251, FY25 s.1066). Reported/claimed only: each side's reliability assertions and the refused use cases; CRS notes DoD is not publicly known to use any frontier AI model inside an autonomous weapon system.",
+      "tech": [
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12669/IN12669.4.pdf",
+      "f": "verified",
+      "serial": "S-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "official",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.congress.gov/crs_external_products/IN/PDF/IN12669/IN12669.4.pdf",
+      "unverifiedClaims": "Both sides' reliability assertions remain claims: Anthropic's position that frontier AI is not reliable enough for fully autonomous weapons (Amodei statement) and DoD's claim that Claude refusals impeded government tasks (cited in the panel majority). The reported use of Claude in the January 2026 Maduro capture operation is press-reported only. Whether DoD sought frontier models for autonomous weapon systems at all is unestablished — CRS states DoD is not publicly known to use any frontier model inside an autonomous weapon system. The trawled summary's 'reversing an August district-court injunction' overstates: the D.C. Circuit ruled in a parallel petition-for-review, not a formal reversal of the N.D. Cal. injunction.",
+      "dateLastChecked": "2026-10-10"
+    },
+    {
+      "date": "2026-10-05",
+      "out": "The Defense Watch",
+      "ttl": "China Shows PLA Laser and Microwave Counter-Drone Weapons",
+      "sum": "CCTV footage showed a PLA Army brigade running a live-fire counter-UAS exercise combining directed-energy weapons, interceptor drones and gun-missile defences — the counter-unmanned and DE categories showcased at the 3 Sep parade now evidenced in live-fire brigade training, moving them from displayed to demonstrated-in-training on this register's ladder (state-media origin, graded accordingly).",
+      "tech": [
+        "dews",
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "APAC",
+      "url": "https://thedefensewatch.com/military-ordnance/china-pla-laser-microwave-counter-drone-drill/",
+      "f": "verified",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "state_linked",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "CCTV-origin footage relayed by secondary outlet: a state-selected training demonstration, not independently observed performance; engagement results unverifiable.",
+      "dateLastChecked": "2026-10-10"
+    },
+    {
+      "date": "2026-10-02",
+      "out": "DefenseScoop",
+      "ttl": "Hegseth issues new directive to hasten U.S. military's counter-drone pursuits",
+      "sum": "SIGNED DIRECTIVE (not yet demonstrated effect): SecDef Hegseth signed a five-page memo on 28 Sep 2026 (publicly released, reported 2 Oct) ordering that delays in approving counter-drone requests be treated as operational risks, making JIATF-401 the DOD 'synchronization point' for C-UAS employment and the repository for technical/hazard/threat data in weapon safety reviews, giving the DOD CIO 30 days to streamline spectrum authorization, and tasking the CDAO to cut authority-to-operate timelines from months to days/weeks for validated systems. Corroborated across DefenseScoop and Defense Daily reporting on the released memo. What is established is direction and intent; any actual acceleration of fielding remains unproven.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://defensescoop.com/2026/10/02/hegseth-issues-new-directive-to-hasten-counter-drone-pursuits/",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "The memo's actual effect on fielding/approval speed (ATO timelines cut from months to days/weeks) is a directed goal, not a demonstrated outcome. The memo PDF itself was not directly inspected (the article's document link returned 403 and the extracted filename looked mismatched), so exact provision wording rests on trade-press characterization of the released text.",
       "dateLastChecked": "2026-10-10"
     },
     {
@@ -4621,24 +5103,47 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-10-02",
-      "out": "DefenseScoop",
-      "ttl": "Hegseth issues new directive to hasten U.S. military's counter-drone pursuits",
-      "sum": "SIGNED DIRECTIVE (not yet demonstrated effect): SecDef Hegseth signed a five-page memo on 28 Sep 2026 (publicly released, reported 2 Oct) ordering that delays in approving counter-drone requests be treated as operational risks, making JIATF-401 the DOD 'synchronization point' for C-UAS employment and the repository for technical/hazard/threat data in weapon safety reviews, giving the DOD CIO 30 days to streamline spectrum authorization, and tasking the CDAO to cut authority-to-operate timelines from months to days/weeks for validated systems. Corroborated across DefenseScoop and Defense Daily reporting on the released memo. What is established is direction and intent; any actual acceleration of fielding remains unproven.",
+      "out": "TASS",
+      "ttl": "Russia tests several new ground robotic systems at Center-2026 drills",
+      "sum": "Russian MoD, via TASS (state media), says Bogomol, Impuls and Depesha UGVs resupplied assault units with ammunition, Kurier UGVs with rocket-flamethrower modules provided fire support, and robots bridged trenches during the Center-2026 strategic exercise at Chebarkul (50+ robotic systems claimed at that training ground). This is a demonstrated claim only — scripted, state-selected exercise activity with all performance detail sourced to the Ministry; Ukrainian OSINT outlets re-reported the same MoD footage, which is syndication, not independent confirmation. The verified signal is institutional, not effectiveness: Russia is formalising UGV resupply and fire-support roles at strategic-exercise level rather than only ad hoc frontline use.",
       "tech": [
         "robo"
       ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/10/02/hegseth-issues-new-directive-to-hasten-counter-drone-pursuits/",
+      "pf": "P2",
+      "desk": "EU",
+      "url": "https://tass.com/defense/2196943",
       "f": "verified",
-      "serial": "D-1",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "state_linked",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": "https://tass.com/defense/2196943",
+      "unverifiedClaims": "All performance claims (uninterrupted logistical support, fire damage on shelters/firing points, successful trench crossings) rest solely on Russian MoD statements and state-selected footage; no independent verification of UGV effectiveness, reliability, autonomy level (likely teleoperated), or whether the named systems performed as described. Kurier performance figures in third-party coverage are open-source estimates, not verified specifications.",
+      "dateLastChecked": "2026-10-10"
+    },
+    {
+      "date": "2026-10-02",
+      "out": "U.S. Army (army.mil)",
+      "ttl": "Army announces Futures and Autonomous Systems Command",
+      "sum": "Official US Army release (2 Oct 2026, verified at source) confirms Acting Secretary Telle signed a 1 Oct 2026 memorandum directing establishment of the Futures and Autonomous Systems Command (FASCOM), following Secretary of War Hegseth's 30 Sep Autonomous Warfare Command announcement. Directed (not yet executed): autonomy integration into at least six formation areas, a Portfolio Acquisition Executive for Autonomy with fielding priorities (autonomous fires, combat vehicles, watercraft resupply, breaching, RSTA, crewed-uncrewed teaming) NLT FY28, and expanded 15X UAS-specialist and 390A robotics-technician authorizations. Demonstrated so far: only the signed memo and the earlier 2026 activation of the Portfolio Management Executive for Mission Autonomy; single official source, no independent corroboration yet.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://www.army.mil/article/295913/army_announces_futures_and_autonomous_systems_command",
+      "f": "verified",
+      "serial": "W-5",
       "saved": false,
       "flagged": true,
-      "sourceType": "trade_press",
-      "corroborated": true,
+      "sourceType": "official",
+      "corroborated": false,
       "confidence": "high",
       "primarySourceUrl": null,
-      "unverifiedClaims": "The memo's actual effect on fielding/approval speed (ATO timelines cut from months to days/weeks) is a directed goal, not a demonstrated outcome. The memo PDF itself was not directly inspected (the article's document link returned 403 and the extracted filename looked mismatched), so exact provision wording rests on trade-press characterization of the released text.",
+      "unverifiedClaims": "Independent (non-army.mil) press confirmation not obtained this pass. Execution remains unverified by nature: FASCOM has not stood up, the Portfolio Acquisition Executive for Autonomy is not yet named, 15X/390A expansion and FY28 fielding priorities are directed intent only. Hegseth's 30 Sep Autonomous Warfare Command announcement is attested only within this same official article.",
       "dateLastChecked": "2026-10-10"
     },
     {
@@ -4665,29 +5170,6 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-09-30",
-      "out": "Interesting Engineering",
-      "ttl": "China readies military for high-tech warfare with specialized colleges",
-      "sum": "The PLA inaugurated new schools and colleges to train officers and technical staff for drone and AI warfare — an institutionalisation datum: the human-capital pipeline behind the autonomy push, and a comparator organisational-design choice (build dedicated schools) that contrasts with the US distribute-the-capability approach logged on the organising question.",
-      "tech": [
-        "ai",
-        "robo"
-      ],
-      "pf": "P4",
-      "desk": "APAC",
-      "url": "https://interestingengineering.com/ai-robotics/china-readies-military-for-robotic-warfare",
-      "f": "verified",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "general_press",
-      "corroborated": true,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Inauguration reported from official PLA announcements; scale, curricula and throughput unverified.",
-      "dateLastChecked": "2026-10-10"
-    },
-    {
-      "date": "2026-09-30",
       "out": "DefenseScoop",
       "ttl": "U.S. creates new Autonomous Warfare Command to fuse and enhance military drone ops",
       "sum": "ANNOUNCED INTENT, not an established command: on 30 Sep 2026 at Quantico, SecWar Hegseth announced plans for an Autonomous Warfare Command (AutoWarCom) — a four-star combatant command (the 12th, per Defense One) with service-like authorities to scale autonomous/robotic systems joint-force-wide — targeted for 1 Oct 2027 and contingent on congressional action, with no commander, budget line or headcount yet named. In the interim, Project Agincourt (under DIU director Owen West and Senior Chief Max Strasiser, reporting via the unmanned-systems office to DepSecDef Feinberg) prototypes a 'warfighting acquisition' model, and new autonomous-warfare MOS tracks are being phased in; West leads this precursor effort, not the command itself. CORROBORATED by independent reporting of the on-record speech and post-speech memo (DefenseScoop, Military Times, Defense One, Breaking Defense); authorities, funding and human-control/accountability arrangements remain unresolved.",
@@ -4710,25 +5192,26 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-10-10"
     },
     {
-      "date": "2026-09-29",
-      "out": "Army Recognition",
-      "ttl": "U.S. Navy Buys 30 Unmanned Surface Vessels to Expand Autonomous Operations Across Contested",
-      "sum": "US Navy announced (29 Sep 26; official release, independently reported by Military Times, TWZ and Baird Maritime) production OTA agreements for 30 MUSVs — ten each from HII (ROMULUS/Odyssey autonomy), Saronic (Marauder) and Galliano Marine Services — at a Navy-stated average of ~US$40M per vessel (the ~US$1.2B total is implied, not a disclosed contract value), with first deliveries due before end FY27. This is a contracted resourcing fact, not fielding: awards followed Navy-monitored Phase I at-sea testing against thresholds of 2,500nm at 25kt in sea state 4, 25 tonnes payload and a ~26-hr autonomy run with at most one C2 intervention; HII's 420nm/28-hr mission and Saronic's 150-tonne maximum payload remain vendor claims. Phase II opens competition to ~90m designs with 10-day unmanned endurance (testing possibly from 16 Nov 26); Galliano's design and the vessels' basing are unannounced.",
+      "date": "2026-09-30",
+      "out": "Interesting Engineering",
+      "ttl": "China readies military for high-tech warfare with specialized colleges",
+      "sum": "The PLA inaugurated new schools and colleges to train officers and technical staff for drone and AI warfare — an institutionalisation datum: the human-capital pipeline behind the autonomy push, and a comparator organisational-design choice (build dedicated schools) that contrasts with the US distribute-the-capability approach logged on the organising question.",
       "tech": [
+        "ai",
         "robo"
       ],
-      "pf": "P2",
-      "desk": "US",
-      "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-buys-30-unmanned-surface-vessels-to-expand-autonomous-operations-across-contested",
+      "pf": "P4",
+      "desk": "APAC",
+      "url": "https://interestingengineering.com/ai-robotics/china-readies-military-for-robotic-warfare",
       "f": "verified",
-      "serial": "W-1",
+      "serial": "W-4",
       "saved": false,
       "flagged": false,
-      "sourceType": "trade_press",
+      "sourceType": "general_press",
       "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.militarytimes.com/news/your-navy/2026/09/29/us-navy-taps-3-firms-to-build-musvs-for-around-40m-per-vessel/",
-      "unverifiedClaims": "$1.2B total is an implied figure (30 x $40M Navy-stated average); individual award values undisclosed. Per-vendor demonstrated Phase I performance not published — the 2,500nm/25kt/SS4, 25t payload and ~26-hr/one-intervention figures are test thresholds (one C2 intervention was the permitted maximum, not a confirmed result). HII's 420nm/28-hr mission and Saronic's 150-tonne maximum payload are company claims. Galliano's vessel design unidentified; basing/assignment of the 30 hulls unannounced; 16 Nov 2026 Phase II test start is 'as early as', not fixed. Official navy.mil release text not directly retrieved (announcement confirmed via multiple independent outlets quoting it).",
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Inauguration reported from official PLA announcements; scale, curricula and throughput unverified.",
       "dateLastChecked": "2026-10-10"
     },
     {
@@ -4752,6 +5235,28 @@ window.SIO_DATA = {
       "confidence": "high",
       "primarySourceUrl": "https://www.army.mil/article/295771",
       "unverifiedClaims": "Whether funding beyond the ~$50M obligated materializes (FY27 appropriations still under a CR to mid-December); the $7B-ceiling-by-end-October projection; officials' sub-month order-to-delivery claim; and any effectiveness or delivery performance of the awarded systems — the IDIQ ceilings are contracted intent, not fielded capability.",
+      "dateLastChecked": "2026-10-10"
+    },
+    {
+      "date": "2026-09-29",
+      "out": "Army Recognition",
+      "ttl": "U.S. Navy Buys 30 Unmanned Surface Vessels to Expand Autonomous Operations Across Contested",
+      "sum": "US Navy announced (29 Sep 26; official release, independently reported by Military Times, TWZ and Baird Maritime) production OTA agreements for 30 MUSVs — ten each from HII (ROMULUS/Odyssey autonomy), Saronic (Marauder) and Galliano Marine Services — at a Navy-stated average of ~US$40M per vessel (the ~US$1.2B total is implied, not a disclosed contract value), with first deliveries due before end FY27. This is a contracted resourcing fact, not fielding: awards followed Navy-monitored Phase I at-sea testing against thresholds of 2,500nm at 25kt in sea state 4, 25 tonnes payload and a ~26-hr autonomy run with at most one C2 intervention; HII's 420nm/28-hr mission and Saronic's 150-tonne maximum payload remain vendor claims. Phase II opens competition to ~90m designs with 10-day unmanned endurance (testing possibly from 16 Nov 26); Galliano's design and the vessels' basing are unannounced.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P2",
+      "desk": "US",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-buys-30-unmanned-surface-vessels-to-expand-autonomous-operations-across-contested",
+      "f": "verified",
+      "serial": "W-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": "https://www.militarytimes.com/news/your-navy/2026/09/29/us-navy-taps-3-firms-to-build-musvs-for-around-40m-per-vessel/",
+      "unverifiedClaims": "$1.2B total is an implied figure (30 x $40M Navy-stated average); individual award values undisclosed. Per-vendor demonstrated Phase I performance not published — the 2,500nm/25kt/SS4, 25t payload and ~26-hr/one-intervention figures are test thresholds (one C2 intervention was the permitted maximum, not a confirmed result). HII's 420nm/28-hr mission and Saronic's 150-tonne maximum payload are company claims. Galliano's vessel design unidentified; basing/assignment of the 30 hulls unannounced; 16 Nov 2026 Phase II test start is 'as early as', not fixed. Official navy.mil release text not directly retrieved (announcement confirmed via multiple independent outlets quoting it).",
       "dateLastChecked": "2026-10-10"
     },
     {
@@ -4869,29 +5374,6 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-09-11",
-      "out": "Breaking Defense",
-      "ttl": "Army 'not walking away' from UAVs despite reverting drone unit back to infantry",
-      "sum": "The US Army is converting its dedicated drone-focused unit back into a conventional infantry battalion, with the service's chief technology officer stating the Army is 'not slowing down on drones or autonomous systems'. The stated organisational theory: centralising drone capability in one unit prevents scaling the learning across the force — capability should be distributed, with lessons integrated force-wide through doctrine ('drone dominance' overhaul). A comparator force ran the dedicated-unit experiment and reversed it, with the rationale on the record.",
-      "tech": [
-        "robo",
-        "ai"
-      ],
-      "pf": "P4",
-      "desk": "US",
-      "url": "https://breakingdefense.com/2026/09/army-not-walking-away-from-uavs-despite-reverting-drone-unit-back-to-infantry/",
-      "f": "verified",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": true,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Reversion corroborated across outlets (The Hill, CFR commentary); the stated rationale is the Army CTO’s public position — the internal assessment behind the decision is not public, so the lesson transfers as a hypothesis to test, not a conclusion to adopt.",
-      "dateLastChecked": "2026-09-18"
-    },
-    {
-      "date": "2026-09-11",
       "out": "DefenseScoop",
       "ttl": "Army awards $196M for sensors in first production contracts under EW-focused call for solutions",
       "sum": "The Army awarded its first production contracts under the Rapid Electromagnetic Warfare and Signals Intelligence (REWSI) call for solutions announced only in April: $99M to Heaviside Industries for the MOTH spectrum analyzer and $96.9M to Research Innovations for AI-driven Dragonfly EW sensors (to be integrated on another vendor's drone) — ~$196M of production-track electromagnetic-spectrum sensing awarded five months after the solicitation opened.",
@@ -4912,6 +5394,29 @@ window.SIO_DATA = {
       "primarySourceUrl": null,
       "unverifiedClaims": "Single trade-press report in this sweep, consistent with the April REWSI solicitation record; award values as reported. Production quantities and fielding schedule not captured.",
       "dateLastChecked": "2026-09-25"
+    },
+    {
+      "date": "2026-09-11",
+      "out": "Breaking Defense",
+      "ttl": "Army 'not walking away' from UAVs despite reverting drone unit back to infantry",
+      "sum": "The US Army is converting its dedicated drone-focused unit back into a conventional infantry battalion, with the service's chief technology officer stating the Army is 'not slowing down on drones or autonomous systems'. The stated organisational theory: centralising drone capability in one unit prevents scaling the learning across the force — capability should be distributed, with lessons integrated force-wide through doctrine ('drone dominance' overhaul). A comparator force ran the dedicated-unit experiment and reversed it, with the rationale on the record.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://breakingdefense.com/2026/09/army-not-walking-away-from-uavs-despite-reverting-drone-unit-back-to-infantry/",
+      "f": "verified",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": true,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Reversion corroborated across outlets (The Hill, CFR commentary); the stated rationale is the Army CTO’s public position — the internal assessment behind the decision is not public, so the lesson transfers as a hypothesis to test, not a conclusion to adopt.",
+      "dateLastChecked": "2026-09-18"
     },
     {
       "date": "2026-09-10",
@@ -5006,28 +5511,6 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-09-02",
-      "out": "War on the Rocks",
-      "ttl": "Ukraine's Ground Robots and the Economics of Survival",
-      "sum": "Analysis of fielded Ukrainian practice: in a brigade with a dedicated ground-robot battalion, roughly 19 of every 20 UGV tasks are logistics or casualty evacuation, with combat accounting for only ~2% — the clearest quantified evidence yet that sustainment and evacuation, not strike, are the dominant operational employment of ground robots under contested conditions.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P7",
-      "desk": "EU",
-      "url": "https://warontherocks.com/ukraines-ground-robots-and-the-economics-of-survival/",
-      "f": "verified",
-      "serial": "W-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "think_tank",
-      "corroborated": false,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Article date approximate; task-share figures are unit-reported via the authors, not independently audited.",
-      "dateLastChecked": "2026-09-05"
-    },
-    {
-      "date": "2026-09-02",
       "out": "DefenseScoop",
       "ttl": "Army awards AeroVironment nearly $500M contract for laser weapons",
       "sum": "The Army awarded AeroVironment a $464.8M contract under the Enduring-High Energy Laser (E-HEL) program for LOCUST X3 30kW counter-drone laser systems (Group 1–3 defeat, JLTV-mountable or palletised) — reported as the first production contract for high-energy laser weapon systems in US history, following JIATF-401-led testing at White Sands. HEL counter-drone crosses from prototype/pilot to a funded production line.",
@@ -5048,6 +5531,28 @@ window.SIO_DATA = {
       "primarySourceUrl": "https://www.avinc.com/2026/09/02/avs-locust-selected-for-nearly-500-million-army-counter-uas-contract-for-enduring-high-energy-laser-e-hel-program/",
       "unverifiedClaims": "Award and value corroborated (vendor release + trade press). Fielded performance at production scale remains to be demonstrated — a production contract is a resourcing fact, not an effectiveness fact.",
       "dateLastChecked": "2026-09-18"
+    },
+    {
+      "date": "2026-09-02",
+      "out": "War on the Rocks",
+      "ttl": "Ukraine's Ground Robots and the Economics of Survival",
+      "sum": "Analysis of fielded Ukrainian practice: in a brigade with a dedicated ground-robot battalion, roughly 19 of every 20 UGV tasks are logistics or casualty evacuation, with combat accounting for only ~2% — the clearest quantified evidence yet that sustainment and evacuation, not strike, are the dominant operational employment of ground robots under contested conditions.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "EU",
+      "url": "https://warontherocks.com/ukraines-ground-robots-and-the-economics-of-survival/",
+      "f": "verified",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "think_tank",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Article date approximate; task-share figures are unit-reported via the authors, not independently audited.",
+      "dateLastChecked": "2026-09-05"
     },
     {
       "date": "2026-08-21",
@@ -5074,29 +5579,6 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-08-20",
-      "out": "DefenseScoop",
-      "ttl": "GAO warns information gaps could hinder Army's battlefield network modernization plans",
-      "sum": "A GAO report flags issues with the Army's NGC2 effort: while leaders called the Mojave capstone a success and plan wider fielding, GAO warns information gaps could hinder modernisation planning, and NGC2-related hardware suffered in extreme desert heat — an independent assessment tempering the 'ready to scale' narrative.",
-      "tech": [
-        "data",
-        "ai"
-      ],
-      "pf": "P6",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/08/20/gao-report-army-ngc2-battlefield-network-modernization/",
-      "f": "verified",
-      "serial": "W-3",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-22"
-    },
-    {
-      "date": "2026-08-20",
       "out": "Army Recognition",
       "ttl": "U.S. Army Integrates Tactical Drones into Next Generation Command and Control Network",
       "sum": "Training reporting shows tactical drones being integrated into the NGC2 ecosystem to feed the common data layer and speed sensor-to-shooter coordination — comparator evidence of NGC2 carrying a live decision workflow, to be weighed alongside the GAO information-gap and environmental-hardware caveats already tracked.",
@@ -5119,26 +5601,70 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-23"
     },
     {
-      "date": "2026-08-18",
+      "date": "2026-08-20",
       "out": "DefenseScoop",
-      "ttl": "SOCOM planning to test new mission autonomy software for unmanned systems program",
-      "sum": "SOCOM's PEO for SOF digital applications will test and evaluate mission-autonomy software with SOFWERX under the Unmanned Systems Autonomy and Interoperability (UxSAI) programme — another data point in how US organisations structure autonomy-software ownership, testing and vendor engagement.",
+      "ttl": "GAO warns information gaps could hinder Army's battlefield network modernization plans",
+      "sum": "A GAO report flags issues with the Army's NGC2 effort: while leaders called the Mojave capstone a success and plan wider fielding, GAO warns information gaps could hinder modernisation planning, and NGC2-related hardware suffered in extreme desert heat — an independent assessment tempering the 'ready to scale' narrative.",
       "tech": [
-        "ai",
+        "data",
+        "ai"
+      ],
+      "pf": "P6",
+      "desk": "US",
+      "url": "https://defensescoop.com/2026/08/20/gao-report-army-ngc2-battlefield-network-modernization/",
+      "f": "verified",
+      "serial": "W-3",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-22"
+    },
+    {
+      "date": "2026-08-18",
+      "out": "Army Recognition",
+      "ttl": "U.S. Army 1st Cavalry Launches New Counter Drone Training to Prepare Soldiers for Modern Warfare",
+      "sum": "The 1st Cavalry Division introduced a newly adapted counter-UAS qualification at Fort Hood (training conducted from 26 Jul) — doctrinal/training adaptation by the division whose 3rd Armored Brigade Combat Team was repeatedly defeated by drone operators at Combined Resolve, closing the exercise-to-training loop.",
+      "tech": [
         "robo"
       ],
-      "pf": "X",
+      "pf": "P5",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/08/18/mission-autonomy-software-unmanned-systems-special-operations/",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-1st-cavalry-launches-new-counter-drone-training-to-prepare-soldiers-for-modern-warfare",
       "f": "verified",
-      "serial": "W-5",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
       "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Article date approximate (training conducted from 26 Jul; single-outlet coverage).",
+      "dateLastChecked": "2026-08-23"
+    },
+    {
+      "date": "2026-08-18",
+      "out": "Bloomberg",
+      "ttl": "Japan Agrees to Test Hypersonics, Other Missiles in Australia",
+      "sum": "Japan and Australia agreed an enhanced decade-long arrangement giving Japan access to Australian ranges for missile test launches including its hypersonic weapons programme, alongside co-development of the 'Boobook' counter-threat laser for land and littoral platforms, with a ~$50M Mitsubishi subsidiary manufacturing facility in Sydney.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "X",
+      "desk": "APAC",
+      "url": "https://www.bloomberg.com/news/articles/2026-08-18/japan-agrees-to-test-hypersonics-other-missiles-in-australia",
+      "f": "paywall",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "general_press",
+      "corroborated": true,
       "confidence": "high",
       "primarySourceUrl": null,
-      "unverifiedClaims": null,
+      "unverifiedClaims": "Body behind paywall; announcement corroborated by AFP syndications (Taipei Times, The Star, FMT) and The Nightly.",
       "dateLastChecked": "2026-08-22"
     },
     {
@@ -5166,47 +5692,26 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-08-18",
-      "out": "Bloomberg",
-      "ttl": "Japan Agrees to Test Hypersonics, Other Missiles in Australia",
-      "sum": "Japan and Australia agreed an enhanced decade-long arrangement giving Japan access to Australian ranges for missile test launches including its hypersonic weapons programme, alongside co-development of the 'Boobook' counter-threat laser for land and littoral platforms, with a ~$50M Mitsubishi subsidiary manufacturing facility in Sydney.",
+      "out": "DefenseScoop",
+      "ttl": "SOCOM planning to test new mission autonomy software for unmanned systems program",
+      "sum": "SOCOM's PEO for SOF digital applications will test and evaluate mission-autonomy software with SOFWERX under the Unmanned Systems Autonomy and Interoperability (UxSAI) programme — another data point in how US organisations structure autonomy-software ownership, testing and vendor engagement.",
       "tech": [
-        "dews"
-      ],
-      "pf": "X",
-      "desk": "APAC",
-      "url": "https://www.bloomberg.com/news/articles/2026-08-18/japan-agrees-to-test-hypersonics-other-missiles-in-australia",
-      "f": "paywall",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "general_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Body behind paywall; announcement corroborated by AFP syndications (Taipei Times, The Star, FMT) and The Nightly.",
-      "dateLastChecked": "2026-08-22"
-    },
-    {
-      "date": "2026-08-18",
-      "out": "Army Recognition",
-      "ttl": "U.S. Army 1st Cavalry Launches New Counter Drone Training to Prepare Soldiers for Modern Warfare",
-      "sum": "The 1st Cavalry Division introduced a newly adapted counter-UAS qualification at Fort Hood (training conducted from 26 Jul) — doctrinal/training adaptation by the division whose 3rd Armored Brigade Combat Team was repeatedly defeated by drone operators at Combined Resolve, closing the exercise-to-training loop.",
-      "tech": [
+        "ai",
         "robo"
       ],
-      "pf": "P5",
+      "pf": "X",
       "desk": "US",
-      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-1st-cavalry-launches-new-counter-drone-training-to-prepare-soldiers-for-modern-warfare",
+      "url": "https://defensescoop.com/2026/08/18/mission-autonomy-software-unmanned-systems-special-operations/",
       "f": "verified",
-      "serial": "D-1",
+      "serial": "W-5",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
       "corroborated": false,
-      "confidence": "moderate",
+      "confidence": "high",
       "primarySourceUrl": null,
-      "unverifiedClaims": "Article date approximate (training conducted from 26 Jul; single-outlet coverage).",
-      "dateLastChecked": "2026-08-23"
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-22"
     },
     {
       "date": "2026-08-17",
@@ -5255,25 +5760,26 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-08-13",
-      "out": "Aviation Week",
-      "ttl": "Pentagon Wants Lighter Directed-Energy Weapons For Airborne Use",
-      "sum": "The Pentagon's assistant secretary for critical technologies called for smaller, lighter, more efficient directed-energy systems for aircraft and high-altitude platforms (counter-drone, expeditionary, SOF, counter-C2), plus routine realistic field testing with operating units and better sensor fusion to pair DE with kinetic and non-kinetic options — naming the transition hurdles beyond raw power.",
+      "out": "Breaking Defense",
+      "ttl": "Army shifts autonomy strategy to lean more on 'awesome vendors'",
+      "sum": "After abandoning its original unified software strategy for autonomous vehicles, the US Army will lean on industry to build case-specific autonomous capabilities per mission set — an explicit acquisition-model change from government-owned common autonomy software to vendor-led, mission-scoped delivery.",
       "tech": [
-        "dews"
+        "ai",
+        "robo"
       ],
-      "pf": "P5",
+      "pf": "X",
       "desk": "US",
-      "url": "https://aviationweek.com/defense/missile-defense-weapons/pentagon-wants-lighter-directed-energy-weapons-airborne-use",
+      "url": "https://breakingdefense.com/2026/08/army-shifts-autonomy-strategy-to-lean-more-on-awesome-vendors/",
       "f": "verified",
-      "serial": "D-1",
+      "serial": "W-5",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
-      "corroborated": true,
+      "corroborated": false,
       "confidence": "high",
       "primarySourceUrl": null,
       "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-17"
+      "dateLastChecked": "2026-08-18"
     },
     {
       "date": "2026-08-13",
@@ -5299,112 +5805,20 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-08-13",
-      "out": "Breaking Defense",
-      "ttl": "Army shifts autonomy strategy to lean more on 'awesome vendors'",
-      "sum": "After abandoning its original unified software strategy for autonomous vehicles, the US Army will lean on industry to build case-specific autonomous capabilities per mission set — an explicit acquisition-model change from government-owned common autonomy software to vendor-led, mission-scoped delivery.",
-      "tech": [
-        "ai",
-        "robo"
-      ],
-      "pf": "X",
-      "desk": "US",
-      "url": "https://breakingdefense.com/2026/08/army-shifts-autonomy-strategy-to-lean-more-on-awesome-vendors/",
-      "f": "verified",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": false,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-18"
-    },
-    {
-      "date": "2026-08-12",
-      "out": "The Defense Post",
-      "ttl": "US Seeks New Hypersonic Cruise Missile for Affordable Mass Production",
-      "sum": "DARPA's Next Generation Hypersonic Cruise Missile RFI (issued 7 Aug, responses due 6 Oct) seeks air-breathing designs launchable from air, ground or surface platforms with design-for-manufacturing from the outset — explicitly prioritising affordable high-rate production and magazine depth over exotic one-off capability.",
+      "out": "Aviation Week",
+      "ttl": "Pentagon Wants Lighter Directed-Energy Weapons For Airborne Use",
+      "sum": "The Pentagon's assistant secretary for critical technologies called for smaller, lighter, more efficient directed-energy systems for aircraft and high-altitude platforms (counter-drone, expeditionary, SOF, counter-C2), plus routine realistic field testing with operating units and better sensor fusion to pair DE with kinetic and non-kinetic options — naming the transition hurdles beyond raw power.",
       "tech": [
         "dews"
       ],
-      "pf": "X",
+      "pf": "P5",
       "desk": "US",
-      "url": "https://thedefensepost.com/2026/08/12/us-seeks-hypersonic-cruise-missile/",
+      "url": "https://aviationweek.com/defense/missile-defense-weapons/pentagon-wants-lighter-directed-energy-weapons-airborne-use",
       "f": "verified",
-      "serial": null,
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-17"
-    },
-    {
-      "date": "2026-08-12",
-      "out": "GovCIO Media & Research",
-      "ttl": "Military Leaders Say AI Needs Better Data to Reach the Battlefield",
-      "sum": "At DoDIIS Worldwide (11 Aug), US military intelligence leaders said the biggest obstacle to battlefield AI is not the technology but giving AI access to the data it needs inside the right security enclaves — data access, cybersecurity and resilient infrastructure determine how quickly AI delivers operational advantage.",
-      "tech": [
-        "data",
-        "ai"
-      ],
-      "pf": "P6",
-      "desk": "US",
-      "url": "https://govciomedia.com/military-leaders-say-ai-needs-better-data-to-reach-the-battlefield/",
-      "f": "verified",
-      "serial": "W-3",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": false,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-17"
-    },
-    {
-      "date": "2026-08-12",
-      "out": "South China Morning Post",
-      "ttl": "Satellite images show 50 per cent boost to China's Type 054B missile capacity",
-      "sum": "Commercial imagery (Vantor, 28 Jun) of Hudong-Zhonghua shipyard indicates the third Type 054B frigate is being fitted with 48 VLS cells versus 32 on the first two hulls — a 50% missile-capacity increase on the PLAN's newest frigate class.",
-      "tech": [
-        "dews"
-      ],
-      "pf": "P2",
-      "desk": "APAC",
-      "url": "https://www.scmp.com/news/china/military/article/3363894/satellite-images-show-50-cent-boost-chinas-type-054b-missile-capacity",
-      "f": "paywall",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "general_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Body behind paywall; imagery analysis corroborated by Bloomberg (12 Aug) and consistent with Janes construction reporting.",
-      "dateLastChecked": "2026-08-17"
-    },
-    {
-      "date": "2026-08-12",
-      "out": "The Korea Herald",
-      "ttl": "Army seeks to automate field maintenance as staff shrinks",
-      "sum": "South Korea's Army Headquarters commissioned a study to automate field maintenance and logistics (AI predictive maintenance with small language models, maintenance robots, exoskeletons, automated storage, drone delivery, autonomous transport) under ArmyTiger L, driven by a sustained decline in available personnel; the 1st Supply Group unveiled a smart logistics centre with ~70% of processes automated.",
-      "tech": [
-        "ai",
-        "robo",
-        "data"
-      ],
-      "pf": "P7",
-      "desk": "APAC",
-      "url": "https://www.koreaherald.com/article/10838963",
-      "f": "verified",
-      "serial": "W-7",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "general_press",
       "corroborated": true,
       "confidence": "high",
       "primarySourceUrl": null,
@@ -5435,26 +5849,94 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-22"
     },
     {
-      "date": "2026-08-11",
-      "out": "Defence Industry Europe",
-      "ttl": "Lockheed Martin expands AI-driven military logistics from F-35 to F-22, F-16 and C-130 fleets",
-      "sum": "Lockheed Martin is extending its AI sustainment dashboard (parts-health forecasting, predictive maintenance, supply forecasting from real-time consumption, operating profiles and projected mission demand) from the F-35 to F-22, F-16 and C-130 fleets — vendor evidence of sustainment AI crossing from one programme to fleet-wide practice.",
+      "date": "2026-08-12",
+      "out": "The Korea Herald",
+      "ttl": "Army seeks to automate field maintenance as staff shrinks",
+      "sum": "South Korea's Army Headquarters commissioned a study to automate field maintenance and logistics (AI predictive maintenance with small language models, maintenance robots, exoskeletons, automated storage, drone delivery, autonomous transport) under ArmyTiger L, driven by a sustained decline in available personnel; the 1st Supply Group unveiled a smart logistics centre with ~70% of processes automated.",
       "tech": [
         "ai",
+        "robo",
         "data"
       ],
       "pf": "P7",
-      "desk": "US",
-      "url": "https://defence-industry.eu/lockheed-martin-expands-ai-driven-military-logistics-from-f-35-to-f-22-f-16-and-c-130-fleets-to-strengthen-aircraft-readiness/",
+      "desk": "APAC",
+      "url": "https://www.koreaherald.com/article/10838963",
       "f": "verified",
       "serial": "W-7",
       "saved": false,
       "flagged": false,
-      "sourceType": "vendor",
+      "sourceType": "general_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-17"
+    },
+    {
+      "date": "2026-08-12",
+      "out": "South China Morning Post",
+      "ttl": "Satellite images show 50 per cent boost to China's Type 054B missile capacity",
+      "sum": "Commercial imagery (Vantor, 28 Jun) of Hudong-Zhonghua shipyard indicates the third Type 054B frigate is being fitted with 48 VLS cells versus 32 on the first two hulls — a 50% missile-capacity increase on the PLAN's newest frigate class.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P2",
+      "desk": "APAC",
+      "url": "https://www.scmp.com/news/china/military/article/3363894/satellite-images-show-50-cent-boost-chinas-type-054b-missile-capacity",
+      "f": "paywall",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "general_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Body behind paywall; imagery analysis corroborated by Bloomberg (12 Aug) and consistent with Janes construction reporting.",
+      "dateLastChecked": "2026-08-17"
+    },
+    {
+      "date": "2026-08-12",
+      "out": "GovCIO Media & Research",
+      "ttl": "Military Leaders Say AI Needs Better Data to Reach the Battlefield",
+      "sum": "At DoDIIS Worldwide (11 Aug), US military intelligence leaders said the biggest obstacle to battlefield AI is not the technology but giving AI access to the data it needs inside the right security enclaves — data access, cybersecurity and resilient infrastructure determine how quickly AI delivers operational advantage.",
+      "tech": [
+        "data",
+        "ai"
+      ],
+      "pf": "P6",
+      "desk": "US",
+      "url": "https://govciomedia.com/military-leaders-say-ai-needs-better-data-to-reach-the-battlefield/",
+      "f": "verified",
+      "serial": "W-3",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
       "corroborated": false,
       "confidence": "moderate",
-      "primarySourceUrl": "https://www.lockheedmartin.com/en-us/news/features/2026/ai-powered-sustainment--turning-complexity-into-readiness.html",
-      "unverifiedClaims": "Vendor-described capability claims; no independent performance validation cited.",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-17"
+    },
+    {
+      "date": "2026-08-12",
+      "out": "The Defense Post",
+      "ttl": "US Seeks New Hypersonic Cruise Missile for Affordable Mass Production",
+      "sum": "DARPA's Next Generation Hypersonic Cruise Missile RFI (issued 7 Aug, responses due 6 Oct) seeks air-breathing designs launchable from air, ground or surface platforms with design-for-manufacturing from the outset — explicitly prioritising affordable high-rate production and magazine depth over exotic one-off capability.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "X",
+      "desk": "US",
+      "url": "https://thedefensepost.com/2026/08/12/us-seeks-hypersonic-cruise-missile/",
+      "f": "verified",
+      "serial": null,
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
       "dateLastChecked": "2026-08-17"
     },
     {
@@ -5481,26 +5963,27 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-17"
     },
     {
-      "date": "2026-08-10",
-      "out": "Military Times",
-      "ttl": "Marine Corps to get 'production-ready' microwave drone swarm killer",
-      "sum": "The Marine Corps is moving to a vehicle-mounted, production-ready Epirus HAVOC high-power-microwave system for defeating drone swarms — HPM soft-kill advancing from demonstration toward fielded counter-swarm capability, including effectiveness against fiber-optic-guided drones that defeat RF jamming.",
+      "date": "2026-08-11",
+      "out": "Defence Industry Europe",
+      "ttl": "Lockheed Martin expands AI-driven military logistics from F-35 to F-22, F-16 and C-130 fleets",
+      "sum": "Lockheed Martin is extending its AI sustainment dashboard (parts-health forecasting, predictive maintenance, supply forecasting from real-time consumption, operating profiles and projected mission demand) from the F-35 to F-22, F-16 and C-130 fleets — vendor evidence of sustainment AI crossing from one programme to fleet-wide practice.",
       "tech": [
-        "dews"
+        "ai",
+        "data"
       ],
-      "pf": "P5",
+      "pf": "P7",
       "desk": "US",
-      "url": "https://www.militarytimes.com/news/your-military/2026/08/10/marine-corps-to-get-production-ready-microwave-drone-swarm-killer/",
+      "url": "https://defence-industry.eu/lockheed-martin-expands-ai-driven-military-logistics-from-f-35-to-f-22-f-16-and-c-130-fleets-to-strengthen-aircraft-readiness/",
       "f": "verified",
-      "serial": "D-1",
+      "serial": "W-7",
       "saved": false,
       "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-18"
+      "sourceType": "vendor",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": "https://www.lockheedmartin.com/en-us/news/features/2026/ai-powered-sustainment--turning-complexity-into-readiness.html",
+      "unverifiedClaims": "Vendor-described capability claims; no independent performance validation cited.",
+      "dateLastChecked": "2026-08-17"
     },
     {
       "date": "2026-08-10",
@@ -5519,6 +6002,28 @@ window.SIO_DATA = {
       "saved": false,
       "flagged": false,
       "sourceType": "vendor",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-18"
+    },
+    {
+      "date": "2026-08-10",
+      "out": "Military Times",
+      "ttl": "Marine Corps to get 'production-ready' microwave drone swarm killer",
+      "sum": "The Marine Corps is moving to a vehicle-mounted, production-ready Epirus HAVOC high-power-microwave system for defeating drone swarms — HPM soft-kill advancing from demonstration toward fielded counter-swarm capability, including effectiveness against fiber-optic-guided drones that defeat RF jamming.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.militarytimes.com/news/your-military/2026/08/10/marine-corps-to-get-production-ready-microwave-drone-swarm-killer/",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
       "corroborated": true,
       "confidence": "high",
       "primarySourceUrl": null,
@@ -5594,6 +6099,28 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-08-04",
+      "out": "DefenseScoop",
+      "ttl": "Army seeks next-gen missile that could shoot down small drones for less than $150K a pop",
+      "sum": "The Army issued an RFI for the Next Generation Counter-sUAS Missile (NGCM), targeting a sub-$150K-per-round interceptor against Group 2/3 UAS, compatible with the existing Coyote launcher and IBCS-M, with responses due 20 Aug.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://defensescoop.com/2026/08/04/army-new-missile-shoot-down-drones/",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-08-04",
       "out": "Nippon.com (Jiji Press)",
       "ttl": "Japan Sees Urgent Need to Prepare for New Ways of Warfare",
       "sum": "Japan's Cabinet adopted its 2026 defence white paper, giving dedicated treatment for the first time to a 'new way of warfare' centred on drones and AI, drawn from the Ukraine and Middle East wars, alongside China's expanding Pacific military reach.",
@@ -5616,41 +6143,41 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-08-04",
-      "out": "DefenseScoop",
-      "ttl": "Army seeks next-gen missile that could shoot down small drones for less than $150K a pop",
-      "sum": "The Army issued an RFI for the Next Generation Counter-sUAS Missile (NGCM), targeting a sub-$150K-per-round interceptor against Group 2/3 UAS, compatible with the existing Coyote launcher and IBCS-M, with responses due 20 Aug.",
+      "date": "2026-08-03",
+      "out": "The Army (army.mil)",
+      "ttl": "Army leaders: Next Generation Command and Control 'ready to scale'",
+      "sum": "At the close of Project Convergence-Capstone 6 (29 Jul), Army leaders declared NGC2 ready to scale across the force: the 10-month prototyping phase concluded and gradual rollout begins, with I Corps headquarters and downtrace units next, on the Anduril-led common data layer with Palantir edge-to-cloud data mesh.",
       "tech": [
-        "robo"
+        "data",
+        "ai"
       ],
-      "pf": "P5",
+      "pf": "P6",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/08/04/army-new-missile-shoot-down-drones/",
+      "url": "https://www.army.mil/article/294284/army_leaders_next_generation_command_and_control_ready_to_scale",
       "f": "verified",
-      "serial": "D-1",
+      "serial": "W-3",
       "saved": false,
       "flagged": false,
-      "sourceType": "trade_press",
+      "sourceType": "official",
       "corroborated": true,
       "confidence": "high",
-      "primarySourceUrl": null,
+      "primarySourceUrl": "https://www.army.mil/article/294284/army_leaders_next_generation_command_and_control_ready_to_scale",
       "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
+      "dateLastChecked": "2026-08-18"
     },
     {
       "date": "2026-08-03",
-      "out": "Payload",
-      "ttl": "True Anomaly Chases an Evading Target",
-      "sum": "True Anomaly's Jackal-004 executed the first space-to-space pursuit of an intentionally evading target, autonomously planning and closing on Rocket Lab's manoeuvring Puma satellite under Space Force VICTUS HAZE tasking.",
+      "out": "DefenseScoop",
+      "ttl": "Pentagon inks $3B framework agreement for Patriot, THAAD components",
+      "sum": "Northrop Grumman ($2B, Patriot solid-rocket motors, partnered with Lockheed Martin) and L3Harris ($1B, THAAD structural components and PAC-3 propulsion) signed seven-year framework deals to rebuild interceptor stockpiles depleted by the Iran war.",
       "tech": [
-        "robo",
-        "ai"
+        "dews"
       ],
       "pf": "P5",
       "desk": "US",
-      "url": "https://payloadspace.com/true-anomaly-chases-an-evading-target-in-orbit/",
+      "url": "https://defensescoop.com/2026/08/03/pentagon-inks-3b-framework-agreement-for-patriot-thaad-components/",
       "f": "verified",
-      "serial": "W-6",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -5685,17 +6212,18 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-08-03",
-      "out": "DefenseScoop",
-      "ttl": "Pentagon inks $3B framework agreement for Patriot, THAAD components",
-      "sum": "Northrop Grumman ($2B, Patriot solid-rocket motors, partnered with Lockheed Martin) and L3Harris ($1B, THAAD structural components and PAC-3 propulsion) signed seven-year framework deals to rebuild interceptor stockpiles depleted by the Iran war.",
+      "out": "Payload",
+      "ttl": "True Anomaly Chases an Evading Target",
+      "sum": "True Anomaly's Jackal-004 executed the first space-to-space pursuit of an intentionally evading target, autonomously planning and closing on Rocket Lab's manoeuvring Puma satellite under Space Force VICTUS HAZE tasking.",
       "tech": [
-        "dews"
+        "robo",
+        "ai"
       ],
       "pf": "P5",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/08/03/pentagon-inks-3b-framework-agreement-for-patriot-thaad-components/",
+      "url": "https://payloadspace.com/true-anomaly-chases-an-evading-target-in-orbit/",
       "f": "verified",
-      "serial": "D-1",
+      "serial": "W-6",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -5704,29 +6232,6 @@ window.SIO_DATA = {
       "primarySourceUrl": null,
       "unverifiedClaims": null,
       "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-08-03",
-      "out": "The Army (army.mil)",
-      "ttl": "Army leaders: Next Generation Command and Control 'ready to scale'",
-      "sum": "At the close of Project Convergence-Capstone 6 (29 Jul), Army leaders declared NGC2 ready to scale across the force: the 10-month prototyping phase concluded and gradual rollout begins, with I Corps headquarters and downtrace units next, on the Anduril-led common data layer with Palantir edge-to-cloud data mesh.",
-      "tech": [
-        "data",
-        "ai"
-      ],
-      "pf": "P6",
-      "desk": "US",
-      "url": "https://www.army.mil/article/294284/army_leaders_next_generation_command_and_control_ready_to_scale",
-      "f": "verified",
-      "serial": "W-3",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "official",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": "https://www.army.mil/article/294284/army_leaders_next_generation_command_and_control_ready_to_scale",
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-18"
     },
     {
       "date": "2026-08-02",
@@ -5753,19 +6258,18 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-31",
-      "out": "DefenseScoop",
-      "ttl": "Space Force establishes $981M contract vehicle to develop testing, training infrastructure",
-      "sum": "Space Force's NITE-STAR IDIQ pooled 15 vendors (incl. L3Harris, Northrop Grumman, Lockheed Martin, CACI) to build a combined digital/cyber/live test-and-training range — adversary-mimicking spacecraft plus ground systems that reproduce jamming and cyberattacks — addressing a self-identified simulator shortfall for orbital-warfare training.",
+      "out": "Defense News",
+      "ttl": "Chinese military researchers tap US AI models to train defense systems",
+      "sum": "A Reuters review of 80+ Chinese academic papers/patents found PLA-linked units — Unit 96941, National University of Defense Technology, Academy of Military Sciences — using OpenAI GPT-3.5/GPT-3 and Anthropic Claude 3 Haiku outputs via model distillation to train smaller domestic AI systems for code analysis, UAV image processing/navigation, and target recognition, sidestepping chip export controls.",
       "tech": [
-        "data",
-        "dews"
+        "ai"
       ],
-      "pf": "P9",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/07/31/space-force-contract-vehicle-develop-testing-training-infrastructure/",
+      "pf": "P2",
+      "desk": "APAC",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/07/31/chinese-military-researchers-tap-us-ai-models-to-train-defense-systems/",
       "f": "verified",
-      "note": "Corroborated by Breaking Defense and SpaceNews.",
-      "serial": null,
+      "note": "Reuters exclusive; independently carried by multiple outlets.",
+      "serial": "W-4",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -5800,129 +6304,19 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-31",
-      "out": "Defense News",
-      "ttl": "Chinese military researchers tap US AI models to train defense systems",
-      "sum": "A Reuters review of 80+ Chinese academic papers/patents found PLA-linked units — Unit 96941, National University of Defense Technology, Academy of Military Sciences — using OpenAI GPT-3.5/GPT-3 and Anthropic Claude 3 Haiku outputs via model distillation to train smaller domestic AI systems for code analysis, UAV image processing/navigation, and target recognition, sidestepping chip export controls.",
+      "out": "DefenseScoop",
+      "ttl": "Space Force establishes $981M contract vehicle to develop testing, training infrastructure",
+      "sum": "Space Force's NITE-STAR IDIQ pooled 15 vendors (incl. L3Harris, Northrop Grumman, Lockheed Martin, CACI) to build a combined digital/cyber/live test-and-training range — adversary-mimicking spacecraft plus ground systems that reproduce jamming and cyberattacks — addressing a self-identified simulator shortfall for orbital-warfare training.",
       "tech": [
-        "ai"
-      ],
-      "pf": "P2",
-      "desk": "APAC",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/07/31/chinese-military-researchers-tap-us-ai-models-to-train-defense-systems/",
-      "f": "verified",
-      "note": "Reuters exclusive; independently carried by multiple outlets.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-30",
-      "out": "Defense News",
-      "ttl": "The arms race for cheaper anti-ballistic weapons is underway",
-      "sum": "Analysis of the competing tracks to field cheaper interceptors post-Iran-war: Lockheed's sub-$2M PAC-3 ACE, Ukraine's ~$700K Freyja/FP-7.X coalition, and a US pledge to license Patriot production to Ukraine.",
-      "tech": [
+        "data",
         "dews"
       ],
-      "pf": "P5",
+      "pf": "P9",
       "desk": "US",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/07/30/the-arms-race-for-cheaper-anti-ballistic-weapons-is-underway/",
+      "url": "https://defensescoop.com/2026/07/31/space-force-contract-vehicle-develop-testing-training-infrastructure/",
       "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-30",
-      "out": "Defense News",
-      "ttl": "US strikes $58.6 billion Patriot missile deal amid rising stockpile concerns",
-      "sum": "The Army converted a $4.7B one-year Patriot deal into a $58.6B, FY26-32 multiyear buy with Lockheed Martin, tripling PAC-3 MSE production to 2,000/year and funding $8-9B in facility upgrades across 20+ sites.",
-      "tech": [
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/07/30/us-strikes-586-billion-patriot-missile-deal-amid-rising-stockpile-concerns/",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-30",
-      "out": "Aviation Week",
-      "ttl": "Second-Generation U.S. Autonomous Fighters May Look Like the First",
-      "sum": "As the Air Force refines Collaborative Combat Aircraft Increment 2 requirements, officials including Secretary Frank Kendall indicated the next-gen loyal-wingman design won't radically depart from Increment 1, prioritizing affordability (20-30% cost growth acceptable) over an \"exquisite\" sensor/weapons loadout.",
-      "tech": [
-        "ai",
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://aviationweek.com/defense/budget-policy-operations/second-generation-us-autonomous-fighters-may-look-first",
-      "f": "verified",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-30",
-      "out": "Military Times",
-      "ttl": "DARPA challenge pushes limits of heavy-lift drone technology",
-      "sum": "DARPA opened its Lift Challenge, with 100+ teams competing Aug 2-9 in Dayton, OH for $6.5M in prizes; drones capped at 55lb must lift a 110lb payload around a 5-nautical-mile course, targeting the payload-to-weight ceiling of current multirotor designs.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P8",
-      "desk": "US",
-      "url": "https://www.militarytimes.com/news/your-military/2026/07/30/darpa-challenge-pushes-limits-of-heavy-lift-drone-technology/",
-      "f": "verified",
-      "serial": "W-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-30",
-      "out": "Militarnyi",
-      "ttl": "Ukraine and Latvia Sign Memorandums on Joint UAV Development",
-      "sum": "Kyiv and Riga signed memorandums to build UAV production and dual-use testing infrastructure in Latvia, including a planned drone-manufacturing facility in the Latgale border region, transferring Ukrainian combat-derived UAV technology to Latvian industry.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "EU",
-      "url": "https://militarnyi.com/en/news/ukraine-latvia-memorandums-uav-development/",
-      "f": "verified",
-      "serial": "D-1",
+      "note": "Corroborated by Breaking Defense and SpaceNews.",
+      "serial": null,
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -5957,61 +6351,16 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-29",
-      "out": "The War Zone",
-      "ttl": "China Fires YJ-20 Hypersonic Anti-Ship Missile From Smaller Destroyer",
-      "sum": "CCTV footage confirmed China's first launch of the YJ-20 hypersonic anti-ship missile (Mach 6+, 1,000-1,500km range) from a Type 052D destroyer rather than the flagship Type 055, distributing the weapon across ~35 hulls instead of 10.",
+      "date": "2026-07-30",
+      "out": "Militarnyi",
+      "ttl": "Ukraine and Latvia Sign Memorandums on Joint UAV Development",
+      "sum": "Kyiv and Riga signed memorandums to build UAV production and dual-use testing infrastructure in Latvia, including a planned drone-manufacturing facility in the Latgale border region, transferring Ukrainian combat-derived UAV technology to Latvian industry.",
       "tech": [
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "APAC",
-      "url": "https://www.twz.com/sea/china-fires-yj-20-hypersonic-anti-ship-missile-from-smaller-destroyer",
-      "f": "verified",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-29",
-      "out": "Breaking Defense",
-      "ttl": "How DARPA plans to get nuclear power in the size of a 'AA battery'",
-      "sum": "DARPA's new Rads to Watts program is funding seven teams to build radiovoltaic cells that convert radiation directly into electricity, aiming for miniature nuclear batteries that could power satellites, tactical radios and sensors for years without recharging.",
-      "tech": [
-        "dews"
-      ],
-      "pf": "X",
-      "desk": "US",
-      "url": "https://breakingdefense.com/2026/07/how-darpa-plans-to-get-nuclear-power-in-the-size-of-aa-battery/",
-      "f": "verified",
-      "serial": "W-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-29",
-      "out": "DefenseScoop",
-      "ttl": "AV and Applied Intuition team up to bring collaborative autonomy to new Mayhem 10 drone",
-      "sum": "AeroVironment and Applied Intuition are integrating Applied Intuition's Acuity ISR/Strike autonomy software into AV's Mayhem 10 loitering munition, enabling single-operator control of multiple collaborating drones for the Army's Launched Effects program.",
-      "tech": [
-        "ai",
         "robo"
       ],
       "pf": "P5",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/07/29/av-applied-intuition-collaborative-autonomy-mayhem-10-drone/",
+      "desk": "EU",
+      "url": "https://militarnyi.com/en/news/ukraine-latvia-memorandums-uav-development/",
       "f": "verified",
       "serial": "D-1",
       "saved": false,
@@ -6024,18 +6373,85 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-29",
+      "date": "2026-07-30",
       "out": "Military Times",
-      "ttl": "Pentagon puts out call for robot boats that launch attack drones",
-      "sum": "DIU/Navy issued the SWAP-USV solicitation for \"market-ready\" unmanned surface vessels integrated with two or more market-ready aerial drones to detect, identify, track, and defeat maritime threats, deployable within 120 days; $100M prize purse plus a $200M follow-on procurement budget, responses due 10 Aug.",
+      "ttl": "DARPA challenge pushes limits of heavy-lift drone technology",
+      "sum": "DARPA opened its Lift Challenge, with 100+ teams competing Aug 2-9 in Dayton, OH for $6.5M in prizes; drones capped at 55lb must lift a 110lb payload around a 5-nautical-mile course, targeting the payload-to-weight ceiling of current multirotor designs.",
       "tech": [
+        "robo"
+      ],
+      "pf": "P8",
+      "desk": "US",
+      "url": "https://www.militarytimes.com/news/your-military/2026/07/30/darpa-challenge-pushes-limits-of-heavy-lift-drone-technology/",
+      "f": "verified",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-30",
+      "out": "Aviation Week",
+      "ttl": "Second-Generation U.S. Autonomous Fighters May Look Like the First",
+      "sum": "As the Air Force refines Collaborative Combat Aircraft Increment 2 requirements, officials including Secretary Frank Kendall indicated the next-gen loyal-wingman design won't radically depart from Increment 1, prioritizing affordability (20-30% cost growth acceptable) over an \"exquisite\" sensor/weapons loadout.",
+      "tech": [
+        "ai",
         "robo"
       ],
       "pf": "P5",
       "desk": "US",
-      "url": "https://www.militarytimes.com/industry/techwatch/2026/07/29/pentagon-puts-out-call-for-robot-boats-that-launch-attack-drones/",
+      "url": "https://aviationweek.com/defense/budget-policy-operations/second-generation-us-autonomous-fighters-may-look-first",
       "f": "verified",
-      "serial": "W-1",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-30",
+      "out": "Defense News",
+      "ttl": "US strikes $58.6 billion Patriot missile deal amid rising stockpile concerns",
+      "sum": "The Army converted a $4.7B one-year Patriot deal into a $58.6B, FY26-32 multiyear buy with Lockheed Martin, tripling PAC-3 MSE production to 2,000/year and funding $8-9B in facility upgrades across 20+ sites.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/07/30/us-strikes-586-billion-patriot-missile-deal-amid-rising-stockpile-concerns/",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-30",
+      "out": "Defense News",
+      "ttl": "The arms race for cheaper anti-ballistic weapons is underway",
+      "sum": "Analysis of the competing tracks to field cheaper interceptors post-Iran-war: Lockheed's sub-$2M PAC-3 ACE, Ukraine's ~$700K Freyja/FP-7.X coalition, and a US pledge to license Patriot production to Ukraine.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/07/30/the-arms-race-for-cheaper-anti-ballistic-weapons-is-underway/",
+      "f": "verified",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6070,19 +6486,85 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-28",
+      "date": "2026-07-29",
+      "out": "Military Times",
+      "ttl": "Pentagon puts out call for robot boats that launch attack drones",
+      "sum": "DIU/Navy issued the SWAP-USV solicitation for \"market-ready\" unmanned surface vessels integrated with two or more market-ready aerial drones to detect, identify, track, and defeat maritime threats, deployable within 120 days; $100M prize purse plus a $200M follow-on procurement budget, responses due 10 Aug.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://www.militarytimes.com/industry/techwatch/2026/07/29/pentagon-puts-out-call-for-robot-boats-that-launch-attack-drones/",
+      "f": "verified",
+      "serial": "W-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-29",
       "out": "DefenseScoop",
-      "ttl": "Marine commandos aim to automate armories with computer vision, other tech",
-      "sum": "MARSOC and SOFWERX are developing an RF-free, computer-vision \"automated armory\" to track thousands of serialized weapons and equipment by image recognition instead of manual inventory.",
+      "ttl": "AV and Applied Intuition team up to bring collaborative autonomy to new Mayhem 10 drone",
+      "sum": "AeroVironment and Applied Intuition are integrating Applied Intuition's Acuity ISR/Strike autonomy software into AV's Mayhem 10 loitering munition, enabling single-operator control of multiple collaborating drones for the Army's Launched Effects program.",
       "tech": [
         "ai",
-        "data"
+        "robo"
       ],
-      "pf": "P7",
+      "pf": "P5",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/07/28/marine-forces-special-operations-command-automated-armory-marsoc/",
+      "url": "https://defensescoop.com/2026/07/29/av-applied-intuition-collaborative-autonomy-mayhem-10-drone/",
       "f": "verified",
-      "serial": "W-7",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-29",
+      "out": "Breaking Defense",
+      "ttl": "How DARPA plans to get nuclear power in the size of a 'AA battery'",
+      "sum": "DARPA's new Rads to Watts program is funding seven teams to build radiovoltaic cells that convert radiation directly into electricity, aiming for miniature nuclear batteries that could power satellites, tactical radios and sensors for years without recharging.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "X",
+      "desk": "US",
+      "url": "https://breakingdefense.com/2026/07/how-darpa-plans-to-get-nuclear-power-in-the-size-of-aa-battery/",
+      "f": "verified",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-29",
+      "out": "The War Zone",
+      "ttl": "China Fires YJ-20 Hypersonic Anti-Ship Missile From Smaller Destroyer",
+      "sum": "CCTV footage confirmed China's first launch of the YJ-20 hypersonic anti-ship missile (Mach 6+, 1,000-1,500km range) from a Type 052D destroyer rather than the flagship Type 055, distributing the weapon across ~35 hulls instead of 10.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "APAC",
+      "url": "https://www.twz.com/sea/china-fires-yj-20-hypersonic-anti-ship-missile-from-smaller-destroyer",
+      "f": "verified",
+      "serial": "W-4",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6116,86 +6598,63 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
+      "date": "2026-07-28",
+      "out": "DefenseScoop",
+      "ttl": "Marine commandos aim to automate armories with computer vision, other tech",
+      "sum": "MARSOC and SOFWERX are developing an RF-free, computer-vision \"automated armory\" to track thousands of serialized weapons and equipment by image recognition instead of manual inventory.",
+      "tech": [
+        "ai",
+        "data"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://defensescoop.com/2026/07/28/marine-forces-special-operations-command-automated-armory-marsoc/",
+      "f": "verified",
+      "serial": "W-7",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
       "date": "2026-07-27",
-      "out": "The War Zone",
-      "ttl": "Australian MQ-28 Ghost Bat Fighter Drones Could Be Commanded By U.S. Pilots",
-      "sum": "PACAF commander Gen. Kevin Schneider said the US and Australia are exploring \"operator-to-operator\" command architectures that would let American pilots command Australian MQ-28 Ghost Bat drones, building on their joint flights in Valiant Shield 26.",
+      "out": "The Defense Post",
+      "ttl": "US Army Selects Five Firms to Develop Medium Autonomous Tactical Logistics Platforms",
+      "sum": "Under Project Sustainment, the Army selected AM General, American Rheinmetall, Carnegie Robotics, HDT Robotics and Stratom to prototype automated battlefield logistics — 24/7 resupply in contested environments without exposing soldiers on high-risk routes; field testing with operational units planned from early 2027.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://thedefensepost.com/2026/07/27/us-army-autonomous-platforms/",
+      "f": "verified",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-18"
+    },
+    {
+      "date": "2026-07-27",
+      "out": "DefenseScoop",
+      "ttl": "After Valiant Shield exercise, PACAF commander says he's 'impressed' with Australia's Ghost Bat drone program",
+      "sum": "PACAF commander Gen. Kevin Schneider praised Australia's MQ-28 Ghost Bat collaborative combat aircraft after it flew alongside crewed fighters for the first time in the multinational Valiant Shield 26 exercise.",
       "tech": [
         "robo"
       ],
       "pf": "P5",
       "desk": "APAC",
-      "url": "https://www.twz.com/air/australian-mq-28-ghost-bat-fighter-drones-could-be-commanded-by-u-s-pilots",
+      "url": "https://defensescoop.com/2026/07/27/ghost-bat-drone-cca-valiant-shield-pacific-air-forces/",
       "f": "verified",
       "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-27",
-      "out": "Kyiv Independent",
-      "ttl": "Ukrainian drones reportedly strike neighboring Belgorod, cities across southern Russia",
-      "sum": "Ukrainian drones struck Belgorod, Rostov-on-Don and oil facilities in Udmurtia and Yaroslavl -- over 1,300km inside Russia -- in what regional officials called the most massive drone attack yet; Russia's defence ministry said it downed 276 UAVs overnight.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "EU",
-      "url": "https://kyivindependent.com/ukrainian-drones-reportedly-strike-russian-cities-of-belgorod-rostov-on-don/",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "general_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-27",
-      "out": "Naval News",
-      "ttl": "Inside Ukraine's Long-Range Strike Campaign with the AGM-188A Rusty Dagger",
-      "sum": "Ukraine has fielded the American-Norwegian AGM-188A Rusty Dagger cruise missile (500+nm range) from fighter aircraft since June 2026, using it to strike targets including a semiconductor plant deep inside Russia.",
-      "tech": [
-        "robo",
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "EU",
-      "url": "https://www.navalnews.com/naval-news/2026/07/inside-ukraines-long-range-strike-campaign-with-the-agm-188a-rusty-dagger/",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-27",
-      "out": "The War Zone",
-      "ttl": "Aerostar High-Altitude Balloons Being Turned Into Drone Motherships",
-      "sum": "Aerostar demonstrated its Lightning stratospheric balloon carrying a single Apollo-R surveillance drone, with plans to scale toward a multi-drone \"mothership\" platform for persistent surveillance, EW and comms relay.",
-      "tech": [
-        "robo",
-        "dews"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://www.twz.com/news-features/aerostar-high-altitude-balloons-being-turned-into-drone-motherships",
-      "f": "verified",
-      "serial": null,
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6230,59 +6689,16 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-27",
-      "out": "DefenseScoop",
-      "ttl": "After Valiant Shield exercise, PACAF commander says he's 'impressed' with Australia's Ghost Bat drone program",
-      "sum": "PACAF commander Gen. Kevin Schneider praised Australia's MQ-28 Ghost Bat collaborative combat aircraft after it flew alongside crewed fighters for the first time in the multinational Valiant Shield 26 exercise.",
+      "out": "The War Zone",
+      "ttl": "Aerostar High-Altitude Balloons Being Turned Into Drone Motherships",
+      "sum": "Aerostar demonstrated its Lightning stratospheric balloon carrying a single Apollo-R surveillance drone, with plans to scale toward a multi-drone \"mothership\" platform for persistent surveillance, EW and comms relay.",
       "tech": [
-        "robo"
+        "robo",
+        "dews"
       ],
       "pf": "P5",
-      "desk": "APAC",
-      "url": "https://defensescoop.com/2026/07/27/ghost-bat-drone-cca-valiant-shield-pacific-air-forces/",
-      "f": "verified",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-27",
-      "out": "The Defense Post",
-      "ttl": "US Army Selects Five Firms to Develop Medium Autonomous Tactical Logistics Platforms",
-      "sum": "Under Project Sustainment, the Army selected AM General, American Rheinmetall, Carnegie Robotics, HDT Robotics and Stratom to prototype automated battlefield logistics — 24/7 resupply in contested environments without exposing soldiers on high-risk routes; field testing with operational units planned from early 2027.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P7",
       "desk": "US",
-      "url": "https://thedefensepost.com/2026/07/27/us-army-autonomous-platforms/",
-      "f": "verified",
-      "serial": "W-2",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-18"
-    },
-    {
-      "date": "2026-07-26",
-      "out": "The War Zone",
-      "ttl": "Meet BARB, The Robot That's A Glimpse At Future Jet Engine Assembly",
-      "sum": "Pratt & Whitney is testing BARB, a robotic arm system for automating jet-engine assembly steps, as part of a broader push toward more automated production lines.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P7",
-      "desk": "US",
-      "url": "https://www.twz.com/air/meet-barb-the-robot-thats-a-glimpse-future-jet-engine-assembly",
+      "url": "https://www.twz.com/news-features/aerostar-high-altitude-balloons-being-turned-into-drone-motherships",
       "f": "verified",
       "serial": null,
       "saved": false,
@@ -6295,18 +6711,19 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-17",
-      "out": "USNI News",
-      "ttl": "Philly Shipyard to Build 'Golden Defender' Ship as part of New Missile Defense Program",
-      "sum": "Hanwha Philly Shipyard and TOTE Services were selected to build Missile Defense Agency missile-range instrumentation/tracking vessels, dubbed \"Golden Defender,\" based on the National Security Multi-Mission Vessel design, to support the Golden Dome missile-tracking effort.",
+      "date": "2026-07-27",
+      "out": "Naval News",
+      "ttl": "Inside Ukraine's Long-Range Strike Campaign with the AGM-188A Rusty Dagger",
+      "sum": "Ukraine has fielded the American-Norwegian AGM-188A Rusty Dagger cruise missile (500+nm range) from fighter aircraft since June 2026, using it to strike targets including a semiconductor plant deep inside Russia.",
       "tech": [
-        "data"
+        "robo",
+        "dews"
       ],
       "pf": "P5",
-      "desk": "US",
-      "url": "https://news.usni.org/2026/07/17/philly-shipyard-to-build-golden-defender-ship-as-part-of-new-missile-defense-program",
+      "desk": "EU",
+      "url": "https://www.navalnews.com/naval-news/2026/07/inside-ukraines-long-range-strike-campaign-with-the-agm-188a-rusty-dagger/",
       "f": "verified",
-      "serial": "W-6",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6317,17 +6734,60 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-17",
-      "out": "DefenseScoop",
-      "ttl": "Air commandos seek 'SOF-peculiar' attack drones with automatic target recognition capabilities",
-      "sum": "US Special Operations Command is seeking Group 1/2 one-way-attack drones with automatic target recognition, launchable from aircraft via a common 5.9-inch by 42-inch tube, for SOF-specific missions.",
+      "date": "2026-07-27",
+      "out": "Kyiv Independent",
+      "ttl": "Ukrainian drones reportedly strike neighboring Belgorod, cities across southern Russia",
+      "sum": "Ukrainian drones struck Belgorod, Rostov-on-Don and oil facilities in Udmurtia and Yaroslavl -- over 1,300km inside Russia -- in what regional officials called the most massive drone attack yet; Russia's defence ministry said it downed 276 UAVs overnight.",
       "tech": [
-        "robo",
-        "ai"
+        "robo"
       ],
       "pf": "P5",
+      "desk": "EU",
+      "url": "https://kyivindependent.com/ukrainian-drones-reportedly-strike-russian-cities-of-belgorod-rostov-on-don/",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "general_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-27",
+      "out": "The War Zone",
+      "ttl": "Australian MQ-28 Ghost Bat Fighter Drones Could Be Commanded By U.S. Pilots",
+      "sum": "PACAF commander Gen. Kevin Schneider said the US and Australia are exploring \"operator-to-operator\" command architectures that would let American pilots command Australian MQ-28 Ghost Bat drones, building on their joint flights in Valiant Shield 26.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "APAC",
+      "url": "https://www.twz.com/air/australian-mq-28-ghost-bat-fighter-drones-could-be-commanded-by-u-s-pilots",
+      "f": "verified",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-26",
+      "out": "The War Zone",
+      "ttl": "Meet BARB, The Robot That's A Glimpse At Future Jet Engine Assembly",
+      "sum": "Pratt & Whitney is testing BARB, a robotic arm system for automating jet-engine assembly steps, as part of a broader push toward more automated production lines.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/07/17/air-commandos-attack-drones-automatic-target-recognition/",
+      "url": "https://www.twz.com/air/meet-barb-the-robot-thats-a-glimpse-future-jet-engine-assembly",
       "f": "verified",
       "serial": null,
       "saved": false,
@@ -6362,18 +6822,41 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-16",
-      "out": "USNI News",
-      "ttl": "Saronic Announces Texas Site for New $3.2B Shipyard",
-      "sum": "Saronic will build an 835-acre \"Port Alpha\" autonomous-vessel shipyard at the Port of Brownsville, Texas — its third facility — following the Corsair USV's first combat use against Iranian naval targets on 12 July.",
+      "date": "2026-07-17",
+      "out": "DefenseScoop",
+      "ttl": "Air commandos seek 'SOF-peculiar' attack drones with automatic target recognition capabilities",
+      "sum": "US Special Operations Command is seeking Group 1/2 one-way-attack drones with automatic target recognition, launchable from aircraft via a common 5.9-inch by 42-inch tube, for SOF-specific missions.",
       "tech": [
-        "robo"
+        "robo",
+        "ai"
       ],
       "pf": "P5",
       "desk": "US",
-      "url": "https://news.usni.org/2026/07/16/saronic-announces-texas-site-for-new-3-2b-shipyard",
+      "url": "https://defensescoop.com/2026/07/17/air-commandos-attack-drones-automatic-target-recognition/",
       "f": "verified",
-      "serial": "W-1",
+      "serial": null,
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-17",
+      "out": "USNI News",
+      "ttl": "Philly Shipyard to Build 'Golden Defender' Ship as part of New Missile Defense Program",
+      "sum": "Hanwha Philly Shipyard and TOTE Services were selected to build Missile Defense Agency missile-range instrumentation/tracking vessels, dubbed \"Golden Defender,\" based on the National Security Multi-Mission Vessel design, to support the Golden Dome missile-tracking effort.",
+      "tech": [
+        "data"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://news.usni.org/2026/07/17/philly-shipyard-to-build-golden-defender-ship-as-part-of-new-missile-defense-program",
+      "f": "verified",
+      "serial": "W-6",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6385,17 +6868,17 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-16",
-      "out": "Aviation Week",
-      "ttl": "Northrop Grumman Sets Launch Date For Robotic Servicing Spacecraft",
-      "sum": "DARPA and Northrop Grumman set a 21 July launch for the Mission Robotic Vehicle, a dexterous dual-arm spacecraft built with the US Naval Research Laboratory to inspect, repair and extend the life of satellites in geosynchronous orbit under the decade-long RSGS program.",
+      "out": "DefenseScoop",
+      "ttl": "SDA resumes satellite launch campaign following months-long pause, tech issues",
+      "sum": "The Space Development Agency launched 21 more York Space Systems Transport Layer satellites on a Falcon 9 on 16 July, resuming Tranche 1 launches after a nine-month pause and bringing the PWSA data-relay constellation to 63 of its planned 126 satellites.",
       "tech": [
-        "robo"
+        "data"
       ],
-      "pf": "P7",
+      "pf": "P6",
       "desk": "US",
-      "url": "https://aviationweek.com/space/operations-safety/northrop-grumman-sets-launch-date-robotic-servicing-spacecraft",
+      "url": "https://defensescoop.com/2026/07/16/sda-resumes-satellite-launch-campaign-following-tech-issues/",
       "f": "verified",
-      "serial": null,
+      "serial": "W-6",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6430,17 +6913,134 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-16",
+      "out": "Aviation Week",
+      "ttl": "Northrop Grumman Sets Launch Date For Robotic Servicing Spacecraft",
+      "sum": "DARPA and Northrop Grumman set a 21 July launch for the Mission Robotic Vehicle, a dexterous dual-arm spacecraft built with the US Naval Research Laboratory to inspect, repair and extend the life of satellites in geosynchronous orbit under the decade-long RSGS program.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://aviationweek.com/space/operations-safety/northrop-grumman-sets-launch-date-robotic-servicing-spacecraft",
+      "f": "verified",
+      "serial": null,
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-16",
+      "out": "USNI News",
+      "ttl": "Saronic Announces Texas Site for New $3.2B Shipyard",
+      "sum": "Saronic will build an 835-acre \"Port Alpha\" autonomous-vessel shipyard at the Port of Brownsville, Texas — its third facility — following the Corsair USV's first combat use against Iranian naval targets on 12 July.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://news.usni.org/2026/07/16/saronic-announces-texas-site-for-new-3-2b-shipyard",
+      "f": "verified",
+      "serial": "W-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-15",
       "out": "DefenseScoop",
-      "ttl": "SDA resumes satellite launch campaign following months-long pause, tech issues",
-      "sum": "The Space Development Agency launched 21 more York Space Systems Transport Layer satellites on a Falcon 9 on 16 July, resuming Tranche 1 launches after a nine-month pause and bringing the PWSA data-relay constellation to 63 of its planned 126 satellites.",
+      "ttl": "Air Force reaches CCA milestone with live-firing of missile from Anduril's robotic fighter jet",
+      "sum": "An Anduril YFQ-44A Collaborative Combat Aircraft fired an AIM-120 AMRAAM at a digital target over the Mojave Desert from Edwards AFB — the first live weapons release from a CCA drone; the Air Force says humans retain exclusive control over weapon release.",
+      "tech": [
+        "ai",
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://defensescoop.com/2026/07/15/air-force-live-fire-test-missile-anduril-cca-drone/",
+      "f": "verified",
+      "note": "Corroborated by Breaking Defense and Air & Space Forces Magazine.",
+      "serial": "S-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-15",
+      "out": "DefenseScoop",
+      "ttl": "In its next chapter, DIU aims to reduce the military's 'cost per kill'",
+      "sum": "DIU director Owen West outlined a reorganisation into new portfolio teams — drones/autonomous warfare, commercial-space \"kill webs\", and \"10x technologies\" — with AI treated as a horizontal capability across all DIU activity rather than a standalone unit.",
+      "tech": [
+        "ai",
+        "robo",
+        "data"
+      ],
+      "pf": "X",
+      "desk": "US",
+      "url": "https://defensescoop.com/2026/07/15/diu-owen-west-aims-to-reduce-the-militarys-cost-per-kill/",
+      "f": "verified",
+      "serial": "W-5",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-15",
+      "out": "Defense One",
+      "ttl": "Space Development Agency resumes key satellite launches after delays, watchdog criticisms",
+      "sum": "SDA is set to resume Tranche 1 Transport Layer launches (21 satellites, the data-transport layer of the Proliferated Warfighter Space Architecture) via SpaceX Falcon 9 after a nine-month pause; a draft NDAA provision would fold SDA into Space Force's portfolio acquisition executive.",
       "tech": [
         "data"
       ],
-      "pf": "P6",
+      "pf": "P5",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/07/16/sda-resumes-satellite-launch-campaign-following-tech-issues/",
-      "f": "verified",
+      "url": "https://www.defenseone.com/policy/2026/07/space-development-agency-satellite-launches-criticisms/414781/",
+      "f": "unverified",
+      "note": "Could not be independently corroborated in this window; treat details as provisional pending confirmation.",
       "serial": "W-6",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "low",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Could not be independently corroborated in this window; treat details as provisional pending confirmation.",
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-15",
+      "out": "The Defence Blog",
+      "ttl": "Japan taps German firm for its \"drone-killer\" program",
+      "sum": "Japan's ATLA selected German drone-maker Quantum Systems for its Counter-UAS Proof-of-Concept Program, an evaluation track under ATLA's Early Acquisition Program to fast-track interceptor-drone technology into the JSDF.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P5",
+      "desk": "APAC",
+      "url": "https://defence-blog.com/japan-taps-a-german-company-for-its-drone-killer-program/",
+      "f": "verified",
+      "note": "Corroborated by a parallel same-week Terra Drone ATLA interceptor-drone selection and UASweekly coverage.",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6453,14 +7053,59 @@ window.SIO_DATA = {
     {
       "date": "2026-07-15",
       "out": "USNI News",
-      "ttl": "Taiwan Mobilizes HIMARS, Anti-ship Missiles For Major Defense Drill",
-      "sum": "Taiwan ran a five-day (13–17 Jul) joint drill using US-supplied HIMARS and domestic Hsiung Feng anti-ship missiles to rehearse decentralized, distributed command-and-control against a simulated Chinese amphibious/maritime incursion, ahead of the August Han Kuang exercise.",
+      "ttl": "Blue Water Autonomy, Saildrone Sue Navy Over MUSV Rejection",
+      "sum": "Two unmanned-surface-vessel makers filed separate suits in the US Court of Federal Claims alleging the Navy's Medium USV vendor-selection process was arbitrary and capricious after each was passed over in favor of seven other companies.",
       "tech": [
+        "robo"
+      ],
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://news.usni.org/2026/07/15/blue-water-autonomy-saildrone-sue-navy-over-musv-rejection",
+      "f": "verified",
+      "serial": "W-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-15",
+      "out": "Euronews",
+      "ttl": "Von der Leyen and Zelenskyy sign EU-Ukraine drone deal",
+      "sum": "The EU and Ukraine signed a Defense Industrial Partnership (\"Drone Deal\") releasing €1B immediately and unlocking €10B more for FPV drones, counter-drone systems, deep-strike missiles and Gripen jets, with a Ukrainian-industry consortium and EU-based joint production facilities planned.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "EU",
+      "url": "https://www.euronews.com/my-europe/2026/07/15/von-der-leyen-and-zelenskyy-sign-eu-ukraine-drone-deal",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "general_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-15",
+      "out": "Defense One",
+      "ttl": "Defense Business Brief: Pennsylvania's DIB — Gecko Robotics manufacturing hub",
+      "sum": "At a Pennsylvania Defense and Innovation Summit featuring prime-contractor and investor leadership, Gecko Robotics announced a new 10,000-sq-ft manufacturing and integration hub in Pittsburgh to bring its AI-powered robotic non-destructive-testing tech to defense-industrial-base partners.",
+      "tech": [
+        "robo",
         "data"
       ],
-      "pf": "P6",
-      "desk": "APAC",
-      "url": "https://news.usni.org/2026/07/15/taiwan-mobilizes-himars-anti-ship-missiles-for-major-defense-drill",
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://www.defenseone.com/business/2026/07/defense-business-brief-farnborough-preview-thoughts-trends-trade-groups-balk-ndaa-buyback-provision-pennsylvanias-dib/414806/",
       "f": "verified",
       "serial": null,
       "saved": false,
@@ -6497,157 +7142,17 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-15",
-      "out": "Defense One",
-      "ttl": "Defense Business Brief: Pennsylvania's DIB — Gecko Robotics manufacturing hub",
-      "sum": "At a Pennsylvania Defense and Innovation Summit featuring prime-contractor and investor leadership, Gecko Robotics announced a new 10,000-sq-ft manufacturing and integration hub in Pittsburgh to bring its AI-powered robotic non-destructive-testing tech to defense-industrial-base partners.",
-      "tech": [
-        "robo",
-        "data"
-      ],
-      "pf": "P7",
-      "desk": "US",
-      "url": "https://www.defenseone.com/business/2026/07/defense-business-brief-farnborough-preview-thoughts-trends-trade-groups-balk-ndaa-buyback-provision-pennsylvanias-dib/414806/",
-      "f": "verified",
-      "serial": null,
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-15",
-      "out": "Euronews",
-      "ttl": "Von der Leyen and Zelenskyy sign EU-Ukraine drone deal",
-      "sum": "The EU and Ukraine signed a Defense Industrial Partnership (\"Drone Deal\") releasing €1B immediately and unlocking €10B more for FPV drones, counter-drone systems, deep-strike missiles and Gripen jets, with a Ukrainian-industry consortium and EU-based joint production facilities planned.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "EU",
-      "url": "https://www.euronews.com/my-europe/2026/07/15/von-der-leyen-and-zelenskyy-sign-eu-ukraine-drone-deal",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "general_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-15",
       "out": "USNI News",
-      "ttl": "Blue Water Autonomy, Saildrone Sue Navy Over MUSV Rejection",
-      "sum": "Two unmanned-surface-vessel makers filed separate suits in the US Court of Federal Claims alleging the Navy's Medium USV vendor-selection process was arbitrary and capricious after each was passed over in favor of seven other companies.",
+      "ttl": "Taiwan Mobilizes HIMARS, Anti-ship Missiles For Major Defense Drill",
+      "sum": "Taiwan ran a five-day (13–17 Jul) joint drill using US-supplied HIMARS and domestic Hsiung Feng anti-ship missiles to rehearse decentralized, distributed command-and-control against a simulated Chinese amphibious/maritime incursion, ahead of the August Han Kuang exercise.",
       "tech": [
-        "robo"
+        "data"
       ],
-      "pf": "P4",
-      "desk": "US",
-      "url": "https://news.usni.org/2026/07/15/blue-water-autonomy-saildrone-sue-navy-over-musv-rejection",
-      "f": "verified",
-      "serial": "W-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-15",
-      "out": "The Defence Blog",
-      "ttl": "Japan taps German firm for its \"drone-killer\" program",
-      "sum": "Japan's ATLA selected German drone-maker Quantum Systems for its Counter-UAS Proof-of-Concept Program, an evaluation track under ATLA's Early Acquisition Program to fast-track interceptor-drone technology into the JSDF.",
-      "tech": [
-        "robo",
-        "ai"
-      ],
-      "pf": "P5",
+      "pf": "P6",
       "desk": "APAC",
-      "url": "https://defence-blog.com/japan-taps-a-german-company-for-its-drone-killer-program/",
+      "url": "https://news.usni.org/2026/07/15/taiwan-mobilizes-himars-anti-ship-missiles-for-major-defense-drill",
       "f": "verified",
-      "note": "Corroborated by a parallel same-week Terra Drone ATLA interceptor-drone selection and UASweekly coverage.",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-15",
-      "out": "Defense One",
-      "ttl": "Space Development Agency resumes key satellite launches after delays, watchdog criticisms",
-      "sum": "SDA is set to resume Tranche 1 Transport Layer launches (21 satellites, the data-transport layer of the Proliferated Warfighter Space Architecture) via SpaceX Falcon 9 after a nine-month pause; a draft NDAA provision would fold SDA into Space Force's portfolio acquisition executive.",
-      "tech": [
-        "data"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://www.defenseone.com/policy/2026/07/space-development-agency-satellite-launches-criticisms/414781/",
-      "f": "unverified",
-      "note": "Could not be independently corroborated in this window; treat details as provisional pending confirmation.",
-      "serial": "W-6",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "low",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Could not be independently corroborated in this window; treat details as provisional pending confirmation.",
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-15",
-      "out": "DefenseScoop",
-      "ttl": "In its next chapter, DIU aims to reduce the military's 'cost per kill'",
-      "sum": "DIU director Owen West outlined a reorganisation into new portfolio teams — drones/autonomous warfare, commercial-space \"kill webs\", and \"10x technologies\" — with AI treated as a horizontal capability across all DIU activity rather than a standalone unit.",
-      "tech": [
-        "ai",
-        "robo",
-        "data"
-      ],
-      "pf": "X",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/07/15/diu-owen-west-aims-to-reduce-the-militarys-cost-per-kill/",
-      "f": "verified",
-      "serial": "W-5",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-15",
-      "out": "DefenseScoop",
-      "ttl": "Air Force reaches CCA milestone with live-firing of missile from Anduril's robotic fighter jet",
-      "sum": "An Anduril YFQ-44A Collaborative Combat Aircraft fired an AIM-120 AMRAAM at a digital target over the Mojave Desert from Edwards AFB — the first live weapons release from a CCA drone; the Air Force says humans retain exclusive control over weapon release.",
-      "tech": [
-        "ai",
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/07/15/air-force-live-fire-test-missile-anduril-cca-drone/",
-      "f": "verified",
-      "note": "Corroborated by Breaking Defense and Air & Space Forces Magazine.",
-      "serial": "S-1",
+      "serial": null,
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6659,17 +7164,17 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-14",
-      "out": "The Aviationist",
-      "ttl": "France Clears Rafale to Use 68mm Rockets Against Drones",
-      "sum": "France's DGA cleared the Rafale for \"LADAC\" — a 12-round pod firing Thales Aculeus LG laser-guided 68mm rockets — reaching initial operational capability as a low-cost (~$25-40K/shot) counter to Shahed-type drones versus $680K-1.14M MICA missiles.",
+      "out": "Defense News",
+      "ttl": "9 nations back Ukraine's Patriot alternative, Freyja — and want it flying in a year",
+      "sum": "Ukraine, Denmark, France, Germany, Italy, the Netherlands, Norway, Spain, Sweden and the UK formed an Integrated Anti-Ballistic Missile Coalition in Paris, aiming to mass-produce Ukraine's Freyja system (built around Fire Point's FP-7.X interceptor, ~$700K/shot vs ~$3.8M for Patriot) within 12 months.",
       "tech": [
-        "robo"
+        "dews"
       ],
       "pf": "P5",
       "desk": "EU",
-      "url": "https://theaviationist.com/2026/07/14/france-clears-rafale-to-use-68-mm-rockets-against-drones/",
+      "url": "https://www.defensenews.com/global/europe/2026/07/14/9-nations-back-ukraines-patriot-alternative-freyja-and-want-it-flying-in-a-year/",
       "f": "verified",
-      "note": "Corroborated by Army Recognition, The Defense Post, Aviation Week and Militarnyi.",
+      "note": "Corroborated by Euronews, Al Jazeera, Foreign Policy, Kyiv Post, United24 Media and Opex360.",
       "serial": "D-1",
       "saved": false,
       "flagged": false,
@@ -6682,19 +7187,18 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-14",
-      "out": "Military Times",
-      "ttl": "Army to move aerial intelligence brigade to Texas for HADES program",
-      "sum": "The 224th Military Intelligence Battalion relocates from Hunter Army Airfield, GA to Fort Hood, TX by 2027, standing up the Army's first dedicated unmanned-aircraft battalion (two MQ-1C Gray Eagle companies) alongside incoming ME-11B HADES signals-intelligence jets.",
+      "out": "DefenseScoop",
+      "ttl": "SDA awards $1.75B in deals for additional Golden Dome missile tracking sats",
+      "sum": "The Space Development Agency awarded L3Harris (~$955M, 18 HBTSS-variant satellites) and Sierra Space (~$798M, 18 missile-warning/tracking satellites) to build 36 Accelerated Missile Defense Tranche 3 satellites for Golden Dome, targeted for 2028 launch.",
       "tech": [
-        "data",
-        "robo"
+        "data"
       ],
-      "pf": "P2",
+      "pf": "P5",
       "desk": "US",
-      "url": "https://www.militarytimes.com/news/your-military/2026/07/14/army-to-move-aerial-intelligence-brigade-to-texas-for-hades-program/",
+      "url": "https://defensescoop.com/2026/07/14/sda-contract-awards-additional-golden-dome-missile-tracking-sats/",
       "f": "verified",
-      "note": "Corroborated by The War Zone and an Army.mil/DVIDS release.",
-      "serial": null,
+      "note": "Corroborated by SpaceNews, Via Satellite, Defense Daily, Military Times, Breaking Defense and SDA's own release.",
+      "serial": "W-6",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6729,18 +7233,19 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-14",
-      "out": "DefenseScoop",
-      "ttl": "SDA awards $1.75B in deals for additional Golden Dome missile tracking sats",
-      "sum": "The Space Development Agency awarded L3Harris (~$955M, 18 HBTSS-variant satellites) and Sierra Space (~$798M, 18 missile-warning/tracking satellites) to build 36 Accelerated Missile Defense Tranche 3 satellites for Golden Dome, targeted for 2028 launch.",
+      "out": "Military Times",
+      "ttl": "Army to move aerial intelligence brigade to Texas for HADES program",
+      "sum": "The 224th Military Intelligence Battalion relocates from Hunter Army Airfield, GA to Fort Hood, TX by 2027, standing up the Army's first dedicated unmanned-aircraft battalion (two MQ-1C Gray Eagle companies) alongside incoming ME-11B HADES signals-intelligence jets.",
       "tech": [
-        "data"
+        "data",
+        "robo"
       ],
-      "pf": "P5",
+      "pf": "P2",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/07/14/sda-contract-awards-additional-golden-dome-missile-tracking-sats/",
+      "url": "https://www.militarytimes.com/news/your-military/2026/07/14/army-to-move-aerial-intelligence-brigade-to-texas-for-hades-program/",
       "f": "verified",
-      "note": "Corroborated by SpaceNews, Via Satellite, Defense Daily, Military Times, Breaking Defense and SDA's own release.",
-      "serial": "W-6",
+      "note": "Corroborated by The War Zone and an Army.mil/DVIDS release.",
+      "serial": null,
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6752,17 +7257,17 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-14",
-      "out": "Defense News",
-      "ttl": "9 nations back Ukraine's Patriot alternative, Freyja — and want it flying in a year",
-      "sum": "Ukraine, Denmark, France, Germany, Italy, the Netherlands, Norway, Spain, Sweden and the UK formed an Integrated Anti-Ballistic Missile Coalition in Paris, aiming to mass-produce Ukraine's Freyja system (built around Fire Point's FP-7.X interceptor, ~$700K/shot vs ~$3.8M for Patriot) within 12 months.",
+      "out": "The Aviationist",
+      "ttl": "France Clears Rafale to Use 68mm Rockets Against Drones",
+      "sum": "France's DGA cleared the Rafale for \"LADAC\" — a 12-round pod firing Thales Aculeus LG laser-guided 68mm rockets — reaching initial operational capability as a low-cost (~$25-40K/shot) counter to Shahed-type drones versus $680K-1.14M MICA missiles.",
       "tech": [
-        "dews"
+        "robo"
       ],
       "pf": "P5",
       "desk": "EU",
-      "url": "https://www.defensenews.com/global/europe/2026/07/14/9-nations-back-ukraines-patriot-alternative-freyja-and-want-it-flying-in-a-year/",
+      "url": "https://theaviationist.com/2026/07/14/france-clears-rafale-to-use-68-mm-rockets-against-drones/",
       "f": "verified",
-      "note": "Corroborated by Euronews, Al Jazeera, Foreign Policy, Kyiv Post, United24 Media and Opex360.",
+      "note": "Corroborated by Army Recognition, The Defense Post, Aviation Week and Militarnyi.",
       "serial": "D-1",
       "saved": false,
       "flagged": false,
@@ -6775,111 +7280,19 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-13",
-      "out": "Aerospace Global News",
-      "ttl": "Houthis shoot down Saudi drone as airspace warning issued",
-      "sum": "Houthi spokesman Yahya Saree claimed Yemeni forces downed a Saudi-operated Wing Loong II reconnaissance drone over Al-Bayda governorate, part of a broader escalation in which Houthi forces fired missiles/drones toward Abha airport following strikes on Sanaa airport.",
+      "out": "USNI News",
+      "ttl": "VIDEO: 3 Lethal U.S. Drones Attack Iranian Sub, Port Facility",
+      "sum": "CENTCOM confirmed three Saronic Corsair one-way-attack unmanned surface vessels struck a Ghadir-class midget submarine and port infrastructure at Iran's Bandar Abbas Naval Base on 12 July — the first-ever US combat use of armed sea drones.",
       "tech": [
         "robo"
       ],
       "pf": "P5",
       "desk": "ME",
-      "url": "https://aerospaceglobalnews.com/news/houthis-saudi-wing-loong-shootdown/",
-      "f": "unverified",
-      "note": "Single-source adversary claim (Houthi spokesman); no Saudi MoD confirmation of a drone loss found.",
-      "serial": null,
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": false,
-      "confidence": "low",
-      "primarySourceUrl": null,
-      "unverifiedClaims": "Single-source adversary claim (Houthi spokesman); no Saudi MoD confirmation of a drone loss found.",
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-13",
-      "out": "Geopolitical Monitor",
-      "ttl": "Who Fires the Shot? Closing the Authority Gap in Indo-Pacific Autonomous Warfare",
-      "sum": "Analysis argues the fielding of unmanned/autonomous systems across Indo-Pacific coalitions (AUKUS Pillar 2, Quad) has outpaced agreement on who may authorise lethal autonomous force, given divergent US/Japan/India/Australia/South Korea legal ceilings.",
-      "tech": [
-        "ai"
-      ],
-      "pf": "P6",
-      "desk": "APAC",
-      "url": "https://www.geopoliticalmonitor.com/who-fires-the-shot-closing-the-authority-gap-in-indo-pacific-autonomous-warfare/",
+      "desk2": "US",
+      "url": "https://news.usni.org/2026/07/13/video-3-lethal-u-s-drones-attack-iranian-sub-port-facility",
       "f": "verified",
-      "note": "Doctrine/analysis piece rather than spot news; also syndicated via Eurasia Review.",
-      "serial": null,
-      "saved": false,
-      "flagged": false,
-      "sourceType": "think_tank",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-13",
-      "out": "The Defense Post",
-      "ttl": "Philippine Military to Establish Space Arm",
-      "sum": "AFP chief Gen. Romeo Brawner Jr. said the Philippine military will stand up a space centre — intended to grow into a Space Command/Force by 2028 — to strengthen satellite-enabled ISR, comms, C2, missile systems and drone operations amid South China Sea tensions.",
-      "tech": [
-        "data",
-        "robo"
-      ],
-      "pf": "P6",
-      "desk": "APAC",
-      "url": "https://thedefensepost.com/2026/07/13/philippines-military-space-arm/",
-      "f": "verified",
-      "note": "Corroborated by Rappler and Inquirer.net; a Manila Times precursor item ran 8 Jul.",
-      "serial": null,
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-13",
-      "out": "Xinhua",
-      "ttl": "China, Russia wrap up joint naval exercise",
-      "sum": "The 12th 'Joint Sea-2026' China-Russia exercise concluded at Qingdao after live-force drills from 6-13 July; Russian officials said extensive use of unmanned surface vessels and counter-unmanned-system tactics was a key feature alongside reconnaissance and air-defence drills.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "APAC",
-      "url": "https://english.news.cn/20260713/9379d756304e40088458553afd2c8264/c.html",
-      "f": "verified",
-      "note": "Chinese state media — treat force-posture framing as intent signalling; corroborated by TASS and Defence Security Asia.",
-      "serial": "W-4",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "state_media",
-      "corroborated": true,
-      "confidence": "moderate",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-13",
-      "out": "DefenseScoop",
-      "ttl": "DOD halts cybersecurity requirements for CMMC Phase 2",
-      "sum": "DoD CIO Kirsten Davies and USD(A&S) Michael Duffey suspended CMMC Phase 2 third-party cybersecurity certification requirements (was to take effect 10 Nov), citing prohibitive compliance costs (~$600K per firm) and an assessor shortfall; a new CMMC Reform Task Force has 60 days to report.",
-      "tech": [
-        "data"
-      ],
-      "pf": "P6",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/07/13/dod-halts-cmmc-cybersecurity-requirements-phase-2/",
-      "f": "verified",
-      "note": "Corroborated by Breaking Defense and Federal News Network.",
-      "serial": "W-5",
+      "note": "Corroborated by Naval News, TWZ, Stars and Stripes, Military Times and The Aviationist.",
+      "serial": "W-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6915,19 +7328,18 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-07-13",
-      "out": "USNI News",
-      "ttl": "VIDEO: 3 Lethal U.S. Drones Attack Iranian Sub, Port Facility",
-      "sum": "CENTCOM confirmed three Saronic Corsair one-way-attack unmanned surface vessels struck a Ghadir-class midget submarine and port infrastructure at Iran's Bandar Abbas Naval Base on 12 July — the first-ever US combat use of armed sea drones.",
+      "out": "DefenseScoop",
+      "ttl": "DOD halts cybersecurity requirements for CMMC Phase 2",
+      "sum": "DoD CIO Kirsten Davies and USD(A&S) Michael Duffey suspended CMMC Phase 2 third-party cybersecurity certification requirements (was to take effect 10 Nov), citing prohibitive compliance costs (~$600K per firm) and an assessor shortfall; a new CMMC Reform Task Force has 60 days to report.",
       "tech": [
-        "robo"
+        "data"
       ],
-      "pf": "P5",
-      "desk": "ME",
-      "desk2": "US",
-      "url": "https://news.usni.org/2026/07/13/video-3-lethal-u-s-drones-attack-iranian-sub-port-facility",
+      "pf": "P6",
+      "desk": "US",
+      "url": "https://defensescoop.com/2026/07/13/dod-halts-cmmc-cybersecurity-requirements-phase-2/",
       "f": "verified",
-      "note": "Corroborated by Naval News, TWZ, Stars and Stripes, Military Times and The Aviationist.",
-      "serial": "W-1",
+      "note": "Corroborated by Breaking Defense and Federal News Network.",
+      "serial": "W-5",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6938,18 +7350,43 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-10",
-      "out": "The Defense Post",
-      "ttl": "UK-US team pulls off 'world's first' airdrop of USV from A400M aircraft",
-      "sum": "Kraken Technology Group and Capewell, supported by the Royal Navy under Project Beehive, completed the world's first extracted-load airdrop of an uncrewed surface vessel — a K3 SCOUT USV parachuted from an A400M at 1,300 ft into up to Sea State 4, ready for immediate operations.",
+      "date": "2026-07-13",
+      "out": "Xinhua",
+      "ttl": "China, Russia wrap up joint naval exercise",
+      "sum": "The 12th 'Joint Sea-2026' China-Russia exercise concluded at Qingdao after live-force drills from 6-13 July; Russian officials said extensive use of unmanned surface vessels and counter-unmanned-system tactics was a key feature alongside reconnaissance and air-defence drills.",
       "tech": [
         "robo"
       ],
-      "pf": "P4",
-      "desk": "EU",
-      "url": "https://thedefensepost.com/2026/07/10/uk-us-airdrop-usv-aircraft/",
+      "pf": "P5",
+      "desk": "APAC",
+      "url": "https://english.news.cn/20260713/9379d756304e40088458553afd2c8264/c.html",
       "f": "verified",
-      "serial": "W-1",
+      "note": "Chinese state media — treat force-posture framing as intent signalling; corroborated by TASS and Defence Security Asia.",
+      "serial": "W-4",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "state_media",
+      "corroborated": true,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-13",
+      "out": "The Defense Post",
+      "ttl": "Philippine Military to Establish Space Arm",
+      "sum": "AFP chief Gen. Romeo Brawner Jr. said the Philippine military will stand up a space centre — intended to grow into a Space Command/Force by 2028 — to strengthen satellite-enabled ISR, comms, C2, missile systems and drone operations amid South China Sea tensions.",
+      "tech": [
+        "data",
+        "robo"
+      ],
+      "pf": "P6",
+      "desk": "APAC",
+      "url": "https://thedefensepost.com/2026/07/13/philippines-military-space-arm/",
+      "f": "verified",
+      "note": "Corroborated by Rappler and Inquirer.net; a Manila Times precursor item ran 8 Jul.",
+      "serial": null,
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -6957,6 +7394,52 @@ window.SIO_DATA = {
       "confidence": "high",
       "primarySourceUrl": null,
       "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-13",
+      "out": "Geopolitical Monitor",
+      "ttl": "Who Fires the Shot? Closing the Authority Gap in Indo-Pacific Autonomous Warfare",
+      "sum": "Analysis argues the fielding of unmanned/autonomous systems across Indo-Pacific coalitions (AUKUS Pillar 2, Quad) has outpaced agreement on who may authorise lethal autonomous force, given divergent US/Japan/India/Australia/South Korea legal ceilings.",
+      "tech": [
+        "ai"
+      ],
+      "pf": "P6",
+      "desk": "APAC",
+      "url": "https://www.geopoliticalmonitor.com/who-fires-the-shot-closing-the-authority-gap-in-indo-pacific-autonomous-warfare/",
+      "f": "verified",
+      "note": "Doctrine/analysis piece rather than spot news; also syndicated via Eurasia Review.",
+      "serial": null,
+      "saved": false,
+      "flagged": false,
+      "sourceType": "think_tank",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-13",
+      "out": "Aerospace Global News",
+      "ttl": "Houthis shoot down Saudi drone as airspace warning issued",
+      "sum": "Houthi spokesman Yahya Saree claimed Yemeni forces downed a Saudi-operated Wing Loong II reconnaissance drone over Al-Bayda governorate, part of a broader escalation in which Houthi forces fired missiles/drones toward Abha airport following strikes on Sanaa airport.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "ME",
+      "url": "https://aerospaceglobalnews.com/news/houthis-saudi-wing-loong-shootdown/",
+      "f": "unverified",
+      "note": "Single-source adversary claim (Houthi spokesman); no Saudi MoD confirmation of a drone loss found.",
+      "serial": null,
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": false,
+      "confidence": "low",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Single-source adversary claim (Houthi spokesman); no Saudi MoD confirmation of a drone loss found.",
       "dateLastChecked": "2026-08-04"
     },
     {
@@ -6982,16 +7465,16 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-09",
-      "out": "Defense One",
-      "ttl": "Navy teases next step in key drone boat program",
-      "sum": "The US Navy plans to open the next phase of its Medium Unmanned Surface Vessel (MUSV) 'marketplace' on 1 August, issuing a request for prototype proposals for a new high-capacity MUSV variant — the one unmanned surface program carved out of the Pentagon's new DRPM-UxS consolidation.",
+      "date": "2026-07-10",
+      "out": "The Defense Post",
+      "ttl": "UK-US team pulls off 'world's first' airdrop of USV from A400M aircraft",
+      "sum": "Kraken Technology Group and Capewell, supported by the Royal Navy under Project Beehive, completed the world's first extracted-load airdrop of an uncrewed surface vessel — a K3 SCOUT USV parachuted from an A400M at 1,300 ft into up to Sea State 4, ready for immediate operations.",
       "tech": [
         "robo"
       ],
       "pf": "P4",
-      "desk": "US",
-      "url": "https://www.defenseone.com/defense-systems/2026/07/navy-teases-next-step-key-drone-boat-program/414683/",
+      "desk": "EU",
+      "url": "https://thedefensepost.com/2026/07/10/uk-us-airdrop-usv-aircraft/",
       "f": "verified",
       "serial": "W-1",
       "saved": false,
@@ -7026,6 +7509,51 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
+      "date": "2026-07-09",
+      "out": "Defense One",
+      "ttl": "Navy teases next step in key drone boat program",
+      "sum": "The US Navy plans to open the next phase of its Medium Unmanned Surface Vessel (MUSV) 'marketplace' on 1 August, issuing a request for prototype proposals for a new high-capacity MUSV variant — the one unmanned surface program carved out of the Pentagon's new DRPM-UxS consolidation.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P4",
+      "desk": "US",
+      "url": "https://www.defenseone.com/defense-systems/2026/07/navy-teases-next-step-key-drone-boat-program/414683/",
+      "f": "verified",
+      "serial": "W-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-08",
+      "out": "Militarnyi",
+      "ttl": "Russia deploys new Volna Kupol Garant EW systems to jam Starlink",
+      "sum": "Russia has fielded roughly 10 Volna Kupol Garant electronic-warfare complexes able to suppress Starlink satellite-comms links across ~20 sq km each; Ukrainian forces have already destroyed at least two of the $1.5M systems.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P6",
+      "desk": "EU",
+      "url": "https://militarnyi.com/en/news/russia-deploys-new-volna-kupol-garant-ew-systems-to-jam-starlink-ukraine-already-destroying-them/",
+      "f": "verified",
+      "note": "Citing Reuters reporting.",
+      "serial": "D-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
       "date": "2026-07-08",
       "out": "JNS",
       "ttl": "Zamir: IDF to finalize new AI, drone, robotics unit structure",
@@ -7050,19 +7578,64 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-08",
-      "out": "Militarnyi",
-      "ttl": "Russia deploys new Volna Kupol Garant EW systems to jam Starlink",
-      "sum": "Russia has fielded roughly 10 Volna Kupol Garant electronic-warfare complexes able to suppress Starlink satellite-comms links across ~20 sq km each; Ukrainian forces have already destroyed at least two of the $1.5M systems.",
+      "date": "2026-07-07",
+      "out": "BusinessWire",
+      "ttl": "Aurelius Systems and American Rheinmetall Partner to Advance Autonomous Counter-Drone Defense",
+      "sum": "Aurelius Systems is integrating its autonomous Archimedes directed-energy counter-drone system onto American Rheinmetall's Ox unmanned ground vehicle, the company's bid for the US Army's Ground Optionally Autonomous Transport (GOAT) program.",
       "tech": [
-        "dews"
+        "dews",
+        "robo"
       ],
       "pf": "P6",
-      "desk": "EU",
-      "url": "https://militarnyi.com/en/news/russia-deploys-new-volna-kupol-garant-ew-systems-to-jam-starlink-ukraine-already-destroying-them/",
+      "desk": "US",
+      "url": "https://www.businesswire.com/news/home/20260707583744/en/Aurelius-Systems-and-American-Rheinmetall-Partner-to-Advance-Autonomous-Counter-Drone-Defense",
       "f": "verified",
-      "note": "Citing Reuters reporting.",
-      "serial": "D-2",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "wire_service",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-07",
+      "out": "Militarnyi",
+      "ttl": "Griffen intercepts and downs Shahed drone for the first time",
+      "sum": "The UK-Ukrainian jet-powered interceptor Griffen (Firebolt Engineering), capable of over 350 km/h, scored its first confirmed combat kill against a Russian Shahed/Geran-2 drone — built to counter newer jet-powered Shahed variants that outrun older interceptors.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P5",
+      "desk": "EU",
+      "url": "https://militarnyi.com/en/news/griffen-intercepts-and-downs-shahed-drone-for-the-first-time/",
+      "f": "verified",
+      "serial": "D-1",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": null,
+      "dateLastChecked": "2026-08-04"
+    },
+    {
+      "date": "2026-07-07",
+      "out": "Army Recognition",
+      "ttl": "NATO approves $40 billion counter-drone initiative to defeat low-cost UAV threats",
+      "sum": "NATO allies announced a five-year package of more than $40B for counter-drone defence, drone procurement and operator training (Ankara, 7 Jul), adding an alliance-wide counter-drone marketplace and expanded operator training — a shift from national efforts to coordinated C-UAS scaling.",
+      "tech": [
+        "robo",
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "EU",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/nato-approves-40-billion-counter-drone-initiative-to-defeat-low-cost-uav-threats",
+      "f": "verified",
+      "serial": "D-1",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -7096,87 +7669,19 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-08-04"
     },
     {
-      "date": "2026-07-07",
-      "out": "Army Recognition",
-      "ttl": "NATO approves $40 billion counter-drone initiative to defeat low-cost UAV threats",
-      "sum": "NATO allies announced a five-year package of more than $40B for counter-drone defence, drone procurement and operator training (Ankara, 7 Jul), adding an alliance-wide counter-drone marketplace and expanded operator training — a shift from national efforts to coordinated C-UAS scaling.",
+      "date": "2026-07-06",
+      "out": "DefenseScoop",
+      "ttl": "Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones",
+      "sum": "The first (~$80.5M) task order under AeroVironment's $500M Army C-UAS IDIQ, fielding Titan 4 RF detect-and-defeat systems with AI/ML-supported signal analysis to protect Air Force bases from small UAS.",
       "tech": [
         "robo",
         "dews"
       ],
       "pf": "P5",
-      "desk": "EU",
-      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/nato-approves-40-billion-counter-drone-initiative-to-defeat-low-cost-uav-threats",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-07",
-      "out": "Militarnyi",
-      "ttl": "Griffen intercepts and downs Shahed drone for the first time",
-      "sum": "The UK-Ukrainian jet-powered interceptor Griffen (Firebolt Engineering), capable of over 350 km/h, scored its first confirmed combat kill against a Russian Shahed/Geran-2 drone — built to counter newer jet-powered Shahed variants that outrun older interceptors.",
-      "tech": [
-        "robo"
-      ],
-      "pf": "P5",
-      "desk": "EU",
-      "url": "https://militarnyi.com/en/news/griffen-intercepts-and-downs-shahed-drone-for-the-first-time/",
-      "f": "verified",
-      "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "trade_press",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-07",
-      "out": "BusinessWire",
-      "ttl": "Aurelius Systems and American Rheinmetall Partner to Advance Autonomous Counter-Drone Defense",
-      "sum": "Aurelius Systems is integrating its autonomous Archimedes directed-energy counter-drone system onto American Rheinmetall's Ox unmanned ground vehicle, the company's bid for the US Army's Ground Optionally Autonomous Transport (GOAT) program.",
-      "tech": [
-        "dews",
-        "robo"
-      ],
-      "pf": "P6",
       "desk": "US",
-      "url": "https://www.businesswire.com/news/home/20260707583744/en/Aurelius-Systems-and-American-Rheinmetall-Partner-to-Advance-Autonomous-Counter-Drone-Defense",
+      "url": "https://defensescoop.com/2026/07/06/pentagon-awards-task-order-to-av-for-titan-drone-defense/",
       "f": "verified",
       "serial": "D-1",
-      "saved": false,
-      "flagged": false,
-      "sourceType": "wire_service",
-      "corroborated": true,
-      "confidence": "high",
-      "primarySourceUrl": null,
-      "unverifiedClaims": null,
-      "dateLastChecked": "2026-08-04"
-    },
-    {
-      "date": "2026-07-06",
-      "out": "DefenseScoop",
-      "ttl": "DIU reshaping its tech priorities and portfolio teams under new leadership",
-      "sum": "DIU's new director, Owen West, is restructuring the unit's technology priorities and portfolio teams, coinciding with DIU's new formal role as primary industry-engagement interface for the Pentagon's unmanned-systems portfolio office (DRPM-UxS).",
-      "tech": [
-        "data",
-        "robo"
-      ],
-      "pf": "X",
-      "desk": "US",
-      "url": "https://defensescoop.com/2026/07/06/diu-reshaping-tech-priorities-under-new-leadership-owen-west/",
-      "f": "verified",
-      "serial": "W-5",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -7211,17 +7716,17 @@ window.SIO_DATA = {
     {
       "date": "2026-07-06",
       "out": "DefenseScoop",
-      "ttl": "Pentagon awards $80M task order for AI-enabled tech to defend Air Force bases against small drones",
-      "sum": "The first (~$80.5M) task order under AeroVironment's $500M Army C-UAS IDIQ, fielding Titan 4 RF detect-and-defeat systems with AI/ML-supported signal analysis to protect Air Force bases from small UAS.",
+      "ttl": "DIU reshaping its tech priorities and portfolio teams under new leadership",
+      "sum": "DIU's new director, Owen West, is restructuring the unit's technology priorities and portfolio teams, coinciding with DIU's new formal role as primary industry-engagement interface for the Pentagon's unmanned-systems portfolio office (DRPM-UxS).",
       "tech": [
-        "robo",
-        "dews"
+        "data",
+        "robo"
       ],
-      "pf": "P5",
+      "pf": "X",
       "desk": "US",
-      "url": "https://defensescoop.com/2026/07/06/pentagon-awards-task-order-to-av-for-titan-drone-defense/",
+      "url": "https://defensescoop.com/2026/07/06/diu-reshaping-tech-priorities-under-new-leadership-owen-west/",
       "f": "verified",
-      "serial": "D-1",
+      "serial": "W-5",
       "saved": false,
       "flagged": false,
       "sourceType": "trade_press",
@@ -7371,16 +7876,16 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-06-26",
-      "out": "Militarnyi",
-      "ttl": "Ukrainian Defense Ministry clears Droid Box UGV control system for military use",
-      "sum": "Control system monitors positioning anomalies and applies countermeasures to sustain comms and navigation under EW and GNSS spoofing.",
+      "out": "Defense Express",
+      "ttl": "Ukraine's largest Protector UGV to receive anti-aircraft drones alongside a laser",
+      "sum": "The Protector UGV, fielded for high-risk logistics, is being turned into a mobile interceptor-drone launcher and fitted with the Tryzub laser (FPV to ~900m; Shahed to ~5km).",
       "tech": [
         "robo",
         "dews"
       ],
       "pf": "P7",
       "desk": "EU",
-      "url": "https://militarnyi.com/en/news/ukrainian-defense-ministry-clears-droid-box-ugv-control-system-for-military-use/",
+      "url": "https://en.defence-ua.com/news/ukraines_largest_protector_ugv_to_receive_anti_aircraft_drones_alongside_mysterious_laser-18425.html",
       "f": "verified",
       "serial": "W-2",
       "saved": false,
@@ -7394,16 +7899,16 @@ window.SIO_DATA = {
     },
     {
       "date": "2026-06-26",
-      "out": "Defense Express",
-      "ttl": "Ukraine's largest Protector UGV to receive anti-aircraft drones alongside a laser",
-      "sum": "The Protector UGV, fielded for high-risk logistics, is being turned into a mobile interceptor-drone launcher and fitted with the Tryzub laser (FPV to ~900m; Shahed to ~5km).",
+      "out": "Militarnyi",
+      "ttl": "Ukrainian Defense Ministry clears Droid Box UGV control system for military use",
+      "sum": "Control system monitors positioning anomalies and applies countermeasures to sustain comms and navigation under EW and GNSS spoofing.",
       "tech": [
         "robo",
         "dews"
       ],
       "pf": "P7",
       "desk": "EU",
-      "url": "https://en.defence-ua.com/news/ukraines_largest_protector_ugv_to_receive_anti_aircraft_drones_alongside_mysterious_laser-18425.html",
+      "url": "https://militarnyi.com/en/news/ukrainian-defense-ministry-clears-droid-box-ugv-control-system-for-military-use/",
       "f": "verified",
       "serial": "W-2",
       "saved": false,
@@ -8007,7 +8512,7 @@ window.SIO_DATA = {
       "decisionLog": [],
       "nextQuestion": "Which Army stakeholders own each facet (authority, assurance, legal, CONOPS), per the S-1 stakeholder map — SIO frames; it does not determine policy.",
       "status": "active",
-      "materialChange": "The external decision point resolved on 21 Nov: the CCW Review Conference adopted by consensus a two-year mandate to 'elaborate, by consensus, an instrument, without prejudging its nature' (adopted text verified), capped at 10 GGE meeting days a year, reporting to the 2028 Meeting of High Contracting Parties on whether it becomes a binding protocol — the negotiating mandate backed by ~95-98 states was dropped. Separately, a reported Trump-Xi leader-level understanding on human involvement in major military-AI decisions (single-official account, flagged) opens a political track outside the treaty process. Assumption settled: no binding LAWS rules before 2029 at the earliest; the Army's human-authority baseline must come from national policy and partner assurance doctrine, with the September 2026 'elements' as the reference text. The S-1 framing deliverable now has its planning baseline.",
+      "materialChange": "The settled baseline consolidated this window: the UNGA plenary adopted the First Committee package carrying the LAWS resolution (committee 163-5-9) and the military-AI dialogues resolution (171-4-6) on 3 Dec (plenary tallies pending publication), and the UK issued its first formal post-RevCon position — welcoming the 'clear pathway towards a new instrument' while restating that human responsibility and accountability must always be retained, with 'context-appropriate human involvement' plus legal, safety and assurance safeguards. That UK formula is a ready-made drafting template for the Army's own position. The planning assumption stands: no binding rules before 2029; national policy and partner assurance doctrine set the bar.",
       "decisionForum": null
     },
     {
@@ -8041,22 +8546,22 @@ window.SIO_DATA = {
       "decisionLog": [],
       "nextQuestion": "Does the measured I-1 pilot justify scaling the decision-workflow model across the question register?",
       "status": "active",
-      "materialChange": null,
+      "materialChange": "Organising-for-autonomy hardened from announcements into dated commitments within five weeks, across three models: a Pentagon memo (single-channel, DefenseScoop) sets an AUTOWARCOM sprint — robotics career-field direction by 4 Dec, Congress consultation by 31 Dec, commander nomination by 7 Jan 2027, IOC by 1 Oct 2027, proceeding on delegated authorities if Congress does not legislate; Ukraine cut drone/EW codification to a 10-day target with manufacturer liability; Korea stood up its drone agency; and DIU scaled prize-challenge acquisition to a $500M strike-drone gauntlet scored on cost-per-effect. Assumption moved: 'how to organise' is no longer a study question comparators are also pondering — they are executing against dates, while the register's own decision-workflow pilot (I-1) remains unstarted at 90 days overdue.",
       "decisionForum": null
     }
   ],
   "metrics": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-12-04",
     "note": "Decision-advantage metrics per DOCTRINE.md §21 — measured where practicable; information volume is not an outcome. Time-based metrics (signal-to-assessment, assessment-to-direction, decision-to-action) require timestamps captured across future editions and are not yet measurable.",
     "provenanceTraceablePct": 86,
     "internalDataCoveragePct": 0,
-    "internalDataCoverageNote": "0% — every thread still rests on external evidence alone. The tasked internal baselines (G5 × 2, ASB4) are now 73 days PAST DUE with no input received in this pipeline; the standing recommendation remains to escalate closure of these suspenses as an ACDM governance item.",
+    "internalDataCoverageNote": "0% — every thread still rests on external evidence alone. The tasked internal baselines (G5 × 2, ASB4) are now 80 days PAST DUE with no input received in this pipeline; the standing recommendation remains to escalate closure of these suspenses as an ACDM governance item.",
     "closedLoop": {
       "directed": 0,
       "resultCaptured": 0,
       "note": "No senior direction has yet completed the direction → action → observed effect → updated assessment loop; decisionLog fields are in place to capture it."
     },
-    "materialChangesThisEdition": 5
+    "materialChangesThisEdition": 6
   },
   "forums": {
     "ACDM": {
