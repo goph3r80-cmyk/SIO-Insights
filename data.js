@@ -5,6 +5,10 @@ window.SIO_DATA = {
   "productVersion": "3.1",
   "changelog": [
     {
+      "date": "2026-12-11",
+      "note": "Reconciliation: a parallel session published a thin Monthly edition (1 Dec, 6 items, Q6 material) directly to main while this branch carried four richer weekly editions. Branch content retained as authoritative (the monthly edition's stories were already registered here with equal or better sourcing, except the French KNDS-FORVIA DOUMENC logistics-UGV evaluation, folded in verbatim). The published-edition baseline for material-flag accumulation advances from 23 Oct to 1 Dec: Q6's RevCon core is now published, so the Q6 flag covers only the post-1-Dec consolidation (UNGA plenary adoption, UK position formula); Q1/Q2/Q3/Q4/Q7 flags stand - their evidence and flags remain unpublished. A second unique item from the parallel session's 1 Nov monthly edition (US Army ULTRA wheeled UGV roles, 21 Oct) also folded in; its Agincourt open-letter item is a URL-variant of a story already registered."
+    },
+    {
       "date": "2026-12-04",
       "note": "Weekly edition (27 Nov-4 Dec). Researcher: 5 desk finders + debts/watch re-checker; 20 deduped candidates; 5 adversarial verifiers (one re-ran a candidate another verifier skipped through an off-by-one misread — caught and corrected) kept 19, killed 1 (the Zhuhai VT-4B pre-show item died a second time: its claimed in-window arrival was a publication date and its 'primary' source an AI-written aggregator — deferred to the 7-13 Dec show itself). Two editorial recoveries of verified-but-pre-window items missed by earlier sweeps, integrated with corrected dates and recovery notes: DIU ERS Gauntlet II (25 Nov) and the Eutelsat LEO+alternative-PNT award (17 Nov). Debt actions: Blysk laser kill upgraded to state-corroborated (Brave1 to AFP, 27 Nov; still experimental, no engagement data); Poland-Palantir signature resolved (~USD 300M/5yr minister-reported, contract unpublished); DroneShield IOC claim annotated with the official Domestic Shield IDIQ corroboration; L3Harris XRCM, TRV-150 (Fort Rucker prior corroboration recovered), Geran-6 (conflation caveat) and hiSky flags retained; manufacturing-rodeo selections still pending (15 Feb delivery milestone forces them within weeks). Material flags: Q6 refreshed (UNGA adoption + UK position formula); Q7 NEWLY FLAGGED (organising models hardened into dated commitments on three continents while I-1 sits 90 days overdue); Q1/Q2/Q3/Q4 carried forward unpublished (baseline: 23 Oct published edition). 19 items added (feed: 267); edition rolls to Dec 2026. Mechanical assembly from verified sweep data, as previous edition. Watch list: A/RES/81 numbers and plenary tallies, Zhuhai exhibits (7-13 Dec), Dugway shoot-off results (mid-Dec), manufacturing-rodeo selections, AUTOWARCOM 4 Dec/31 Dec memo deadlines, ACE operational assessments (~Jan), ERS Gauntlet II demo (mid-Mar)."
     },
@@ -2821,6 +2825,29 @@ window.SIO_DATA = {
       "dateLastChecked": "2026-11-27"
     },
     {
+      "date": "2026-11-20",
+      "out": "Interesting Engineering",
+      "ttl": "French Army begins field evaluation of KNDS-FORVIA logistics UGV at Exercise DOUMENC",
+      "sum": "France entered the last-mile UGV lane W-2 tracks: the Maintenance Brigade ran a wheeled KNDS-FORVIA load-carrier through Exercise DOUMENC (7–11 Nov), coordinated by STAT with DGA and the Logistics Brigade — the first of three vehicles handed over, with three autonomy tiers (direct remote, camera teleoperation, bounded autonomous navigation) and two more vehicles joining follow-on trials. STAT called it 'a first concrete step' toward routine soldier use of ground robotics. No payload or performance figures published; development claimed at one year.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "EU",
+      "url": "https://interestingengineering.com/military/french-army-tests-new-robot-mule",
+      "f": "verified",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "general_press",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Details trace through a single chain (STAT statements via Clubic/IE); the 'one-year development' and 2040 robotic-units goal are the article's claims without document references.",
+      "dateLastChecked": "2026-12-01",
+      "note": " [Folded in 11 Dec from the 1 Dec monthly edition published to main by a parallel session.]"
+    },
+    {
       "date": "2026-11-19",
       "out": "Breaking Defense / DefenseScoop",
       "ttl": "US Army extends Data Operations Center pilot a year to October 2027 before deciding permanent structure",
@@ -4581,6 +4608,29 @@ window.SIO_DATA = {
       "primarySourceUrl": "https://xtech.army.mil/competition/g-tead-usarpac-ace-27-01/",
       "unverifiedClaims": "(1) The \"fielded capability within 90 days of evaluation\" is the Army's stated intent (army.mil, 5 Aug), not a demonstrated outcome — G-TEAD's track record on that timeline is unproven for this event. (2) All finalist system capabilities (e.g. Ultra 2XL heavy lift, FIREANT attritable resupply, GPS/comms-denied operation) are vendor/program descriptors; nothing has been demonstrated — the 4-15 Nov exercise is future. (3) All facts originate with the Army itself (official announcement material accurately relayed by trade press); no independent observation of any system exists yet.",
       "dateLastChecked": "2026-10-24"
+    },
+    {
+      "date": "2026-10-21",
+      "out": "Army Recognition",
+      "ttl": "US Army broadens ground-drone roles with ULTRA wheeled unmanned vehicle",
+      "sum": "Overland AI's ULTRA 4x4 UGV shown at AUSA (incl. a Leonardo DRS hemispheric-radar configuration) as the US Army tests broader UGV roles: resupply, reconnaissance, breaching support and C-UAS surveillance. Named employments: four vehicles through a month-long 3/82nd JRTC rotation; 1-505 PIR at Panther Avalanche (Jan 26); engineering/fire-support configurations at African Lion 2026. GPS-denied navigation claimed. The reporting itself notes these exercises do not establish routine combat use or Army-wide adoption.",
+      "tech": [
+        "robo"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-army-broadens-ground-drone-roles-with-ultra-wheeled-unmanned-vehicle-for-future-combat",
+      "f": "verified",
+      "serial": "W-2",
+      "saved": false,
+      "flagged": false,
+      "sourceType": "trade_press",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "The '~50% distribution-timeline reduction' figure is Overland AI's own (Apr 26 announcement), manufacturer-reported and not independently verified; payload/speed specs are vendor-stated.",
+      "dateLastChecked": "2026-12-11",
+      "note": " [Folded in 11 Dec from the 1 Nov monthly edition published to main by a parallel session.]"
     },
     {
       "date": "2026-10-20",
