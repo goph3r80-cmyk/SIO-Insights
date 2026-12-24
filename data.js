@@ -1,9 +1,13 @@
 /* SIO Insights edition data — generated. Replace to refresh. */
 window.SIO_DATA = {
   "edition": "Dec 2026",
-  "feedAsOf": "2026-12-01",
+  "feedAsOf": "2026-12-24",
   "productVersion": "3.1",
   "changelog": [
+    {
+      "date": "2026-12-24",
+      "note": "Mid-month reference intake, user-directed: ten items from the 13–16 Dec alert digest added after source recovery and verification (the digest arrived without links; each item's source was located, fetched and graded; items that could not be verified, were keyword noise, or were duplicates of one story were excluded and reported in-thread). Highest-signal additions: Carnegie Robotics $605.7M IDIQ — the FIRST PRODUCTION contract for US Army convoy autonomy (ATV-S, PLS A2 integration, first unit Q2 FY27, programme to 2036) — strengthening the W-2/Q4 comparator-commitment evidence; UNGA adopted two military-AI/LAWS resolutions on 3 Dec (171-4-5 and 168-5-9; structured dialogues 2027–28; no new binding restrictions), completing the Q6 governance picture after the RevCon outcome; the US Army took delivery of its 300kW Valkyrie laser but will not field it — divested to the joint Army-Navy laser effort (D-1 DE-layer redirect, CRS-sourced); and reported PLA procurement of export-controlled Nvidia chips (≥79 tenders since mid-2023 per CSET as reported; a separate Strider count of 304 uses a different method — figures flagged, not reconciled) gives Q3 its first movement in months. Comparator-organisation texture: Denmark ran its first fully AI-run exercise (Arkona Sense); India stood up a ₹500 crore National Military Drone Technology Hub at IIT Kanpur with C-UAS as a pillar; Poland ordered Vector AI systems; South Korea contracted Hanwha for a radar-satellite constellation ($254M, to 2031); Near Earth Autonomy's optionally-piloted Black Hawk added a civil variant; Tonbo unveiled an HPM C-UAS system (brokerage-grade sourcing, graded low). No serial ages incremented — this is an intake, not an edition cycle."
+    },
     {
       "date": "2026-12-01",
       "note": "Monthly edition (sweep 2 Nov – 1 Dec; serial ages incremented). THE MATERIAL CHANGE IS Q6/S-1: the Seventh CCW Review Conference closed 21 Nov with NO negotiation mandate — states agreed by consensus only to elaborate, over two years, an instrument on LAWS 'without prejudging its nature', with a GGE to recommend on its legal form (binding protocol or not) and report toward 2028; Russia led procedural blockage and several states resisted binding rules (per advocacy-side reporting, graded as such). The decision geometry for the overdue S-1 staff action therefore changes shape: the hard pre-RevCon deadline has passed unmet, and a defined 2026–2028 elaboration process now exists for an Army position to feed — scope direction (kinetic-only vs weapon-capable autonomy incl. cyber) is still the ask, no longer against a two-week fuse but against a process Army can actually influence. W-5/Q7 gains legislative texture from CRS Insight IN12757 (18 Nov): the SASC FY2027 NDAA §917 command (RASCOM, with OT&E and capped $20M contracting authority) is NOT the DoD-proposed AUTOWARCOM, and the House bill has no equivalent — the comparator's centralise-scaling answer now has two competing legislative shapes. W-2/Q4: first G-TEAD USARPAC accelerated capability event (Bellows, Hawaii, 8–13 Nov; quarterly cadence announced) ran six commercial UGVs through contested-resupply, casevac and GPS-denied/EW lanes with sub-$50K vendor price points (vendor-stated); France began last-mile UGV evaluation at Exercise DOUMENC (7–11 Nov, STAT/DGA, KNDS-FORVIA mule). D-1/Q1: NATO launched its C-UAS marketplace (5–6 Nov; NCIA-evaluated catalogue, 16 solutions from five companies, procurement without further tender, ~$40B decade spend projected) — the Domestic Shield marketplace architecture now has an alliance-level twin; JIATF-401 added a dedicated OSINT threat-intelligence layer (DroneSec award, 12 Nov, value undisclosed). Quiet lanes this month: Q2, Q3, Q5 — honestly unchanged. INTERNAL SUSPENSES: baselines now 77 DAYS PAST DUE; ACDM candidates (2): overdue-baselines governance, and Q6 scope direction reframed to the 2026–2028 CCW elaboration process. Note: Nov edition PR remained unmerged at this sweep; this edition supersedes it on the same branch."
@@ -692,8 +696,8 @@ window.SIO_DATA = {
       "dcmPhase": null,
       "nextInstrument": null,
       "targetForum": null,
-      "latestDevelopment": "The CCW Seventh Review Conference closed 21 Nov WITHOUT a negotiation mandate: states agreed by consensus to elaborate, over two years, an instrument on LAWS 'without prejudging its nature', with a GGE to recommend on its legal form (binding protocol or not) toward 2028. Russia led procedural blockage; several states are reported (advocacy-side attribution) to have resisted binding rules, with France and Germany floating hybrid/non-binding alternatives. The offensive-cyber scope question logged in October stands — notably, the SASC's RASCOM provision would exclude autonomous cyber from the proposed US command, underlining that the cyber lane sits outside every existing scaffold.",
-      "changeFromPrevious": "Material since last review: the calendar trigger this serial was racing has fired, and the race changed shape rather than ended. The pre-RevCon window closed unmet (S-1 suspense 15 Sep, now 77 days past), but the outcome replaces a one-week conference with a defined 2026–2028 elaboration process an Army position can actually feed. The direction sought is unchanged in substance — scope the Army position (kinetic-only, or weapon-capable autonomy including cyber) — but its justification is now a process deadline, not a conference date. Assessment: the consensus outcome also signals that binding constraint is unlikely near-term; national policy frameworks, not treaty text, will govern employment assumptions over this question's decision horizon."
+      "latestDevelopment": "Post-RevCon, the UNGA completed the governance picture on 3 Dec: resolutions on military AI (171–4–5; structured dialogues 2027–28) and LAWS (168–5–9; further CCW instrument work) adopted — neither binding, with the major military powers opposing or abstaining. Together with the RevCon's two-year elaboration mandate, the near-term governing layer for autonomy employment is now clearly national policy, not treaty text. The offensive-cyber scope question stands.",
+      "changeFromPrevious": "Evidence update reinforcing the 1 Dec assessment: three consensus-level outcomes in six weeks (RevCon mandate, two UNGA resolutions) all build process and none builds obligation. The S-1 staff action's value case is unchanged — an Army position scoped before the 2026–2028 elaboration process hardens — and its suspense (15 Sep) remains unmet."
     },
     {
       "id": "W-1",
@@ -872,8 +876,8 @@ window.SIO_DATA = {
       ],
       "dlabel": "Uncrewed last-mile sustainment under contested conditions",
       "suspense": "Trigger-based — see escalationTrigger",
-      "latestDevelopment": "Two comparator forces ran last-mile UGV evaluations in the same fortnight. US: first G-TEAD USARPAC accelerated capability event (Bellows, Hawaii, 8–13 Nov; quarterly cadence announced) ran six commercial UGVs through contested-resupply (4,700 m), casevac and GPS-denied/EW lanes on USARPAC-set priorities, with vendor price points in the $30–45K class (vendor-stated). France: Exercise DOUMENC (7–11 Nov) opened STAT/DGA evaluation of the KNDS-FORVIA logistics mule with the Maintenance Brigade, three autonomy tiers, follow-on trials set. Exercise evidence on both; no production orders.",
-      "changeFromPrevious": "Evidence update: the comparator base widened (France joins the US, Ukraine and Germany in the last-mile lane) and the US side now has an institutional mechanism — a quarterly Pacific-theatre capability event explicitly assessing EW vulnerability and casevac, i.e. the contested-conditions test this serial's question turns on. The sub-$50K vendor price class, if it survives procurement, bears directly on the burden-vs-cost case. Escalation condition unchanged: a G5-framed last-mile requirement or sponsored trial, with the burden-data precondition standing.",
+      "latestDevelopment": "The US committed at production scale: Carnegie Robotics took a $605.7M IDIQ — the first production contract for ATV-S convoy autonomy (autonomy kits on the PLS A2 logistics truck, first equipped unit Q2 FY27, programme to 2036; ceiling, not obligated funds). This follows the quarterly G-TEAD Pacific test cadence and France's DOUMENC entry logged on 1 Dec, and the air lane added maturity texture (Near Earth's optionally-piloted Black Hawk: BVLOS and obstacle-avoidance demonstrated, vendor-reported).",
+      "changeFromPrevious": "Material since last review: the comparator-commitment axis moved from exercises and prototyping to a production award — the strongest single datum this serial has carried on whether convoy/last-mile autonomy is becoming a programme-of-record pattern rather than an experiment. The Army-side escalation condition is unchanged (a G5-framed last-mile requirement or sponsored trial, burden data first), but the external evidence now spans employment scale (Ukraine), institutional test cadence (G-TEAD), European entry (France) and US production commitment.",
       "armyRelevance": "Direct — EW-resilient UGV control, autonomous ground resupply and heavy-lift aerial resupply map onto Army's contested-logistics and forward-sustainment problem. G5 force development should frame the Army requirement, with functional organisations contributing according to their responsibilities; no Army-specific trial is yet underway.",
       "escalationTrigger": "Escalate if G5 frames an Army last-mile-sustainment requirement or a sustainment-autonomy trial is sponsored. DARPA Lift Challenge results (due after 9 Aug) affect only the heavy-lift / aerial-resupply element — they are not a trigger for the wider ground-autonomy portfolio.",
       "decision": "Hold at watchlist — narrowed to uncrewed last-mile sustainment under contested conditions; fixed-process automation split to W-7.",
@@ -1803,6 +1807,234 @@ window.SIO_DATA = {
     }
   ],
   "feed": [
+    {
+      "date": "2026-12-19",
+      "out": "The Defense Post",
+      "ttl": "Lockheed delivers lone 300kW Valkyrie laser prototype to US Army — which will not field it",
+      "sum": "Lockheed delivered the single IFPC-HEL 300kW-class prototype (down from up to four contracted in 2023) after testing at Dugway, including a November first engagement of a surrogate cruise missile with the full kill chain and no track augmentation (company claims; no test figures disclosed). Per the Army's input to CRS (IF12421), the prototype will not be fielded: it is divested as a fielding candidate to inform the joint Army-Navy laser effort (JLWS: containerized 150kW prototypes contracted in July, scaling past 500kW planned). For D-1's directed-energy layer this is a redirect, not an abandonment — the Army is trading a service-specific programme for a joint one, and the 2028 HEL fielding path this register logged in October should be read against it.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "US",
+      "url": "https://thedefensepost.com/2026/12/19/lockheed-delivers-lone-300-kilowatt-laser-weapon-prototype-to-us-army/",
+      "serial": "D-1",
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Delivery is attributed to a Lockheed executive in a company-sponsored interview; engagement-test details are company statements without disclosed range, date or target class. The not-fielding decision is CRS-sourced and solid.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-15",
+      "out": "CBS News / WSJ (CSET study)",
+      "ttl": "Chinese military units sought export-controlled Nvidia chips in dozens of procurement tenders",
+      "sum": "A CSET study of China's unclassified military procurement sites (reported 15 Dec by the WSJ, with the report also shared with CBS) found PLA units and military-linked organisations requested export-controlled Nvidia data-centre AI chips at least 79 times since mid-2023 — typically small quantities, consistent with testing and running existing models rather than frontier training; requests for Chinese-made chips more than doubled over two years without displacing Nvidia demand. A separate Strider Technologies count reports 304 procurements (Jun 2023–Sep 2026) under a different method; the figures are not comparable and neither shows deliveries. For Q3 this bears on the PLA's AI compute inputs and the porosity of export controls, not on fielded capability.",
+      "tech": [
+        "ai",
+        "data"
+      ],
+      "pf": "P1",
+      "desk": "APAC",
+      "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+      "serial": "W-4",
+      "sourceType": "general_press",
+      "corroborated": true,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Tender records show requests, not deliveries or use; classified-site procurement is invisible to the method, so counts are floors. The 79 vs 304 divergence is methodological and carried unreconciled; the CSET report itself was not read directly.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-15",
+      "out": "Sahi Markets",
+      "ttl": "Tonbo Imaging unveils WAVESTRIKE ELEMENT high-power microwave counter-drone system at Mech Tech 2.0",
+      "sum": "Tonbo debuted its WAVESTRIKE ELEMENT HPM directed-energy system at Mech Tech 2.0 (Chandimandir Military Station, 14–15 Dec), aimed at single drones, FPV craft and swarms, using the company's electro-optical tracking to cue microwave disruption. Context: Tonbo was reportedly selected under the Indian Navy's ADITI 3.0 scheme earlier in 2026 to integrate an HPM system on naval platforms. An exhibition reveal with no demonstration results, specifications or power figures published — carried as evidence a non-Western HPM C-UAS vendor base is forming, nothing more.",
+      "tech": [
+        "dews"
+      ],
+      "pf": "P5",
+      "desk": "APAC",
+      "url": "https://www.sahi.com/news/tonbo-imaging-india-to-unveil-wavestrike-element-technology-at-mech-tech-2-0",
+      "serial": "D-1",
+      "sourceType": "vendor",
+      "corroborated": false,
+      "confidence": "low",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Only brokerage-grade sources were readable (the carrying page notes AI-assisted drafting); all capability statements are vendor claims; no performance data exists publicly. Graded low accordingly.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-14",
+      "out": "India Sentinels",
+      "ttl": "India launches ₹500 crore National Military Drone Technology Hub at IIT Kanpur",
+      "sum": "Launched during Vimana Sutram 2026 (13 Dec) with Defence Minister Rajnath Singh and UP CM Adityanath present: an MoD-funded (₹500 crore initial) platform joining the armed forces, DRDO, industry, startups and academia across nine technology pillars — counter-UAS among them, alongside guidance/navigation (including jam-resistant navigation), propulsion, communications, sensors, autonomous systems and integration — via challenge-based calls, joint development, prototyping and technology transfer over a 3–5 year horizon. Singh called for an indigenous ecosystem spanning EW and counter-drone technology. Comparator model for Q7: a national academia-anchored military drone hub with C-UAS as a first-class pillar.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "APAC",
+      "url": "https://www.indiasentinels.com/offbeat/iit-kanpur-launches-national-military-drone-technology-hub-with-500-crore-defence-ministry-funding-7747",
+      "serial": "W-5",
+      "sourceType": "general_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Funding and structure consistently reported across multiple independent Indian outlets; outcomes are all prospective — this is a stand-up announcement, not a capability.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-14",
+      "out": "The Defense Post",
+      "ttl": "Poland orders Quantum Systems' Vector AI reconnaissance drones after military trials",
+      "sum": "Poland ordered 'several dozen' Vector AI systems from Germany's Quantum Systems — the company's first Polish defence contract, following operational trials; value undisclosed. Context: Germany is receiving the first of ~500 Vectors ordered last year, and Ukraine employs the family at scale (the vendor's 20,000+ missions/year claim is its own). Vendor ecosystem data for W-5: a Ukraine-proven European tactical ISR line spreading across NATO's eastern members.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "EU",
+      "url": "https://thedefensepost.com/2026/12/14/poland-vector-ai-drone/",
+      "serial": "W-5",
+      "sourceType": "trade_press",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Quantity (\"several dozen\"), signing date and inclusions trace through Militarnyi; the contract value is not public; platform specs are vendor-stated.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-13",
+      "out": "The Defense Post",
+      "ttl": "Denmark runs entire military exercise with AI for first time (Arkona Sense)",
+      "sum": "Denmark's armed forces ran exercise Arkona Sense with AI from start to finish — the first major exercise at the Danish Defence AI Center (Kongens Lyngby), simulating crisis and war scenarios from the Arctic to NATO's eastern flank, with parts of the defence leadership participating. The centre was stood up this year as a unit within Defence Command with the stated goal of turning AI into combat power. Comparator-organisation data for Q7: a small force building a dedicated AI unit and exercising leadership through it, rather than bolting AI onto an existing exercise.",
+      "tech": [
+        "ai",
+        "data"
+      ],
+      "pf": "P4",
+      "desk": "EU",
+      "url": "https://thedefensepost.com/2026/12/13/denmark-runs-entire-military-exercise-with-ai-for-first-time/",
+      "serial": "W-5",
+      "sourceType": "trade_press",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Thin single-chain report tracing to the Danish Defence (Forsvaret) announcement; no detail on what the AI actually did in the exercise, participants or outcomes. Centre stand-up month differs across accounts (June vs August).",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-11",
+      "out": "Breaking Defense",
+      "ttl": "Army awards Carnegie Robotics $605.7M for autonomous logistics vehicles — first ATV-S production contract",
+      "sum": "First production contract for the Autonomy Transport Vehicle System: a $605.7M IDIQ (Pentagon announcement 10 Dec; Army Contracting Command–Detroit Arsenal) for autonomy software kits that let Army tactical wheeled vehicles operate autonomously, geared to the Palletized Load System A2 with adaptability to other fleets sought. First equipped unit targeted Q2 FY27; programme runs to end-2036; Carnegie was selected sole provider in April 2026 after three $14.8M OTA prototyping agreements (Neya, Carnegie, Forterra). The evidence W-2 has tracked — comparator forces moving last-mile/convoy autonomy from trials to commitment — now has a production-scale US data point. Ceiling, not obligated funds; work set per order.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+      "serial": "W-2",
+      "sourceType": "trade_press",
+      "corroborated": true,
+      "confidence": "high",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Underlying award is from the official DoD contracts announcement (10 Dec) with independent trade coverage; the war.gov announcement page blocks automated access so no primary link is carried. Soldier-reduction benefit is the programme claim, not a measured result.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-11",
+      "out": "AIN (FutureFlight)",
+      "ttl": "Near Earth Autonomy optionally-piloted Black Hawk adds firefighting variant; logistics testing continues",
+      "sum": "Near Earth Autonomy will deliver two RUC-60FF firefighting variants of its optionally-piloted UH-60L conversion to the Texas A&M University System in 2028 — a civil spin of an autonomous-cargo programme. On the logistics base: a company-announced 19 Nov flight at Tullahoma (300 ft AGL) demonstrated autonomous takeoff/landing, unprepared-landing-site assessment, BVLOS operation and lidar obstacle avoidance; uncrewed flight is targeted for late 2027–2028. Relevant to W-2's air last-mile lane as maturity texture (demonstrated, vendor-reported), not commitment.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P7",
+      "desk": "US",
+      "url": "https://www.ainonline.com/aviation-news/futureflight/2026-12-11/autonomous-black-hawk-gets-firefighting-variant",
+      "serial": "W-2",
+      "sourceType": "trade_press",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Flight-test details are the company’s own announcements as reported; the article is partially paywalled, so contract value and programme naming are not carried.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-09",
+      "out": "Diplo (diplomacy.edu)",
+      "ttl": "UN General Assembly adopts two resolutions on military AI and autonomous weapons — no new binding restrictions",
+      "sum": "The UNGA adopted two resolutions on 3 Dec: on AI in the military domain (171–4–5), providing for structured dialogues in 2027–28 on technological developments, transparency, confidence-building and possible governance next steps; and on LAWS (168–5–9), encouraging further work toward an instrument under the CCW building on the GGE. Neither establishes binding restrictions. Read with the RevCon outcome (21 Nov, no negotiation mandate), the governance picture for Q6 is now consistent: broad-majority process-building, hard-law blocked by the major military powers — the US was among the committee-stage opponents of the military-AI text.",
+      "tech": [
+        "robo",
+        "ai"
+      ],
+      "pf": "P4",
+      "desk": "EU",
+      "url": "https://www.diplomacy.edu/updates/un-military-ai-weapons-resolutions/",
+      "serial": "S-1",
+      "sourceType": "think_tank",
+      "corroborated": true,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Vote counts are cited to official UN voting records but carried via one readable secondary source; the First Committee stage (30 Oct, South Korea-led text) is independently reported. The adopted texts were not read directly and resolution numbers are not carried.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-06",
+      "out": "The Defense Post",
+      "ttl": "South Korea contracts Hanwha Systems for military radar-satellite constellation ($254M)",
+      "sum": "The Agency for Defense Development contracted Hanwha Systems (335B won / ~$254M, per Hanwha's regulatory filing; 3 Dec 2026 – Nov 2031) to develop a constellation of small SAR satellites for South Korea's microsatellite surveillance system. Sits within Hanwha's larger space push — a planned 64-satellite SAR constellation (15cm resolution, ~30-minute revisit claimed) plus four EO satellites, and a 2040-horizon ~$36B group plan that includes an in-orbit AI data centre (long-range intent, not committed near-term spend). W-6 evidence: an APAC comparator buying proliferated radar sensing at production scale with AI processing ambitions attached.",
+      "tech": [
+        "data",
+        "ai"
+      ],
+      "pf": "P1",
+      "desk": "APAC",
+      "url": "https://thedefensepost.com/2026/12/06/south-korea-taps-hanwha-to-develop-military-radar-satellites-in-254m-deal/",
+      "serial": "W-6",
+      "sourceType": "trade_press",
+      "corroborated": false,
+      "confidence": "moderate",
+      "primarySourceUrl": null,
+      "unverifiedClaims": "Contract value and schedule come from the company filing and may change as development progresses (its own caveat); constellation size, resolution and revisit figures are company-stated plans; the orbital AI data centre is a 2040 ambition, graded as intent.",
+      "f": "verified",
+      "saved": false,
+      "flagged": false,
+      "dateLastChecked": "2026-12-24"
+    },
     {
       "date": "2026-11-24",
       "out": "UNA-UK / Anadolu Agency",
@@ -5765,7 +5997,7 @@ window.SIO_DATA = {
       "question": "How is the changing UAS threat altering the protection architecture, cost exchange and magazine depth required by Army — and how should Army defeat increasingly numerous, affordable UAS at a sustainable cost?",
       "decisionHorizon": "Near-term: allied and peer programmes are committing at production scale now; the G5 baseline (due 15 Sep 2026) defines when Army-side choices become consequential.",
       "armyBaseline": "Not established from internal information. A G5-led Army C-UAS force-development baseline is directed (due 15 Sep 2026) covering threat classes, protected assets/echelons, existing and planned capabilities, residual gaps, static vs manoeuvre requirements, kinetic/non-kinetic options, cost exchange, magazine depth, integration/C2 and candidate trial areas.",
-      "externalChange": "The layered-C-UAS production trend now carries an architecture finding at two levels: the US Domestic Shield ten-vendor marketplace (Sep) and NATO's NCIA-evaluated catalogue (Nov; 16 solutions, five companies, procurement without further tender, ~$40B decade projection) — with JIATF-401 adding a contracted OSINT threat-intelligence layer. Effector-layer contracts (XRC flight test, Coyote/LIDS export scaling) continue; unit intercept costs remain undisclosed across every award.",
+      "externalChange": "The layered-C-UAS production trend now carries an architecture finding at two levels: the US Domestic Shield ten-vendor marketplace (Sep) and NATO's NCIA-evaluated catalogue (Nov; 16 solutions, five companies, procurement without further tender, ~$40B decade projection) — with JIATF-401 adding a contracted OSINT threat-intelligence layer. Effector-layer contracts (XRC flight test, Coyote/LIDS export scaling) continue; unit intercept costs remain undisclosed across every award. New (Dec): the US Army took delivery of its 300kW Valkyrie HEL prototype but will not field it — divested to the joint Army-Navy laser effort (CRS-sourced), a redirect of the directed-energy layer rather than an exit.",
       "delta": "Whether Army's assumed protection architecture, interceptor cost-exchange position and magazine depth remain adequate against proliferating low-cost UAS — and whether the affordability trade peers are making (cheap mass vs exquisite systems) is one Army has explicitly made.",
       "confidence": {
         "evidence": "high",
@@ -5849,7 +6081,7 @@ window.SIO_DATA = {
       "question": "How should adversary AI-enabled planning, sensing and command — and distributed long-range strike — alter Army design assumptions, red-teaming and resilience?",
       "decisionHorizon": "Continuous: net-assessment input is actionable now against design margins and red-teaming; force-development escalation awaits stronger evidence.",
       "armyBaseline": "Not held by this pipeline. Design margins, red-teaming assumptions and resilience standards rest with Army concept and functional owners; this question feeds them current adversary-capability assessments.",
-      "externalChange": "PLA reveal of an AI 'intelligent strike planning system'; commercial-AI-into-military-ecosystem integration (incl. model distillation from US models); ~96-200-drone single-operator swarm demonstrations; YJ-20 hypersonic anti-ship distribution across the numerically dominant destroyer class. Majority of specific claims are state-linked; the broad trend is independently corroborated.",
+      "externalChange": "PLA reveal of an AI 'intelligent strike planning system'; commercial-AI-into-military-ecosystem integration (incl. model distillation from US models); ~96-200-drone single-operator swarm demonstrations; YJ-20 hypersonic anti-ship distribution across the numerically dominant destroyer class. Majority of specific claims are state-linked; the broad trend is independently corroborated. New (Dec): tender-record studies (CSET as reported 15 Dec; a differently-counted Strider analysis) show PLA units repeatedly seeking export-controlled Nvidia data-centre chips since mid-2023 — small quantities consistent with running existing models, with Chinese-chip requests rising in parallel; requests, not confirmed deliveries.",
       "delta": "Whether Army C2, EW and resilience design margins assume an adversary planning/sensing tempo and strike distribution that is now outdated.",
       "confidence": {
         "evidence": "moderate",
@@ -5882,7 +6114,7 @@ window.SIO_DATA = {
       "question": "Where can autonomy materially reduce exposure, manpower, sustainment burden or decision latency for Army — starting with sustainment under contested conditions?",
       "decisionHorizon": "Medium-term: partner fielding (Ukraine UGV logistics) proves feasibility now; Army timing depends on a framed requirement and the problem-first process inventory.",
       "armyBaseline": "Not established from internal information. No Army sustainment-autonomy requirement or trial is identified in material available to this pipeline. The problem-first inventory — which Army sustainment and inventory processes carry the largest manpower burden, exposure, error rate or reconciliation effort — is the missing baseline.",
-      "externalChange": "Ukraine fielded UGV frontline logistics at scale (state-linked figures); US moved from single trials to an institutional quarterly test cadence (G-TEAD USARPAC ACE, Hawaii: contested resupply, casevac, GPS-denied/EW lanes, six vendors, $30–45K vendor price class); France opened last-mile UGV evaluation (DOUMENC, STAT/DGA, KNDS-FORVIA); US production-track contract (Rheinmetall) stands. Exercise and vendor evidence; burden data still absent on the Army side.",
+      "externalChange": "Ukraine fielded UGV frontline logistics at scale (state-linked figures); US moved from single trials to an institutional quarterly test cadence (G-TEAD USARPAC ACE, Hawaii: contested resupply, casevac, GPS-denied/EW lanes, six vendors, $30–45K vendor price class); France opened last-mile UGV evaluation (DOUMENC, STAT/DGA, KNDS-FORVIA); US production-track contract (Rheinmetall) stands. Exercise and vendor evidence; burden data still absent on the Army side. New (Dec): first ATV-S production contract — Carnegie Robotics $605.7M IDIQ for convoy autonomy kits on the PLS A2, first unit Q2 FY27, programme to 2036.",
       "delta": "Whether Army last-mile resupply and fixed logistics processes carry exposure and manpower burdens that autonomy could materially reduce — to be established from Army process data, not inferred from foreign fielding.",
       "confidence": {
         "evidence": "high",
@@ -5953,7 +6185,7 @@ window.SIO_DATA = {
       "question": "What safeguards, command relationships and assurance requirements are necessary as autonomy enters weapon-capable systems?",
       "decisionHorizon": "Medium-term: no Army platform decision is imminent, but the policy question recurs across every autonomous-strike-capable line; framing now avoids answering reactively later.",
       "armyBaseline": "Whether an Army position on human-authority safeguards, assurance/test standards and CONOPS exists — and where it sits — is itself being confirmed by the S-1 framing paper (due 15 Sep 2026).",
-      "externalChange": "First live weapons release from an uncrewed CCA (human authority retained); first US combat use of lethal USVs under a combatant-command construct; reported extension of weapon-capable autonomy into offensive cyber (single-outlet, documents-based). New: the CCW Seventh Review Conference (closed 21 Nov) produced no negotiation mandate — a two-year consensus elaboration of an instrument 'without prejudging its nature', GGE to recommend on legal form toward 2028; binding constraint is unlikely near-term.",
+      "externalChange": "First live weapons release from an uncrewed CCA (human authority retained); first US combat use of lethal USVs under a combatant-command construct; reported extension of weapon-capable autonomy into offensive cyber (single-outlet, documents-based). New: the CCW Seventh Review Conference (closed 21 Nov) produced no negotiation mandate — a two-year consensus elaboration of an instrument 'without prejudging its nature', GGE to recommend on legal form toward 2028; binding constraint is unlikely near-term. New (Dec): UNGA adopted military-AI (171–4–5) and LAWS (168–5–9) resolutions on 3 Dec — structured dialogues 2027–28 and continued CCW work, no new binding restrictions.",
       "delta": "Whether Army manned-unmanned teaming concepts assume command-authority and assurance arrangements that these precedents are already redefining.",
       "confidence": {
         "evidence": "high",
@@ -6020,7 +6252,7 @@ window.SIO_DATA = {
     }
   ],
   "metrics": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-24",
     "note": "Decision-advantage metrics per DOCTRINE.md §21 — measured where practicable; information volume is not an outcome. Time-based metrics (signal-to-assessment, assessment-to-direction, decision-to-action) require timestamps captured across future editions and are not yet measurable.",
     "provenanceTraceablePct": 87,
     "internalDataCoveragePct": 0,
